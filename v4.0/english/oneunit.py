@@ -1515,64 +1515,64 @@ while (repeat=="Yes"):
             lo = n1 * 52493
 
             print('\nOpções de conversão:')
-            print ('\n 1- km - MEDIDAS MÉTRICAS \n 2- hm - MEDIDAS MÉTRICAS \n 3- dam - MEDIDAS MÉTRICAS \n 4- m - MEDIDAS MÉTRICAS ' \
-            '\n 5- dm - MEDIDAS MÉTRICAS \n 6- cm - MEDIDAS MÉTRICAS \n 7- mm - MEDIDAS MÉTRICAS \n 8- mícron - MEDIDAS MÉTRICAS ' \
-            '\n 9- nm - MEDIDAS MÉTRICAS \n 10- Å - MEDIDAS MÉTRICAS \n 11- légua - EUA E INGLATERRA \n 12- mi - EUA E INGLATERRA ' \
-            '\n 13- land - EUA E INGLATERRA \n 14- furlong - EUA E INGLATERRA \n 15- bolt - EUA E INGLATERRA \n 16- chain - EUA E INGLATERRA ' \
-            '\n 17- pole - EUA E INGLATERRA \n 18- rd - EUA E INGLATERRA \n 19- perch - EUA E INGLATERRA \n 20- yd - EUA E INGLATERRA ' \
-            '\n 21- ft - EUA E INGLATERRA \n 22- palmo - EUA E INGLATERRA \n 23- hand - EUA E INGLATERRA \n 24- in - EUA E INGLATERRA ' \
-            '\n 25- linha - EUA E INGLATERRA \n 26- mil - EUA E INGLATERRA \n 27- micropolegada - EUA E INGLATERRA')
-            print ('\n 28- légua - INGLATERRA \n 29- mi - INGLATERRA \n 30- land - INGLATERRA \n 31- skein - INGLATERRA \n 32- bolt - INGLATERRA ' \
-            '\n 33- shackle - INGLATERRA \n 34- furlong - INGLATERRA \n 35- corrente - INGLATERRA \n 36- rope - INGLATERRA \n 37- pole - INGLATERRA \n 38- goad - INGLATERRA ' \
-            '\n 39- ell - INGLATERRA \n 40- yd - INGLATERRA \n 41- ritmo - INGLATERRA \n 42- côvado - INGLATERRA \n 43- ft - INGLATERRA \n 44- palmo - INGLATERRA \n 45- nail - INGLATERRA ' \
-            '\n 46- shaftment - INGLATERRA \n 47- hd - INGLATERRA \n 48- plm - INGLATERRA \n 49- in - INGLATERRA \n 50- finger - INGLATERRA \n 51- digitus - INGLATERRA \n 52- grãos de cevada - INGLATERRA ' \
-            '\n 53- sementes de papoula - INGLATERRA \n 54- linha - INGLATERRA \n 55- botão - INGLATERRA \n 56- calibre - INGLATERRA \n 57- thou - INGLATERRA \n 58- mil - INGLATERRA')
-            print ('\n 59- furlong - AGRIMENSURA DOS EUA \n 60- corrente de ramsden - engenharia - AGRIMENSURA DOS EUA \n 61- corrente de gunter - agrimensor - AGRIMENSURA DOS EUA ' \
-            '\n 62- corrente de gurley - AGRIMENSURA DOS EUA \n 63- pole de gunter - AGRIMENSURA DOS EUA \n 64- yard de gunter - AGRIMENSURA DOS EUA \n 65- link de ramsden - AGRIMENSURA DOS EUA \n 66- link de gunter - AGRIMENSURA DOS EUA ' \
-            '\n 67- link de gurley - AGRIMENSURA DOS EUA \n 68- pé de gunter - AGRIMENSURA DOS EUA')
-            print ('\n 69- naut.leg - NÁUTICA \n 70- naut.mi - NÁUTICA \n 71- cbl - NÁUTICA \n 72- fath - NÁUTICA')
-            print ('\n 73- milha marítima norte-americana - NÁUTICA EUA \n 74- cabo norte-americano - NÁUTICA EUA \n 75- fath - NÁUTICA EUA')
-            print ('\n 76- mira do almirantado - NÁUTICA INGLATERRA \n 77- cabo do almirantado - NÁUTICA INGLATERRA')
-            print ('\n 78- cuadra da Argentina - ESPANHA \n 79- cuadra da Bolívia - ESPANHA \n 80- cuadra do Chile - ESPANHA \n 81- cuadra da Colômbia - ESPANHA \n 82- cuadra do Equador - ESPANHA \n 83- cuadra da Nicarágua - ESPANHA \n 84- cuadra do Paraguai - ESPANHA \n 85- cuadra do Uruguai - ESPANHA ' \
-            '\n 86- vara da Argentina - ESPANHA \n 87- vara do Brasil - ESPANHA \n 88- vara do Chile - ESPANHA \n 89- vara da Colômbia - ESPANHA \n 90- vara da Costa Rica - ESPANHA \n 91- vara de Cuba - ESPANHA \n 92- vara da República Dominicana - ESPANHA \n 93- vara do Equador - ESPANHA \n 94- vara de El Salvador - ESPANHA ' \
-            '\n 95- vara da Guatemala - ESPANHA \n 96- vara de Honduras - ESPANHA \n 97- vara do México - ESPANHA \n 98- vara da Nicarágua - ESPANHA \n 99- vara do Panamá - ESPANHA \n 100- vara do Paraguai - ESPANHA \n 101- vara do Peru - peruano - ESPANHA \n 102- vara do Peru - espanhol - ESPANHA \n 103- vara do Uruguai - ESPANHA \n 104- vara de São Tomé e Príncipe - ESPANHA \n 105- vara da Venezuela - ESPANHA')
-            print ('\n 106- ri - JAPÃO \n 107- cho - JAPÃO \n 108- jo - JAPÃO \n 109- hiro - JAPÃO \n 110- ken - JAPÃO \n 111- shaku - JAPÃO \n 112- sun - JAPÃO \n 113- bu - JAPÃO \n 114- rin - JAPÃO \n 115- mo - JAPÃO')
+            print ('\n 1- km - METRIC MEASURES \n 2- hm - METRIC MEASURES \n 3- dam - METRIC MEASURES \n 4- m - METRIC MEASURES ' \
+            '\n 5- dm - METRIC MEASURES \n 6- cm - METRIC MEASURES \n 7- mm - METRIC MEASURES \n 8- mícron - METRIC MEASURES ' \
+            '\n 9- nm - METRIC MEASURES \n 10- Å - METRIC MEASURES \n 11- légua - USA AND ENGLAND \n 12- mi - USA AND ENGLAND ' \
+            '\n 13- land - USA AND ENGLAND \n 14- furlong - USA AND ENGLAND \n 15- bolt - USA AND ENGLAND \n 16- chain - USA AND ENGLAND ' \
+            '\n 17- pole - USA AND ENGLAND \n 18- rd - USA AND ENGLAND \n 19- perch - USA AND ENGLAND \n 20- yd - USA AND ENGLAND ' \
+            '\n 21- ft - USA AND ENGLAND \n 22- palmo - USA AND ENGLAND \n 23- hand - USA AND ENGLAND \n 24- in - USA AND ENGLAND ' \
+            '\n 25- linha - USA AND ENGLAND \n 26- mil - USA AND ENGLAND \n 27- micropolegada - USA AND ENGLAND')
+            print ('\n 28- légua - ENGLAND \n 29- mi - ENGLAND \n 30- land - ENGLAND \n 31- skein - ENGLAND \n 32- bolt - ENGLAND ' \
+            '\n 33- shackle - ENGLAND \n 34- furlong - ENGLAND \n 35- corrente - ENGLAND \n 36- rope - ENGLAND \n 37- pole - ENGLAND \n 38- goad - ENGLAND ' \
+            '\n 39- ell - ENGLAND \n 40- yd - ENGLAND \n 41- ritmo - ENGLAND \n 42- côvado - ENGLAND \n 43- ft - ENGLAND \n 44- palmo - ENGLAND \n 45- nail - ENGLAND ' \
+            '\n 46- shaftment - ENGLAND \n 47- hd - ENGLAND \n 48- plm - ENGLAND \n 49- in - ENGLAND \n 50- finger - ENGLAND \n 51- digitus - ENGLAND \n 52- grãos de cevada - ENGLAND ' \
+            '\n 53- sementes de papoula - ENGLAND \n 54- linha - ENGLAND \n 55- botão - ENGLAND \n 56- calibre - ENGLAND \n 57- thou - ENGLAND \n 58- mil - ENGLAND')
+            print ('\n 59- furlong - SURVEYING OF USA \n 60- corrente de ramsden - engenharia - SURVEYING OF USA \n 61- corrente de gunter - agrimensor - SURVEYING OF USA ' \
+            '\n 62- corrente de gurley - SURVEYING OF USA \n 63- pole de gunter - SURVEYING OF USA \n 64- yard de gunter - SURVEYING OF USA \n 65- link de ramsden - SURVEYING OF USA \n 66- link de gunter - SURVEYING OF USA ' \
+            '\n 67- link de gurley - SURVEYING OF USA \n 68- pé de gunter - SURVEYING OF USA')
+            print ('\n 69- naut.leg - NAUTIC \n 70- naut.mi - NAUTIC \n 71- cbl - NAUTIC \n 72- fath - NAUTIC')
+            print ('\n 73- milha marítima norte-americana - NAUTIC USA \n 74- cabo norte-americano - NAUTIC USA \n 75- fath - NAUTIC USA')
+            print ('\n 76- mira do almirantado - NAUTIC ENGLAND \n 77- cabo do almirantado - NAUTIC ENGLAND')
+            print ('\n 78- cuadra da Argentina - SPAIN \n 79- cuadra da Bolívia - SPAIN \n 80- cuadra do Chile - SPAIN \n 81- cuadra da Colômbia - SPAIN \n 82- cuadra do Equador - SPAIN \n 83- cuadra da Nicarágua - SPAIN \n 84- cuadra do Paraguai - SPAIN \n 85- cuadra do Uruguai - SPAIN ' \
+            '\n 86- vara da Argentina - SPAIN \n 87- vara do Brasil - SPAIN \n 88- vara do Chile - SPAIN \n 89- vara da Colômbia - SPAIN \n 90- vara da Costa Rica - SPAIN \n 91- vara de Cuba - SPAIN \n 92- vara da República Dominicana - SPAIN \n 93- vara do Equador - SPAIN \n 94- vara de El Salvador - SPAIN ' \
+            '\n 95- vara da Guatemala - SPAIN \n 96- vara de Honduras - SPAIN \n 97- vara do México - SPAIN \n 98- vara da Nicarágua - SPAIN \n 99- vara do Panamá - SPAIN \n 100- vara do Paraguai - SPAIN \n 101- vara do Peru - peruano - SPAIN \n 102- vara do Peru - espanhol - SPAIN \n 103- vara do Uruguai - SPAIN \n 104- vara de São Tomé e Príncipe - SPAIN \n 105- vara da Venezuela - SPAIN')
+            print ('\n 106- ri - JAPAN \n 107- cho - JAPAN \n 108- jo - JAPAN \n 109- hiro - JAPAN \n 110- ken - JAPAN \n 111- shaku - JAPAN \n 112- sun - JAPAN \n 113- bu - JAPAN \n 114- rin - JAPAN \n 115- mo - JAPAN')
             print ('\n 116- li - CHINA 1915#1930 \n 117- yin - CHINA 1915#1930 \n 118- zhang - CHINA 1915#1930 \n 119- bu - CHINA 1915#1930 \n 120- chi - CHINA 1915#1930 \n 121- cun - CHINA 1915#1930 \n 122- fen - CHINA 1915#1930 \n 123- li - CHINA 1915#1930 \n 124- hao - CHINA 1915#1930 \n 125- si - CHINA 1915#1930 \n 126- hu - CHINA 1915#1930')
-            print ('\n 127- li - CHINA 1930#HOJE \n 128- dou - CHINA 1930#HOJE \n 129- sheng - CHINA 1930#HOJE \n 130- ge - CHINA 1930#HOJE \n 131- shao - CHINA 1930#HOJE \n 132- cuo - CHINA 1930#HOJE')
+            print ('\n 127- li - CHINA 1930#TODAY \n 128- dou - CHINA 1930#TODAY \n 129- sheng - CHINA 1930#TODAY \n 130- ge - CHINA 1930#TODAY \n 131- shao - CHINA 1930#TODAY \n 132- cuo - CHINA 1930#TODAY')
             print ('\n 133- cek - HONG KONG \n 134- tsun - HONG KONG \n 135- fan - HONG KONG')
-            print ('\n 136- yot - TAILÂNDIA \n 137- sen - TAILÂNDIA \n 138- wa - TAILÂNDIA \n 139- sok - TAILÂNDIA \n 140- khuep - TAILÂNDIA \n 141- nio - TAILÂNDIA \n 142- krabiat - TAILÂNDIA')
-            print ('\n 143- dioptria - ÓPTICA')
-            print ('\n 144- milha geográfica - GEOGRAFIA ALEMÃ')
-            print ('\n 145- U - COMPUTAÇÃO \n 146- HP - COMPUTAÇÃO')
+            print ('\n 136- yot - THAILAND \n 137- sen - THAILAND \n 138- wa - THAILAND \n 139- sok - THAILAND \n 140- khuep - THAILAND \n 141- nio - THAILAND \n 142- krabiat - THAILAND')
+            print ('\n 143- dioptria - OPTIC')
+            print ('\n 144- milha geográfica - GERMANY GEOGRAPHIC')
+            print ('\n 145- U - COMPUTER \n 146- HP - COMPUTER')
             print ('\n 147- paica - ATA \n 148- paica - PostScript - ATA \n 149- ponto - ATA \n 150- ponto - PostScript - ATA \n 151- px - ATA \n 152- twip - ATA \n')
             print ('\n 153- cícero - DIDOT \n 154- ponto - DIDOT \n')
-            print ('\n 155- ponto parisiense - CALÇADO EUROPEU')
-            print ('\n 156- z - ASTRONOMIA \n 157- pc - ASTRONOMIA \n 158- ano-luz - ASTRONOMIA \n 159- au - ASTRONOMIA \n 160- minuto-luz - ASTRONOMIA \n 161- segundo-luz - ASTRONOMIA ')
+            print ('\n 155- ponto parisiense - EUROPEAN SHOES')
+            print ('\n 156- z - ASTRONOMY \n 157- pc - ASTRONOMY \n 158- ano-luz - ASTRONOMY \n 159- au - ASTRONOMY \n 160- minuto-luz - ASTRONOMY \n 161- segundo-luz - ASTRONOMY ')
             print ('\n 162- microssegundo-luz - GRACE HOPPER \n 163- nanossegundo-luz - GRACE HOPPER \n 164- picossegundo-luz - GRACE HOPPER')
-            print ('\n 165- L - NATURAIS')
-            print ('\n 166- iteru - EGITO \n 167- knet - EGITO \n 168- nbiw - EGITO \n 169- meh niswt - EGITO \n 170- meh nedjes - EGITO \n 171- remen - EGITO \n 172- djeser - EGITO \n 173- pedj-aa - EGITO \n 174- pedj-sheser - EGITO \n 175- amem - EGITO \n 176- deret - EGITO \n 177- shesep - EGITO \n 178- djeba - EGITO \n')
-            print ('\n 179- schoinos - GRÉCIA \n 180- parasanges - GRÉCIA \n 181- dolichos - GRÉCIA \n 182- mílion - GRÉCIA \n 183- hippikon - GRÉCIA ' \
-            '\n 184- diaulos - GRÉCIA \n 185- stadion - GRÉCIA \n 186- estádio olímpico - GRÉCIA \n 187- estádio ático - GRÉCIA ' \
-            '\n 188- estádio ptolemaico - GRÉCIA \n 189- plethron - GRÉCIA \n 190- hamma - GRÉCIA \n 191- dekapous - GRÉCIA \n 192- akaina - GRÉCIA ' \
-            '\n 193- kalamos - GRÉCIA \n 194- orgyia - GRÉCIA \n 195- diploun bēma - GRÉCIA \n 196- haploun bēma - GRÉCIA \n 197- pēchys - GRÉCIA ' \
-            '\n 198- pygōn - GRÉCIA \n 199- pygmē - GRÉCIA \n 200- pous - GRÉCIA \n 201- spithamē - GRÉCIA \n 202- orthodōron - GRÉCIA \n 203- lichas - GRÉCIA ' \
-            '\n 204- hemipodion - GRÉCIA \n 205- dichas - GRÉCIA \n 206- dōron - GRÉCIA \n 207- palaiste - GRÉCIA \n 208- kondylos - GRÉCIA \n 209- daktylos - GRÉCIA')
-            print ('\n 210- schœnus - ROMA \n 211- leuga - ROMA \n 212- mille passus - ROMA \n 213- stadium - ROMA \n 214- actus - ROMA \n 215- decempada - ROMA ' \
-            '\n 216- pertica - ROMA \n 217- passus - ROMA \n 218- pes sestertius - ROMA \n 219- gradus - ROMA \n 220- cubitus - ROMA \n 221- palmipes - ROMA ' \
-            '\n 222- pes - ROMA \n 223- palmus major - ROMA \n 224- palmus - ROMA \n 225- uncia - ROMA \n 226- pollex - ROMA \n 227- digitus - ROMA')
-            print ('\n 228- legua de por grado - ESPANHA ANTIGA \n 229- legua marina - ESPANHA ANTIGA \n 230- legua - ESPANHA ANTIGA \n 231- milla marina - ESPANHA ANTIGA \n 232- milla - ESPANHA ANTIGA \n 233- cuerda de Valencia - ESPANHA ANTIGA \n 234- cuerda - ESPANHA ANTIGA \n 235- estadal - ESPANHA ANTIGA \n 236- braza - ESPANHA ANTIGA \n 237- paso - ESPANHA ANTIGA \n 238- vara - ESPANHA ANTIGA ' \
-            '\n 239- codo de ribera - ESPANHA ANTIGA \n 240- codo - ESPANHA ANTIGA \n 241- pie - ESPANHA ANTIGA \n 242- palmo - ESPANHA ANTIGA \n 243- coto - ESPANHA ANTIGA \n 244- pulgada - ESPANHA ANTIGA \n 245- linea - ESPANHA ANTIGA \n 246- punto - ESPANHA ANTIGA')
-            print ('\n 247- braça - PORTUGAL ANTIGO \n 248- toesa - PORTUGAL ANTIGO \n 249- passo geométrico - PORTUGAL ANTIGO \n 250- vara - PORTUGAL ANTIGO \n 251- côvado - PORTUGAL ANTIGO \n 252- pé - PORTUGAL ANTIGO \n 253- palmo de craveira - PORTUGAL ANTIGO \n 254- polegada - PORTUGAL ANTIGO \n 255- linha - PORTUGAL ANTIGO \n 256- ponto - PORTUGAL ANTIGO')
-            print ('\n 257- lieue commune - FRANCÊS ANTIGO \n 258- lieue marine - FRANCÊS ANTIGO \n 259- lieue de post - FRANCÊS ANTIGO \n 260- lieue metrique - FRANCÊS ANTIGO \n 261- arpent - FRANCÊS ANTIGO \n 262- perche - FRANCÊS ANTIGO \n 263- toise - FRANCÊS ANTIGO \n 264- pied - FRANCÊS ANTIGO \n 265- pouce - FRANCÊS ANTIGO \n 266- linha - FRANCÊS ANTIGO')
-            print ('\n 267- milha - RÚSSIA ANTIGA \n 268- verst - RÚSSIA ANTIGA \n 269- mezhevaya verst - RÚSSIA ANTIGA \n 270- kosaya sazhen - RÚSSIA ANTIGA \n 271- sazhen - RÚSSIA ANTIGA \n 272- makhovaya sazhen - RÚSSIA ANTIGA \n 273- arshin - RÚSSIA ANTIGA \n 274- lokot - RÚSSIA ANTIGA \n 275- pé - RÚSSIA ANTIGA \n 276- pyad - RÚSSIA ANTIGA \n 277- vershok - RÚSSIA ANTIGA \n 278- polegada - RÚSSIA ANTIGA \n 279- linha - RÚSSIA ANTIGA')
-            print ('\n 280- meile - PRÚSSIA \n 281- ruthe - PRÚSSIA \n 282- elle - PRÚSSIA \n 283- fuss - PRÚSSIA \n 284- zoll - PRÚSSIA \n 285- linie - PRÚSSIA')
-            print ('\n 286- meile - ÁUSTRIA ANTIGA \n 287- ruthe - ÁUSTRIA ANTIGA \n 288- klafner - ÁUSTRIA ANTIGA \n 289- fuss - ÁUSTRIA ANTIGA \n 290- zoll - ÁUSTRIA ANTIGA \n 291- linie - ÁUSTRIA ANTIGA \n 292- punkt - ÁUSTRIA ANTIGA')
-            print ('\n 293- nymil - SUÉCIA ANTIGA \n 294- milha - SUÉCIA ANTIGA \n 295- fjärdingsväg - SUÉCIA ANTIGA ' \
-            '\n 296- rev anterior a 1855 - SUÉCIA ANTIGA \n 297- rev posterior a 1855 - SUÉCIA ANTIGA \n 298- stång - SUÉCIA ANTIGA ' \
-            '\n 299- famn - SUÉCIA ANTIGA \n 300- aln - SUÉCIA ANTIGA \n 301- fot - SUÉCIA ANTIGA \n 302- kvarter - SUÉCIA ANTIGA ' \
-            '\n 303- tvärhand - SUÉCIA ANTIGA \n 304- tum anterior a 1855 - SUÉCIA ANTIGA \n 305- tum posterior a 1855 - SUÉCIA ANTIGA ' \
-            '\n 306- linje anterior a 1855 - SUÉCIA ANTIGA \n 307- linje posterior a 1855 - SUÉCIA ANTIGA')
-            print ('\n 308- côvado - BÍBLIA \n 309- palmo - BÍBLIA \n 310- tephach - BÍBLIA \n 311- etzbah - BÍBLIA')
+            print ('\n 165- L - NATURALS')
+            print ('\n 166- iteru - EGYPT \n 167- knet - EGYPT \n 168- nbiw - EGYPT \n 169- meh niswt - EGYPT \n 170- meh nedjes - EGYPT \n 171- remen - EGYPT \n 172- djeser - EGYPT \n 173- pedj-aa - EGYPT \n 174- pedj-sheser - EGYPT \n 175- amem - EGYPT \n 176- deret - EGYPT \n 177- shesep - EGYPT \n 178- djeba - EGYPT \n')
+            print ('\n 179- schoinos - GREECE \n 180- parasanges - GREECE \n 181- dolichos - GREECE \n 182- mílion - GREECE \n 183- hippikon - GREECE ' \
+            '\n 184- diaulos - GREECE \n 185- stadion - GREECE \n 186- estádio olímpico - GREECE \n 187- estádio ático - GREECE ' \
+            '\n 188- estádio ptolemaico - GREECE \n 189- plethron - GREECE \n 190- hamma - GREECE \n 191- dekapous - GREECE \n 192- akaina - GREECE ' \
+            '\n 193- kalamos - GREECE \n 194- orgyia - GREECE \n 195- diploun bēma - GREECE \n 196- haploun bēma - GREECE \n 197- pēchys - GREECE ' \
+            '\n 198- pygōn - GREECE \n 199- pygmē - GREECE \n 200- pous - GREECE \n 201- spithamē - GREECE \n 202- orthodōron - GREECE \n 203- lichas - GREECE ' \
+            '\n 204- hemipodion - GREECE \n 205- dichas - GREECE \n 206- dōron - GREECE \n 207- palaiste - GREECE \n 208- kondylos - GREECE \n 209- daktylos - GREECE')
+            print ('\n 210- schœnus - ROME \n 211- leuga - ROME \n 212- mille passus - ROME \n 213- stadium - ROME \n 214- actus - ROME \n 215- decempada - ROME ' \
+            '\n 216- pertica - ROME \n 217- passus - ROME \n 218- pes sestertius - ROME \n 219- gradus - ROME \n 220- cubitus - ROME \n 221- palmipes - ROME ' \
+            '\n 222- pes - ROME \n 223- palmus major - ROME \n 224- palmus - ROME \n 225- uncia - ROME \n 226- pollex - ROME \n 227- digitus - ROME')
+            print ('\n 228- legua de por grado - ANCIENT SPAIN \n 229- legua marina - ANCIENT SPAIN \n 230- legua - ANCIENT SPAIN \n 231- milla marina - ANCIENT SPAIN \n 232- milla - ANCIENT SPAIN \n 233- cuerda de Valencia - ANCIENT SPAIN \n 234- cuerda - ANCIENT SPAIN \n 235- estadal - ANCIENT SPAIN \n 236- braza - ANCIENT SPAIN \n 237- paso - ANCIENT SPAIN \n 238- vara - ANCIENT SPAIN ' \
+            '\n 239- codo de ribera - ANCIENT SPAIN \n 240- codo - ANCIENT SPAIN \n 241- pie - ANCIENT SPAIN \n 242- palmo - ANCIENT SPAIN \n 243- coto - ANCIENT SPAIN \n 244- pulgada - ANCIENT SPAIN \n 245- linea - ANCIENT SPAIN \n 246- punto - ANCIENT SPAIN')
+            print ('\n 247- braça - ANCIENT PORTUGAL \n 248- toesa - ANCIENT PORTUGAL \n 249- passo geométrico - ANCIENT PORTUGAL \n 250- vara - ANCIENT PORTUGAL \n 251- côvado - ANCIENT PORTUGAL \n 252- pé - ANCIENT PORTUGAL \n 253- palmo de craveira - ANCIENT PORTUGAL \n 254- polegada - ANCIENT PORTUGAL \n 255- linha - ANCIENT PORTUGAL \n 256- ponto - ANCIENT PORTUGAL')
+            print ('\n 257- lieue commune - ANCIENT FRANCE \n 258- lieue marine - ANCIENT FRANCE \n 259- lieue de post - ANCIENT FRANCE \n 260- lieue metrique - ANCIENT FRANCE \n 261- arpent - ANCIENT FRANCE \n 262- perche - ANCIENT FRANCE \n 263- toise - ANCIENT FRANCE \n 264- pied - ANCIENT FRANCE \n 265- pouce - ANCIENT FRANCE \n 266- linha - ANCIENT FRANCE')
+            print ('\n 267- milha - ANCIENT RUSSIA \n 268- verst - ANCIENT RUSSIA \n 269- mezhevaya verst - ANCIENT RUSSIA \n 270- kosaya sazhen - ANCIENT RUSSIA \n 271- sazhen - ANCIENT RUSSIA \n 272- makhovaya sazhen - ANCIENT RUSSIA \n 273- arshin - ANCIENT RUSSIA \n 274- lokot - ANCIENT RUSSIA \n 275- pé - ANCIENT RUSSIA \n 276- pyad - ANCIENT RUSSIA \n 277- vershok - ANCIENT RUSSIA \n 278- polegada - ANCIENT RUSSIA \n 279- linha - ANCIENT RUSSIA')
+            print ('\n 280- meile - ANCIENT PRUSSIA \n 281- ruthe - ANCIENT PRUSSIA \n 282- elle - ANCIENT PRUSSIA \n 283- fuss - ANCIENT PRUSSIA \n 284- zoll - ANCIENT PRUSSIA \n 285- linie - ANCIENT PRUSSIA')
+            print ('\n 286- meile - ANCIENT AUSTRIA \n 287- ruthe - ANCIENT AUSTRIA \n 288- klafner - ANCIENT AUSTRIA \n 289- fuss - ANCIENT AUSTRIA \n 290- zoll - ANCIENT AUSTRIA \n 291- linie - ANCIENT AUSTRIA \n 292- punkt - ANCIENT AUSTRIA')
+            print ('\n 293- nymil - ANCIENT SWEDEN \n 294- milha - ANCIENT SWEDEN \n 295- fjärdingsväg - ANCIENT SWEDEN ' \
+            '\n 296- rev anterior a 1855 - ANCIENT SWEDEN \n 297- rev posterior a 1855 - ANCIENT SWEDEN \n 298- stång - ANCIENT SWEDEN ' \
+            '\n 299- famn - ANCIENT SWEDEN \n 300- aln - ANCIENT SWEDEN \n 301- fot - ANCIENT SWEDEN \n 302- kvarter - ANCIENT SWEDEN ' \
+            '\n 303- tvärhand - ANCIENT SWEDEN \n 304- tum anterior a 1855 - ANCIENT SWEDEN \n 305- tum posterior a 1855 - ANCIENT SWEDEN ' \
+            '\n 306- linje anterior a 1855 - ANCIENT SWEDEN\n 307- linje posterior a 1855 - ANCIENT SWEDEN')
+            print ('\n 308- côvado - BIBLE \n 309- palmo - BIBLE \n 310- tephach - BIBLE \n 311- etzbah - BIBLE')
 
             opcao = input('\nVocê deseja converter km para qual unidade? ').strip()
 
@@ -2428,10 +2428,10 @@ while (repeat=="Yes"):
             hv = n1 / 10 * 7716
             hw = n1 * 15432
             print('\nOpções de conversão:')
-            print ('\n 1- kT = Quilotonne (t) - COMUM \n 2- T = Tonne (t) - COMUM \n 3- kg = Quilograma (kg) - COMUM \n 4- g = Grama (g) - COMUM ' \
-            '\n 5- cg = Centigrama (cg) - COMUM \n 6- mg = Miligrama (mg) - COMUM \n 7- mcg = Micrograma (mcg) - COMUM \n 8- N = Newton (N) - COMUM ' \
-            '\n 9- kN = Quilonewton (kN) - COMUM \n 10- ct = Quilate (ct) - COMUM \n 11- centner métrico = Centner métrico - COMUM ' \
-            '\n 12- quintal métrico = Quintal métrico - COMUM \n 13- amu = Unidade de massa atômica (amu) - COMUM \n 14- M = Massa molar (M) - COMUM')
+            print ('\n 1- kT = Quilotonne (t) - COMMOM \n 2- T = Tonne (t) - COMMOM \n 3- kg = Quilograma (kg) - COMMOM \n 4- g = Grama (g) - COMMOM ' \
+            '\n 5- cg = Centigrama (cg) - COMMOM \n 6- mg = Miligrama (mg) - COMMOM \n 7- mcg = Micrograma (mcg) - COMMOM \n 8- N = Newton (N) - COMMOM ' \
+            '\n 9- kN = Quilonewton (kN) - COMMOM \n 10- ct = Quilate (ct) - COMMOM \n 11- centner métrico = Centner métrico - COMMOM ' \
+            '\n 12- quintal métrico = Quintal métrico - COMMOM \n 13- amu = Unidade de massa atômica (amu) - COMMOM \n 14- M = Massa molar (M) - COMMOM')
             print ('\n 15- lb = Libra (lb) - APOTHECARIES \n 16- onça = Onça (oz) - APOTHECARIES \n 17- dracma = Dracma (dr) - APOTHECARIES \n 18- escrópulo = Escrópulo (scr) - APOTHECARIES ' \
             '\n 19- grão = Grão (gr) - APOTHECARIES')
             print ('\n 20- lb = Libra (lb) - TROY \n 21- ozt = Onça troy (ozt) - TROY \n 22- dwt = Pennyweight (dwt) - TROY \n 23- ct = Quilate (ct) - TROY ' \
@@ -2441,33 +2441,33 @@ while (repeat=="Yes"):
             '\n 33- st = Stone (st) - AVOIRDUPOIS \n 34- lb = Libra (lb) - AVOIRDUPOIS \n 35- oz = Onça (oz) - AVOIRDUPOIS \n 36- dr = Dracma (dr) - AVOIRDUPOIS \n 37- gr = Grão (gr) - AVOIRDUPOIS')
             print ('\n 38- @ = Arroba (@) - PORTUGAL \n 39- T = Tonelada (T) - PORTUGAL \n 40- quintal = Quintal (quintal) - PORTUGAL \n 41- arrátel = Arrátel (arrátel) - PORTUGAL ' \
             '\n 42- quarta = Quarta (quarta) - PORTUGAL \n 43- onça = Onça (onça) - PORTUGAL \n 44- oitava = Oitava (oitava) - PORTUGAL \n 45- escrópulo = Escrópulo (escrópulo) - PORTUGAL \n 46- grão = Grão (grão) - PORTUGAL')
-            print ('\n 47- T = Tonelada (T) - ESPANHA \n 48- alqueire de trigo = Alqueire de trigo (alqueire de trigo) - ESPANHA \n 49- alqueire de centeio = Alqueire de centeio (alqueire de centeio) - ESPANHA \n 50- alqueire de cevada = Alqueire de cevada (alqueire de cevada) - ESPANHA ' \
-            '\n 51- quintal = Quintal (quintal) - ESPANHA \n 52- @ = Arroba (@) - ESPANHA \n 53- £ = Libra (£) - ESPANHA \n 54- marco = Marco (marco) - ESPANHA \n 55- cuarterón = Cuarterón (cuarterón) - ESPANHA \n 56- onça = Onça (onça) - ESPANHA ' \
-            '\n 57- oitava = Oitava (oitava) - ESPANHA \n 58- adame = Adame (adame) - ESPANHA \n 59- grão = Grão (grão) - ESPANHA')
-            print ('\n 60- quintal = Quintal (quintal) - FRANÇA \n 61- £ = Libra (£) - FRANÇA')
-            print ('\n 62- berkovets = Berkovets (berkovets) - RÚSSIA \n 63- pud = Pud (pud) - RÚSSIA \n 64- £ = Libra (£) - RÚSSIA \n 65- lot = Lot (lot) - RÚSSIA \n 66- zolotnik = Zolotnik (zolotnik) - RÚSSIA \n 67- dolya = Dolya (dolya) - RÚSSIA')
-            print ('\n 68- schiffspfund = Schiffspfund (schiffspfund) - PRÚSSIA \n 69- doppelzentner = Doppelzentner (doppelzentner) - PRÚSSIA \n 70- zentner = Zentner (zentner) - PRÚSSIA \n 71- stain = Stain (stain) - PRÚSSIA \n 72- pfund = Pfund (pfund) - PRÚSSIA \n 73- mark = Mark (mark) - PRÚSSIA ' \
-            '\n 74- unze = Unze (unze) - PRÚSSIA \n 75- loth = Loth (loth) - PRÚSSIA \n 76- quentchen = Quentchen (quentchen) - PRÚSSIA \n 77- quint = Quint (quint) - PRÚSSIA \n 78- pfennig = Pfennig (pfennig) - PRÚSSIA \n 79- gran = Gran (gran) - PRÚSSIA')
-            print ('\n 80- kauch = Kauch (kauch) - ÁUSTRIA \n 81- saum = Saum (saum) - ÁUSTRIA \n 82- zentner = Zentner (zentner) - ÁUSTRIA \n 83- stain = Stain (stain) - ÁUSTRIA \n 84- pfund = Pfund (pfund) - ÁUSTRIA \n 85- mark = Mark (mark) - ÁUSTRIA ' \
-            '\n 86- vierding = Vierding (vierding) - ÁUSTRIA \n 87- unze = Unze (unze) - ÁUSTRIA \n 88- loth = Loth (loth) - ÁUSTRIA \n 89- quentchen = Quentchen (quentchen) - ÁUSTRIA \n 90- denzt = Denzt (denzt) - ÁUSTRIA')
-            print ('\n 91- skeppspund = Skeppspund (skeppspund) - SUÉCIA \n 92- lispund = Lispund (lispund) - SUÉCIA \n 93- bismerpund = Bismerpund (bismerpund) - SUÉCIA \n 94- skålpund = Skålpund (skålpund) - SUÉCIA \n 95- mark = Mark (mark) - SUÉCIA \n 96- ort = Ort (ort) - SUÉCIA')
+            print ('\n 47- T = Tonelada (T) - SPAIN \n 48- alqueire de trigo = Alqueire de trigo (alqueire de trigo) - SPAIN \n 49- alqueire de centeio = Alqueire de centeio (alqueire de centeio) - SPAIN \n 50- alqueire de cevada = Alqueire de cevada (alqueire de cevada) - SPAIN ' \
+            '\n 51- quintal = Quintal (quintal) - SPAIN \n 52- @ = Arroba (@) - SPAIN \n 53- £ = Libra (£) - SPAIN \n 54- marco = Marco (marco) - SPAIN \n 55- cuarterón = Cuarterón (cuarterón) - SPAIN \n 56- onça = Onça (onça) - SPAIN ' \
+            '\n 57- oitava = Oitava (oitava) - SPAIN \n 58- adame = Adame (adame) - SPAIN \n 59- grão = Grão (grão) - SPAIN')
+            print ('\n 60- quintal = Quintal (quintal) - FRANCE \n 61- £ = Libra (£) - FRANCE')
+            print ('\n 62- berkovets = Berkovets (berkovets) - RUSSIA \n 63- pud = Pud (pud) - RUSSIA \n 64- £ = Libra (£) - RUSSIA \n 65- lot = Lot (lot) - RUSSIA \n 66- zolotnik = Zolotnik (zolotnik) - RUSSIA \n 67- dolya = Dolya (dolya) - RUSSIA')
+            print ('\n 68- schiffspfund = Schiffspfund (schiffspfund) - PRUSSIA \n 69- doppelzentner = Doppelzentner (doppelzentner) - PRUSSIA \n 70- zentner = Zentner (zentner) - PRUSSIA \n 71- stain = Stain (stain) - PRUSSIA \n 72- pfund = Pfund (pfund) - PRUSSIA \n 73- mark = Mark (mark) - PRUSSIA ' \
+            '\n 74- unze = Unze (unze) - PRUSSIA \n 75- loth = Loth (loth) - PRUSSIA \n 76- quentchen = Quentchen (quentchen) - PRUSSIA \n 77- quint = Quint (quint) - PRUSSIA \n 78- pfennig = Pfennig (pfennig) - PRUSSIA \n 79- gran = Gran (gran) - PRUSSIA')
+            print ('\n 80- kauch = Kauch (kauch) - AUSTRIA \n 81- saum = Saum (saum) - AUSTRIA \n 82- zentner = Zentner (zentner) - AUSTRIA \n 83- stain = Stain (stain) - AUSTRIA \n 84- pfund = Pfund (pfund) - AUSTRIA \n 85- mark = Mark (mark) - AUSTRIA ' \
+            '\n 86- vierding = Vierding (vierding) - AUSTRIA \n 87- unze = Unze (unze) - AUSTRIA \n 88- loth = Loth (loth) - AUSTRIA \n 89- quentchen = Quentchen (quentchen) - AUSTRIA \n 90- denzt = Denzt (denzt) - AUSTRIA')
+            print ('\n 91- skeppspund = Skeppspund (skeppspund) - SWEDEN \n 92- lispund = Lispund (lispund) - SWEDEN \n 93- bismerpund = Bismerpund (bismerpund) - SWEDEN \n 94- skålpund = Skålpund (skålpund) - SWEDEN \n 95- mark = Mark (mark) - SWEDEN \n 96- ort = Ort (ort) - SWEDEN')
             print ('\n 97- jin = Jin (jin) - CHINA 1915#1930 \n 98- liang = Liang (liang) - CHINA 1915#1930 \n 99- qian = Qian (qian) - CHINA 1915#1930 \n 100- fen = Fen (fen) - CHINA 1915#1930 \n 101- li = Li (li) - CHINA 1915#1930 \n 102- hao = Hao (hao) - CHINA 1915#1930')
             print ('\n 103- dan = Dan (dan) - CHINA 1930#1959 \n 104- jin = Jin (jin) - CHINA 1930#1959 \n 105- liang = Liang (liang) - CHINA 1930#1959 \n 106- qian = Qian (qian) - CHINA 1930#1959 \n 107- fen = Fen (fen) - CHINA 1930#1959 \n 108- li = Li (li) - CHINA 1930#1959 \n 109- hao = Hao (hao) - CHINA 1930#1959 \n 110- si = Si (si) - CHINA 1930#1959')
-            print ('\n 111- dan = Dan (dan) - CHINA 1959#HOJE \n 112- jin = Jin (jin) - CHINA 1959#HOJE \n 113- liang = Liang (liang) - CHINA 1959#HOJE \n 114- qian = Qian (qian) - CHINA 1959#HOJE \n 115- fen = Fen (fen) - CHINA 1959#HOJE \n 116- li = Li (li) - CHINA 1959#HOJE \n 117- hao = Hao (hao) - CHINA 1959#HOJE \n 118- si = Si (si) - CHINA 1959#HOJE \n 119- hu = Hu (hu) - CHINA 1959#HOJE')
-            print ('\n 120- T curta - EUA \n 121- lb = Libra (lb) - EUA \n 122- oz = Onça (oz) - EUA') 
+            print ('\n 111- dan = Dan (dan) - CHINA 1959#TODAY \n 112- jin = Jin (jin) - CHINA 1959#TODAY \n 113- liang = Liang (liang) - CHINA 1959#TODAY \n 114- qian = Qian (qian) - CHINA 1959#TODAY \n 115- fen = Fen (fen) - CHINA 1959#TODAY \n 116- li = Li (li) - CHINA 1959#TODAY \n 117- hao = Hao (hao) - CHINA 1959#TODAY \n 118- si = Si (si) - CHINA 1959#TODAY \n 119- hu = Hu (hu) - CHINA 1959#TODAY')
+            print ('\n 120- T curta - USA \n 121- lb = Libra (lb) - USA \n 122- oz = Onça (oz) - USA') 
             print ('\n 123- picul - HONG KONG \n 124- catty - HONG KONG \n 125- tael - HONG KONG \n 126- mace - HONG KONG \n 127- candareen - HONG KONG \n 128- tael troy - HONG KONG \n 129- mace troy - HONG KONG \n 130- candareen troy - HONG KONG')
-            print ('\n 131- kan - JAPÃO \n 132- kin - JAPÃO \n 133- nyakume - JAPÃO \n 134- monnme - JAPÃO \n 135- fun - JAPÃO')
-            print ('\n 136- candy - ÍNDIA \n 137- maund - ÍNDIA \n 138- dhurra - ÍNDIA \n 139- halk - ÍNDIA \n 140- sèr - ÍNDIA \n 141- powa - ÍNDIA \n 142- chittak - ÍNDIA \n 143- parah - ÍNDIA \n 144- tank - ÍNDIA \n 145- tolä - ÍNDIA \n 146- māshā - ÍNDIA \n 147- rattī - ÍNDIA \n')
-            print ('\n 148- hap - TAILÂNDIA \n 149- chang - TAILÂNDIA \n 150- tamlueng - TAILÂNDIA \n 151- baht - TAILÂNDIA \n 152- baht ouro - TAILÂNDIA \n 153- mayon - TAILÂNDIA ' \
-            '\n 154- salueng - TAILÂNDIA \n 155- fueang - TAILÂNDIA \n 156- seek - TAILÂNDIA \n 157- siao - TAILÂNDIA \n 158- ath - TAILÂNDIA \n 159- solos - TAILÂNDIA \n 160- bia - TAILÂNDIA')
-            print ('\n 161- £ - ROMA \n 162- onça - ROMA \n 163- semionça - ROMA \n 164- duella - ROMA \n 165- sicílico - ROMA \n 166- sextula - ROMA \n 167- dracma - ROMA \n 168- semisextula - ROMA ' \
-            '\n 169- escrópulo - ROMA \n 170- óbolo - ROMA \n 171- síliqua - ROMA \n 172- deunx - ROMA \n 173- dextans - ROMA \n 174- dodrans - ROMA \n 175- bes - ROMA \n 176- septunx - ROMA \n 177- semisse - ROMA \n 178- quincunx - ROMA \n 179- triente - ROMA \n 180- quadrante - ROMA \n 181- terúncio - ROMA \n 182- sextante - ROMA \n 183- sescúncia - ROMA')
-            print ('\n 184- talento - GRÉCIA EGINÉTICO \n 185- mina - GRÉCIA EGINÉTICO \n 186- decadracma - GRÉCIA EGINÉTICO \n 187- tetradracma - GRÉCIA EGINÉTICO \n 188- didracma - GRÉCIA EGINÉTICO ' \
-            '\n 189- estáter - GRÉCIA EGINÉTICO \n 190- dracma - GRÉCIA EGINÉTICO \n 191- tetróbolo - GRÉCIA EGINÉTICO \n 192- trióbolo - GRÉCIA EGINÉTICO \n 193- dióbolo - GRÉCIA EGINÉTICO \n 194- óbolo - GRÉCIA EGINÉTICO \n 195- tritartemorion - GRÉCIA EGINÉTICO \n 196- hemióbolo - GRÉCIA EGINÉTICO \n 197- trihemitetartemorion - GRÉCIA EGINÉTICO \n 198- tetartemorion - GRÉCIA EGINÉTICO \n 199- hemitetartemorion - GRÉCIA EGINÉTICO')
-            print ('\n 200- talento - GRÉCIA ÁTICO \n 201- mina - GRÉCIA ÁTICO \n 202- decadracma - GRÉCIA ÁTICO \n 203- tetradracma - GRÉCIA ÁTICO \n 204- didracma - GRÉCIA ÁTICO ' \
-            '\n 205- estáter - GRÉCIA ÁTICO \n 206- dracma - GRÉCIA ÁTICO \n 207- tetróbolo - GRÉCIA ÁTICO \n 208- trióbolo - GRÉCIA ÁTICO \n 209- dióbolo - GRÉCIA ÁTICO \n 210- óbolo - GRÉCIA ÁTICO \n 211- tritartemorion - GRÉCIA ÁTICO \n 212- hemióbolo - GRÉCIA ÁTICO \n 213- trihemitetartemorion - GRÉCIA ÁTICO \n 214- tetartemorion - GRÉCIA ÁTICO \n 215- hemitetartemorion - GRÉCIA ÁTICO')
-            print ('\n 216- metical - FÉ BAHÁ´I \n 217- nakhud - FÉ BAHÁ´I')
-            print ('\n 218- talento - BÍBLIA \n 219- mina - BÍBLIA \n 220- siclo - BÍBLIA \n 221- pim - BÍBLIA \n 222- beca - BÍBLIA \n 223- gera - BÍBLIA')
+            print ('\n 131- kan - JAPAN \n 132- kin - JAPAN \n 133- nyakume - JAPAN \n 134- monnme - JAPAN \n 135- fun - JAPAN')
+            print ('\n 136- candy - INDIA \n 137- maund - INDIA \n 138- dhurra - INDIA \n 139- halk - INDIA \n 140- sèr - INDIA \n 141- powa - INDIA \n 142- chittak - INDIA \n 143- parah - INDIA \n 144- tank - INDIA \n 145- tolä - INDIA \n 146- māshā - INDIA \n 147- rattī - INDIA \n')
+            print ('\n 148- hap - THAILAND \n 149- chang - THAILAND \n 150- tamlueng - THAILAND \n 151- baht - THAILAND \n 152- baht ouro - THAILAND \n 153- mayon - THAILAND ' \
+            '\n 154- salueng - THAILAND \n 155- fueang - THAILAND \n 156- seek - THAILAND \n 157- siao - THAILAND \n 158- ath - THAILAND \n 159- solos - THAILAND \n 160- bia - THAILAND')
+            print ('\n 161- £ - ROME \n 162- onça - ROME \n 163- semionça - ROME \n 164- duella - ROME \n 165- sicílico - ROME \n 166- sextula - ROME \n 167- dracma - ROME \n 168- semisextula - ROME ' \
+            '\n 169- escrópulo - ROME \n 170- óbolo - ROME \n 171- síliqua - ROME \n 172- deunx - ROME \n 173- dextans - ROME \n 174- dodrans - ROME \n 175- bes - ROME \n 176- septunx - ROME \n 177- semisse - ROME \n 178- quincunx - ROME \n 179- triente - ROME \n 180- quadrante - ROME \n 181- terúncio - ROME \n 182- sextante - ROME \n 183- sescúncia - ROME')
+            print ('\n 184- talento - EGINETIC GREECE \n 185- mina - EGINETIC GREECE \n 186- decadracma - EGINETIC GREECE \n 187- tetradracma - EGINETIC GREECE \n 188- didracma - EGINETIC GREECE ' \
+            '\n 189- estáter - EGINETIC GREECE \n 190- dracma - EGINETIC GREECE \n 191- tetróbolo - EGINETIC GREECE \n 192- trióbolo - EGINETIC GREECE \n 193- dióbolo - EGINETIC GREECE \n 194- óbolo - EGINETIC GREECE \n 195- tritartemorion - EGINETIC GREECE \n 196- hemióbolo - EGINETIC GREECE \n 197- trihemitetartemorion - EGINETIC GREECE \n 198- tetartemorion - EGINETIC GREECE \n 199- hemitetartemorion - EGINETIC GREECE')
+            print ('\n 200- talento - ATTIC GREECE \n 201- mina - ATTIC GREECE \n 202- decadracma - ATTIC GREECE \n 203- tetradracma - ATTIC GREECE \n 204- didracma - ATTIC GREECE ' \
+            '\n 205- estáter - ATTIC GREECE \n 206- dracma - ATTIC GREECE \n 207- tetróbolo - ATTIC GREECE \n 208- trióbolo - ATTIC GREECE \n 209- dióbolo - ATTIC GREECE \n 210- óbolo - ATTIC GREECE \n 211- tritartemorion - ATTIC GREECE \n 212- hemióbolo - ATTIC GREECE \n 213- trihemitetartemorion - ATTIC GREECE \n 214- tetartemorion - ATTIC GREECE \n 215- hemitetartemorion - ATTIC GREECE')
+            print ('\n 216- metical - FAITH BAHÁ´I \n 217- nakhud - FAITH BAHÁ´I')
+            print ('\n 218- talento - BIBLE \n 219- mina - BIBLE \n 220- siclo - BIBLE \n 221- pim - BIBLE \n 222- beca - BIBLE \n 223- gera - BIBLE')
 
             opcao = input('\nVocê deseja converter kg para qual unidade? ').strip()
 
