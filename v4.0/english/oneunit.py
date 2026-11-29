@@ -146,32 +146,32 @@ while (repeat=="Yes"):
 
             ec = n1 / 1000000000000000000000000000000000000000000000000000000000000000000000000 * 3828
 
-            print('\nOpções de conversão:')
-            print ('\n 1- m² - MEDIDAS MÉTRICAS \n 2- dm² - MEDIDAS MÉTRICAS \n 3- cm² - MEDIDAS MÉTRICAS \n 4- mm² - MEDIDAS MÉTRICAS \n 5- b - MEDIDAS MÉTRICAS \n 6- km² - MEDIDAS MÉTRICAS \n 7- hectare - MEDIDAS MÉTRICAS \n 8- decare - MEDIDAS MÉTRICAS \n 9- a - MEDIDAS MÉTRICAS')
-            print ('\n 10- township - EUA E INGLATERRA \n 11- milha quadrada - EUA E INGLATERRA \n 12- homestead - EUA E INGLATERRA \n 13- acre - EUA E INGLATERRA \n 14- rood - EUA E INGLATERRA \n 15- rod quadrado - EUA E INGLATERRA \n 16- perch - EUA E INGLATERRA \n 17- yd² - EUA E INGLATERRA \n 18- ft² - EUA E INGLATERRA \n 19- in² - EUA E INGLATERRA \n 20- th² - EUA E INGLATERRA')
-            print ('\n 21- shaku - JAPÃO \n 22- go - JAPÃO \n 23- jo - JAPÃO \n 24- tsubo - JAPÃO \n 25- bu - JAPÃO \n 26- se - JAPÃO \n 27- tan - JAPÃO \n 28- cho - JAPÃO')
+            print('\nConversion options:')
+            print ('\n 1- m² - METRIC UNITS \n 2- dm² - METRIC UNITS \n 3- cm² - METRIC UNITS \n 4- mm² - METRIC UNITS \n 5- b - METRIC UNITS \n 6- km² - METRIC UNITS \n 7- hectare - METRIC UNITS \n 8- decare - METRIC UNITS \n 9- a - METRIC UNITS')
+            print ('\n 10- township - USA AND ENGLAND \n 11- square mile - USA AND ENGLAND \n 12- homestead - USA AND ENGLAND \n 13- acre - USA AND ENGLAND \n 14- rood - USA AND ENGLAND \n 15- square rod - USA AND ENGLAND \n 16- perch - USA AND ENGLAND \n 17- yd² - USA AND ENGLAND \n 18- ft² - USA AND ENGLAND \n 19- in² - USA AND ENGLAND \n 20- th² - USA AND ENGLAND')
+            print ('\n 21- shaku - JAPAN \n 22- go - JAPAN \n 23- jo - JAPAN \n 24- tsubo - JAPAN \n 25- bu - JAPAN \n 26- se - JAPAN \n 27- tan - JAPAN \n 28- cho - JAPAN')
             print ('\n 29- qing - CHINA 1915#1930 \n 30- mu - CHINA 1915#1930 \n 31- fen - CHINA 1915#1930 \n 32- fang zhang - CHINA 1915#1930 \n 33- li - CHINA 1915#1930 \n 34- hao - CHINA 1915#1930 \n 35- fang chi - CHINA 1915#1930 \n 36- fang cun - CHINA 1915#1930')
-            print ('\n 37- qing - CHINA 1930#HOJE \n 38- mu - CHINA 1930#HOJE \n 39- fen - CHINA 1930#HOJE \n 40- fang zhang - CHINA 1930#HOJE \n 41- li - CHINA 1930#HOJE \n 42- hao - CHINA 1930#HOJE \n 43- fang chi - CHINA 1930#HOJE \n 44- fang cun - CHINA 1930#HOJE')
-            print ('\n 45- rai - TAILÂNDIA \n 46- ngan - TAILÂNDIA \n 47- tarang wah - TAILÂNDIA')
-            print ('\n 48- plethron - GRÉCIA \n 49- aroura - GRÉCIA \n 50- hektos - GRÉCIA \n 51- hēmiektos - GRÉCIA \n 52- dodecaorgion - GRÉCIA \n 53- decaorgion - GRÉCIA \n 54- akaina - GRÉCIA \n 55- hexapodēs ou orgya - GRÉCIA \n 56- bema ou diploum - GRÉCIA \n 57- pous - GRÉCIA')
-            print ('\n 58- saltus - ROMA \n 59- centurium - ROMA \n 60- geredium - ROMA \n 61- uger - ROMA \n 62- akt quadrado - ROMA \n 63- klima - ROMA \n 64- akt quadrado pequeno - ROMA \n 65- decimpeda quadrada - ROMA \n 66- ped quadrado comum - ROMA \n 67- ped quadrado legal - ROMA')
-            print ('\n 68- arpent - FRANCÊS ANTIGO \n 69- perche - FRANCÊS ANTIGO \n 70- toise quadrada - FRANCÊS ANTIGO \n 71- pied - FRANCÊS ANTIGO \n 72- pouce - FRANCÊS ANTIGO')
-            print ('\n 73- legua - ESPANHA ANTIGA \n 74- labor - ESPANHA ANTIGA \n 75- caballería - ESPANHA ANTIGA \n 76- yugada - ESPANHA ANTIGA \n 77- fanegada - ESPANHA ANTIGA \n 78- aranzada - ESPANHA ANTIGA \n 79- cuerda de Puerto Rico - ESPANHA ANTIGA \n 80- celemin - ESPANHA ANTIGA \n 81- cuartillo - ESPANHA ANTIGA \n 82- estadal quadrado - ESPANHA ANTIGA \n 83- vara quadrada - ESPANHA ANTIGA \n 84- pie cuadrado - ESPANHA ANTIGA')
-            print ('\n 85- braça quadrada - PORTUGAL ANTIGO \n 86- vara quadrada - PORTUGAL ANTIGO \n 87- palmo quadrado - PORTUGAL ANTIGO \n 88- polegada quadrada - PORTUGAL ANTIGO')
-            print ('\n 89- desyatina país - RÚSSIA ANTIGA \n 90- desyatina fazendeiros - RÚSSIA ANTIGA \n 91- verst quadrado - RÚSSIA ANTIGA \n 92- arshin quadrado - RÚSSIA ANTIGA \n 93- pé quadrado - RÚSSIA ANTIGA')
-            print ('\n 94- dulum (дулум) da Bósnia, Herzegovina e Sérvia - AINDA EM USO \n 95- dynym ou dylym da Albânia - AINDA EM USO \n 96- donum do Chipre - AINDA EM USO ' \
-            '\n 97- skales (σκάλες) do Chipre - AINDA EM USO \n 98- stremma grega - AINDA EM USO \n 99- stremma turca da Grécia - AINDA EM USO \n 100- dunam do Iraque - AINDA EM USO ' \
-            '\n 101- dunam (dönüm, دونم) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - AINDA EM USO ' \
-            '\n 102- dunam (dönüm, دونم) antigo (anterior a 1928) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - AINDA EM USO ' \
-            '\n 103- feddan (فدّان) do Egito, Sudão, Síria, Omã - AINDA EM USO \n 104- kirat (قيراط) do Egito - AINDA EM USO \n 105- manzana da Argentina - AINDA EM USO \n 106- manzana da Belize - AINDA EM USO ' \
-            '\n 107- manzana da Costa Rica - AINDA EM USO \n 108- manzana da Guatemala - AINDA EM USO \n 109- manzana da Honduras - AINDA EM USO \n 110- manzana da Nicarágua - AINDA EM USO \n 111- cuadra da Argentina - AINDA EM USO ' \
-            '\n 112- cuadra do Chile - AINDA EM USO \n 113- cuadra do Equador - AINDA EM USO \n 114- cuadra do Paraguai - AINDA EM USO \n 115- cuadra do Peru - AINDA EM USO \n 116- cuadra do Uruguai - AINDA EM USO ' \
-            '\n 117- vara quadrada do Panamá e da Colômbia - AINDA EM USO \n 118- vara quadrada do Chile, Costa Rica, República Dominicana, Equador, El Salvador, Guatemala, Honduras, México, Nicarágua, Peru, São Tomé e Príncipe, Venezuela - AINDA EM USO ' \
-            '\n 119- vara quadrada de Cuba - AINDA EM USO \n 120- vara quadrada da Argentina, Paraguai, Uruguai - AINDA EM USO \n 121- vara quadrada do Brasil - AINDA EM USO')
-            print ('\n 122- polegada circular - BITOLA DOS FIOS \n 123- kcmil, MCM - BITOLA DOS FIOS \n 124- cmil - BITOLA DOS FIOS')
-            print ('\n 125- L² - NATURAIS')
+            print ('\n 37- qing - CHINA 1930#TODAY \n 38- mu - CHINA 1930#TODAY \n 39- fen - CHINA 1930#TODAY \n 40- fang zhang - CHINA 1930#TODAY \n 41- li - CHINA 1930#TODAY \n 42- hao - CHINA 1930#TODAY \n 43- fang chi - CHINA 1930#TODAY \n 44- fang cun - CHINA 1930#TODAY')
+            print ('\n 45- rai - THAILAND \n 46- ngan - THAILAND \n 47- tarang wah - THAILAND')
+            print ('\n 48- plethron - GREECE \n 49- aroura - GREECE \n 50- hektos - GREECE \n 51- hēmiektos - GREECE \n 52- dodecaorgion - GREECE \n 53- decaorgion - GREECE \n 54- akaina - GREECE \n 55- hexapodēs ou orgya - GREECE \n 56- bema ou diploum - GREECE \n 57- pous - GREECE')
+            print ('\n 58- saltus - ROME \n 59- centurium - ROME \n 60- geredium - ROME \n 61- uger - ROME \n 62- akt quadrado - ROME \n 63- klima - ROME \n 64- akt quadrado pequeno - ROME \n 65- decimpeda quadrada - ROME \n 66- ped quadrado comum - ROME \n 67- ped quadrado legal - ROME')
+            print ('\n 68- arpent - ANCIENT FRANCE \n 69- perche - ANCIENT FRANCE \n 70- toise quadrada - ANCIENT FRANCE \n 71- pied - ANCIENT FRANCE \n 72- pouce - ANCIENT FRANCE')
+            print ('\n 73- legua - ANCIENT SPAIN \n 74- labor - ANCIENT SPAIN \n 75- caballería - ANCIENT SPAIN \n 76- yugada - ANCIENT SPAIN \n 77- fanegada - ANCIENT SPAIN \n 78- aranzada - ANCIENT SPAIN \n 79- cuerda de Puerto Rico - ANCIENT SPAIN \n 80- celemin - ANCIENT SPAIN \n 81- cuartillo - ANCIENT SPAIN \n 82- estadal quadrado - ANCIENT SPAIN \n 83- vara quadrada - ANCIENT SPAIN \n 84- pie cuadrado - ANCIENT SPAIN')
+            print ('\n 85- braça quadrada - ANCIENT PORTUGAL \n 86- vara quadrada - ANCIENT PORTUGAL \n 87- palmo quadrado - ANCIENT PORTUGAL \n 88- polegada quadrada - ANCIENT PORTUGAL')
+            print ('\n 89- desyatina país - ANCIENT RUSSIA \n 90- desyatina fazendeiros - ANCIENT RUSSIA \n 91- verst quadrado - ANCIENT RUSSIA \n 92- arshin quadrado - ANCIENT RUSSIA \n 93- pé quadrado - ANCIENT RUSSIA')
+            print ('\n 94- dulum (дулум) da Bósnia, Herzegovina e Sérvia - NOWADAYS \n 95- dynym ou dylym da Albânia - NOWADAYS \n 96- donum do Chipre - NOWADAYS ' \
+            '\n 97- skales (σκάλες) do Chipre - NOWADAYS \n 98- stremma grega - NOWADAYS \n 99- stremma turca da Grécia - NOWADAYS \n 100- dunam do Iraque - NOWADAYS ' \
+            '\n 101- dunam (dönüm, دونم) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - NOWADAYS ' \
+            '\n 102- dunam (dönüm, دونم) antigo (anterior a 1928) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - NOWADAYS ' \
+            '\n 103- feddan (فدّان) do Egito, Sudão, Síria, Omã - NOWADAYS \n 104- kirat (قيراط) do Egito - NOWADAYS \n 105- manzana da Argentina - NOWADAYS \n 106- manzana da Belize - NOWADAYS ' \
+            '\n 107- manzana da Costa Rica - NOWADAYS \n 108- manzana da Guatemala - NOWADAYS \n 109- manzana da Honduras - NOWADAYS \n 110- manzana da Nicarágua - NOWADAYS \n 111- cuadra da Argentina - NOWADAYS ' \
+            '\n 112- cuadra do Chile - NOWADAYS \n 113- cuadra do Equador - NOWADAYS \n 114- cuadra do Paraguai - NOWADAYS \n 115- cuadra do Peru - NOWADAYS \n 116- cuadra do Uruguai - NOWADAYS ' \
+            '\n 117- vara quadrada do Panamá e da Colômbia - NOWADAYS \n 118- vara quadrada do Chile, Costa Rica, República Dominicana, Equador, El Salvador, Guatemala, Honduras, México, Nicarágua, Peru, São Tomé e Príncipe, Venezuela - NOWADAYS ' \
+            '\n 119- vara quadrada de Cuba - NOWADAYS \n 120- vara quadrada da Argentina, Paraguai, Uruguai - NOWADAYS \n 121- vara quadrada do Brasil - NOWADAYS')
+            print ('\n 122- polegada circular - GAUGE OF WIRES \n 123- kcmil, MCM - GAUGE OF WIRES \n 124- cmil - GAUGE OF WIRES')
+            print ('\n 125- L² - NATURALS')
 
-            opcao = input('\nVocê deseja converter m² para qual unidade? ').strip()
+            opcao = input('\nYou want to convert m² to which unit? ').strip()
 
             if opcao == '1':
                 print('{} m²'.format(a))
@@ -676,58 +676,58 @@ while (repeat=="Yes"):
             hn = n1 / 10000 * 2727
             ho = n1 / 1000 * 3273
 
-            print('\nOpções de conversão:')
-            print('\n 1- hl - MEDIDAS MÉTRICAS \n 2- decalitro - MEDIDAS MÉTRICAS \n 3- l - MEDIDAS MÉTRICAS \n 4- dl - MEDIDAS MÉTRICAS ' \
-            '\n 5- cl - MEDIDAS MÉTRICAS \n 6- ml - MEDIDAS MÉTRICAS \n 7- µl - MEDIDAS MÉTRICAS \n 8- km³ - MEDIDAS MÉTRICAS ' \
-            '\n 9- m³ - MEDIDAS MÉTRICAS \n 10- dm³ - MEDIDAS MÉTRICAS \n 11- cc - MEDIDAS MÉTRICAS \n 12- mm³ - MEDIDAS MÉTRICAS ' \
-            '\n 13- acre-pé - EUA LÍQUIDOS \n 14- barril (petróleo) - EUA LÍQUIDOS \n 15- gal - EUA LÍQUIDOS \n 16- qt - EUA LÍQUIDOS ' \
-            '\n 17- pt - EUA LÍQUIDOS \n 18- gill - EUA LÍQUIDOS \n 19- fl oz - EUA LÍQUIDOS \n 20- fl dr - EUA LÍQUIDOS \n 21- min - EUA LÍQUIDOS ' \
-            '\n 22- barril - EUA SECOS \n 23- bu - EUA SECOS \n 24- pk - EUA SECOS \n 25- gal - EUA SECOS \n 26- qt - EUA SECOS \n 27- pt - EUA SECOS ' \
+            print('\nConversion options:')
+            print('\n 1- hl - METRIC MEASURES \n 2- decalitro - METRIC MEASURES \n 3- l - METRIC MEASURES \n 4- dl - METRIC MEASURES ' \
+            '\n 5- cl - METRIC MEASURES \n 6- ml - METRIC MEASURES \n 7- µl - METRIC MEASURES \n 8- km³ - METRIC MEASURES ' \
+            '\n 9- m³ - METRIC MEASURES \n 10- dm³ - METRIC MEASURES \n 11- cc - METRIC MEASURES \n 12- mm³ - METRIC MEASURES ' \
+            '\n 13- acre-pé - USA LIQUIDS \n 14- barril (petróleo) - USA LIQUIDS \n 15- gal - USA LIQUIDS \n 16- qt - USA LIQUIDS ' \
+            '\n 17- pt - USA LIQUIDS \n 18- gill - USA LIQUIDS \n 19- fl oz - USA LIQUIDS \n 20- fl dr - USA LIQUIDS \n 21- min - USA LIQUIDS ' \
+            '\n 22- barril - USA DRY \n 23- bu - USA DRY \n 24- pk - USA DRY \n 25- gal - USA DRY \n 26- qt - USA DRY \n 27- pt - USA DRY '
             '\n 28- pt - APOTHECARIES \n 29- copo de vidro - APOTHECARIES \n 30- xícara de café da manhã - APOTHECARIES ' \
             '\n 31- xícara de chá - APOTHECARIES \n 32- taça de vinho - APOTHECARIES \n 33- ƒ℥ - APOTHECARIES \n 34- colher de sopa - APOTHECARIES ' \
             '\n 35- colher de sobremesa - APOTHECARIES \n 36- ƒʒ - APOTHECARIES \n 37- colher de chá - APOTHECARIES \n 38- minim - APOTHECARIES ' \
-            '\n 39- perch - INGLATERRA \n 40- barril - INGLATERRA \n 41- bu - INGLATERRA \n 42- pk - INGLATERRA \n 43- gal - INGLATERRA ' \
-            '\n 44- qt - INGLATERRA \n 45- pt - INGLATERRA \n 46- oz - INGLATERRA \n 47- fl dr - INGLATERRA \n 48- escrópulo líquido - INGLATERRA \n 49- min - INGLATERRA')
-            print('\n 50- mi³ - EUA/INGLATERRA \n 51- mcf - EUA/INGLATERRA \n 52- yd³ - EUA/INGLATERRA \n 53- ccf - EUA/INGLATERRA ' \
-            '\n 54- ft³ - EUA/INGLATERRA \n 55- in³ - EUA/INGLATERRA')
-            print('\n 56- tun - INGLATERRA|VINHO \n 57- butt - INGLATERRA|VINHO \n 58- puncheon - INGLATERRA|VINHO \n 59- hogsheads - INGLATERRA|VINHO ' \
-            '\n 60- tierce - INGLATERRA|VINHO \n 61- barril - INGLATERRA|VINHO \n 62- rundlet - INGLATERRA|VINHO')
-            print('\n 63- hogsheads - INGLATERRA|CERVEJA \n 64- barril - INGLATERRA|CERVEJA \n 65- kilderkin - INGLATERRA|CERVEJA \n 66- firkin - INGLATERRA|CERVEJA \n 67- pin - INGLATERRA|CERVEJA')
-            print('\n 68- Barril de cerveja norte-americano - EUA|CERVEJA \n 69- Meio-barril de cerveja norte-americano - EUA|CERVEJA \n 70- Barrilete de cerveja norte-americano (típico) - EUA|CERVEJA \n 71- Quarto de barril de cerveja norte-americano - EUA|CERVEJA')
-            print('\n 72- xícara - EUA~CULINÁRIA \n 73- colher de sopa - EUA~CULINÁRIA \n 74- colher de chá - EUA~CULINÁRIA')
-            print('\n 75- colher de sopa - AUSTRÁLIA~CULINÁRIA \n 76- colher de sobremesa - AUSTRÁLIA~CULINÁRIA \n 77- colher de chá - AUSTRÁLIA~CULINÁRIA')
-            print('\n 78- xícara - CULINÁRIA \n 79- colher de sopa - CULINÁRIA \n 80- colher de chá - CULINÁRIA')
-            print('\n 81- L³ - UNIDADES NATURAIS')
-            print('\n 82- pc³ - ASTRONOMIA \n 83-  ano-luz cúbico - ASTRONOMIA \n 84- minuto-luz cúbico - ASTRONOMIA \n 85- segundo-luz cúbico - ASTRONOMIA')
+            '\n 39- perch - ENGLAND \n 40- barril - ENGLAND \n 41- bu - ENGLAND \n 42- pk - ENGLAND \n 43- gal - ENGLAND ' \
+            '\n 44- qt - ENGLAND \n 45- pt - ENGLAND \n 46- oz - ENGLAND \n 47- fl dr - ENGLAND \n 48- escrópulo líquido - ENGLAND \n 49- min - ENGLAND')
+            print('\n 50- mi³ - USA/ENGLAND \n 51- mcf - USA/ENGLAND \n 52- yd³ - USA/ENGLAND \n 53- ccf - USA/ENGLAND ' \
+            '\n 54- ft³ - USA/ENGLAND \n 55- in³ - USA/ENGLAND')
+            print('\n 56- tun - ENGLAND|WINE \n 57- butt - ENGLAND|WINE \n 58- puncheon - ENGLAND|WINE \n 59- hogsheads - ENGLAND|WINE ' \
+            '\n 60- tierce - ENGLAND|WINE \n 61- barril - ENGLAND|WINE \n 62- rundlet - ENGLAND|WINE')
+            print('\n 63- hogsheads - ENGLAND|BEER \n 64- barril - ENGLAND|BEER \n 65- kilderkin - ENGLAND|BEER \n 66- firkin - ENGLAND|BEER \n 67- pin - ENGLAND|BEER')
+            print('\n 68- Barril de cerveja norte-americano - USA|BEER \n 69- Meio-barril de cerveja norte-americano - USA|BEER \n 70- Barrilete de cerveja norte-americano (típico) - USA|BEER \n 71- Quarto de barril de cerveja norte-americano - USA|BEER')
+            print('\n 72- xícara - USA~KITCHEN \n 73- colher de sopa - USA~KITCHEN \n 74- colher de chá - USA~KITCHEN')
+            print('\n 75- colher de sopa - AUSTRÁLIA~KITCHEN \n 76- colher de sobremesa - AUSTRÁLIA~KITCHEN \n 77- colher de chá - AUSTRÁLIA~KITCHEN')
+            print('\n 78- xícara - KITCHEN \n 79- colher de sopa - KITCHEN \n 80- colher de chá - KITCHEN')
+            print('\n 81- L³ - NATURAL UNITS')
+            print('\n 82- pc³ - ASTRONOMY \n 83-  ano-luz cúbico - ASTRONOMY \n 84- minuto-luz cúbico - ASTRONOMY \n 85- segundo-luz cúbico - ASTRONOMY')
             print('\n 86- arqueação - NAVAL \n 87- tonelada de registro - NAVAL \n 88- Sistema de Medição Universal do Canal do Panamá - NAVAL')
-            print('\n 89- milhão de board-feet (mmfbm, mmbdft, mmbf) - MADEIRA \n 90- corda - MADEIRA ' \
-            '\n 91- mil board-feet (mfbm, mbdft, mbf) - MADEIRA \n 92- HT - MADEIRA \n 93- tonelada cúbica de madeira - MADEIRA ' \
-            '\n 94- estere - MADEIRA \n 95- hoppus pé, hoppus ft³ (h ft) - MADEIRA \n 96- board-foot (fbmm, bdft, bf) - MADEIRA')
-            print ('\n 97- sai - JAPÃO \n 98- shaku - JAPÃO \n 99- go - JAPÃO \n 100- sho - JAPÃO \n 101- to - JAPÃO \n 102- koku - JAPÃO')
+            print('\n 89- milhão de board-feet (mmfbm, mmbdft, mmbf) - WOOD \n 90- corda - WOOD ' \
+            '\n 91- mil board-feet (mfbm, mbdft, mbf) - WOOD \n 92- HT - WOOD \n 93- tonelada cúbica de madeira - WOOD ' \
+            '\n 94- estere - WOOD \n 95- hoppus pé, hoppus ft³ (h ft) - WOOD \n 96- board-foot (fbmm, bdft, bf) - WOOD')
+            print ('\n 97- sai - JAPAN \n 98- shaku - JAPAN \n 99- go - JAPAN \n 100- sho - JAPAN \n 101- to - JAPAN \n 102- koku - JAPAN')
             print ('\n 103- dan - CHINA 1915#1930 \n 104- hu - CHINA 1915#1930 \n 105- dou - CHINA 1915#1930 \n 106- sheng - CHINA 1915#1930 \n 107- ge - CHINA 1915#1930 \n 108- shao - CHINA 1915#1930')
-            print ('\n 109- dan - CHINA 1930#HOJE \n 110- dou - CHINA 1930#HOJE \n 111- sheng - CHINA 1930#HOJE \n 112- ge - CHINA 1930#HOJE \n 113- shao - CHINA 1930#HOJE \n 114- cuo - CHINA 1930#HOJE')
-            print ('\n 115- kwian - TAILÂNDIA \n 116- sat - TAILÂNDIA \n 117- thang - TAILÂNDIA \n 118- thanan - TAILÂNDIA \n 119- fai mue - TAILÂNDIA \n 120- kam mue - TAILÂNDIA \n 121- yip mue - TAILÂNDIA')
-            print ('\n 122- medimnos - GRÉCIA ÁTICO SECO \n 123- hekteus - GRÉCIA ÁTICO SECO \n 124- hēmiekton - GRÉCIA ÁTICO SECO \n 125- choinix - GRÉCIA ÁTICO SECO \n 126- xestēs - GRÉCIA ÁTICO SECO \n 127- kotylē ou hēmina - GRÉCIA ÁTICO SECO \n 128- oxybathon - GRÉCIA ÁTICO SECO \n 129- kyathos - GRÉCIA ÁTICO SECO \n 130- kochliarion - GRÉCIA ÁTICO SECO')
-            print ('\n 131- metrētēs - GRÉCIA ÁTICO LÍQUIDO \n 132- keramion - GRÉCIA ÁTICO LÍQUIDO \n 133- chous - GRÉCIA ÁTICO LÍQUIDO ' \
-            '\n 134- xestēs - GRÉCIA ÁTICO LÍQUIDO \n 135- kotylē, tryblion ou hēmina - GRÉCIA ÁTICO LÍQUIDO ' \
-            '\n 136- tetarton, hēmikotylē - GRÉCIA ÁTICO LÍQUIDO \n 137- oxybathon - GRÉCIA ÁTICO LÍQUIDO ' \
-            '\n 138- kyathos - GRÉCIA ÁTICO LÍQUIDO \n 139- konchē - GRÉCIA ÁTICO LÍQUIDO \n 140- mystron - GRÉCIA ÁTICO LÍQUIDO ' \
-            '\n 141- chēmē - GRÉCIA ÁTICO LÍQUIDO \n 142- kochliarion - GRÉCIA ÁTICO LÍQUIDO')
-            print ('\n 143- culeus - ROMA \n 144- amphora quadrantal - ROMA \n 145- urna - ROMA \n 146- modius castrensis - ROMA \n 147- modius - ROMA \n 148- semimodius - ROMA \n 149- congius - ROMA \n 150- sextarius - ROMA \n 151- hemina - ROMA \n 152- cotyla - ROMA \n 153- triens - ROMA \n 154- quartarius - ROMA \n 155- sextans - ROMA \n 156- acetabulum - ROMA \n 157- cyathus - ROMA \n 158- ligula - ROMA')
-            print ('\n 159- cahíz - ESPANHA ANTIGA SECO \n 160- fanega - ESPANHA ANTIGA SECO \n 161- cuartilla - ESPANHA ANTIGA SECO \n 162- celemín - ESPANHA ANTIGA SECO \n 163- medio - ESPANHA ANTIGA SECO \n 164- cuartillo - ESPANHA ANTIGA SECO \n 165- ochavo - ESPANHA ANTIGA SECO')
-            print ('\n 166- moyo - ESPAÑA ANTIGA LÍQUIDO \n 167- cántara - ESPANHA ANTIGA LÍQUIDO \n 168- arroba - ESPANHA ANTIGA LÍQUIDO \n 169- azumbre - ESPANHA ANTIGA LÍQUIDO \n 170- botella - ESPANHA ANTIGA LÍQUIDO \n 171- cuartillo - ESPANHA ANTIGA LÍQUIDO \n 172- copa - ESPANHA ANTIGA LÍQUIDO \n 173- panilla - ESPANHA ANTIGA LÍQUIDO \n 174- cortadillo - ESPANHA ANTIGA LÍQUIDO')
-            print ('\n 175- moio - PORTUGAL ANTIGO SECO \n 176- fanga - PORTUGAL ANTIGO SECO \n 177- alqueire - PORTUGAL ANTIGO SECO \n 178- quarta - PORTUGAL ANTIGO SECO \n 179- oitava - PORTUGAL ANTIGO SECO \n 180- maquia - PORTUGAL ANTIGO SECO \n 181- selamim - PORTUGAL ANTIGO SECO \n 182- meio-selamim - PORTUGAL ANTIGO SECO \n 183- quarto de selamim - PORTUGAL ANTIGO SECO')
-            print ('\n 184- tonel - PORTUGAL ANTIGO LÍQUIDO \n 185- pipa - PORTUGAL ANTIGO LÍQUIDO \n 186- almude - PORTUGAL ANTIGO LÍQUIDO ' \
-            '\n 187- cântaro - PORTUGAL ANTIGO LÍQUIDO \n 188- pote - PORTUGAL ANTIGO LÍQUIDO \n 189- canada - PORTUGAL ANTIGO LÍQUIDO ' \
-            '\n 190- quartilho - PORTUGAL ANTIGO LÍQUIDO \n 191- meio-quartilho - PORTUGAL ANTIGO LÍQUIDO \n 192- quarto de quartilho - PORTUGAL ANTIGO LÍQUIDO')
-            print ('\n 193- minot - FRANCÊS ANTIGO \n 194- litron - FRANCÊS ANTIGO')
-            print ('\n 195- cetverik - RÚSSIA ANTIGA SECA \n 196- vedro - RÚSSIA ANTIGA SECA \n 197- garnetz - RÚSSIA ANTIGA SECA')
-            print ('\n 198- vedro - RÚSSIA ANTIGA LÍQUIDA \n 199- shtoff - RÚSSIA ANTIGA LÍQUIDA \n 200- chetvert - RÚSSIA ANTIGA LÍQUIDA \n 201- garrafa de vinho - RÚSSIA ANTIGA LÍQUIDA \n 202- garrafa de vodca - RÚSSIA ANTIGA LÍQUIDA \n 203- charka - RÚSSIA ANTIGA LÍQUIDA \n 204- shkalik - RÚSSIA ANTIGA LÍQUIDA')
-            print ('\n 205- coro - BÍBLIA SECO \n 206- letec - BÍBLIA SECO \n 207- efa - BÍBLIA SECO \n 208- seá - BÍBLIA SECO \n 209- cabe - BÍBLIA SECO \n 210- log - BÍBLIA SECO \n 211- bezah - BÍBLIA SECO \n 212- kezayit - BÍBLIA SECO')
-            print ('\n 213- bato - BÍBLIA LÍQUIDO \n 214- hin - BÍBLIA LÍQUIDO \n 215- log - BÍBLIA LÍQUIDO')
+            print ('\n 109- dan - CHINA 1930#TODAY \n 110- dou - CHINA 1930#TODAY \n 111- sheng - CHINA 1930#TODAY \n 112- ge - CHINA 1930#TODAY \n 113- shao - CHINA 1930#TODAY \n 114- cuo - CHINA 1930#TODAY')
+            print ('\n 115- kwian - THAILAND \n 116- sat - THAILAND \n 117- thang - THAILAND \n 118- thanan - THAILAND \n 119- fai mue - THAILAND \n 120- kam mue - THAILAND \n 121- yip mue - THAILAND')
+            print ('\n 122- medimnos - GREECE ARTIC DRIED \n 123- hekteus - GREECE ARTIC DRIED \n 124- hēmiekton - GREECE ARTIC DRIED \n 125- choinix - GREECE ARTIC DRIED \n 126- xestēs - GREECE ARTIC DRIED \n 127- kotylē ou hēmina - GREECE ARTIC DRIED \n 128- oxybathon - GREECE ARTIC DRIED \n 129- kyathos - GREECE ARTIC DRIED \n 130- kochliarion - GREECE ARTIC DRIED')
+            print ('\n 131- metrētēs - GREECE ARTIC LIQUID \n 132- keramion - GREECE ARTIC LIQUID \n 133- chous - GREECE ARTIC LIQUID ' \
+            '\n 134- xestēs - GREECE ARTIC LIQUID \n 135- kotylē, tryblion ou hēmina - GREECE ARTIC LIQUID ' \
+            '\n 136- tetarton, hēmikotylē - GREECE ARTIC LIQUID \n 137- oxybathon - GREECE ARTIC LIQUID ' \
+            '\n 138- kyathos - GREECE ARTIC LIQUID \n 139- konchē - GREECE ARTIC LIQUID \n 140- mystron - GREECE ARTIC LIQUID ' \
+            '\n 141- chēmē - GREECE ARTIC LIQUID \n 142- kochliarion - GREECE ARTIC LIQUID')
+            print ('\n 143- culeus - ROME \n 144- amphora quadrantal - ROME \n 145- urna - ROME \n 146- modius castrensis - ROME \n 147- modius - ROME \n 148- semimodius - ROME \n 149- congius - ROME \n 150- sextarius - ROME \n 151- hemina - ROME \n 152- cotyla - ROME \n 153- triens - ROME \n 154- quartarius - ROME \n 155- sextans - ROME \n 156- acetabulum - ROME \n 157- cyathus - ROME \n 158- ligula - ROME')
+            print ('\n 159- cahíz - ANCIENT SPAIN DRIED \n 160- fanega - ANCIENT SPAIN DRIED \n 161- cuartilla - ANCIENT SPAIN DRIED \n 162- celemín - ANCIENT SPAIN DRIED \n 163- medio - ANCIENT SPAIN DRIED \n 164- cuartillo - ANCIENT SPAIN DRIED \n 165- ochavo - ANCIENT SPAIN DRIED')
+            print ('\n 166- moyo - ANCIENT SPAIN LIQUID \n 167- cántara - ANCIENT SPAIN LIQUID \n 168- arroba - ANCIENT SPAIN LIQUID \n 169- azumbre - ANCIENT SPAIN LIQUID \n 170- botella - ANCIENT SPAIN LIQUID \n 171- cuartillo - ANCIENT SPAIN LIQUID \n 172- copa - ANCIENT SPAIN LIQUID \n 173- panilla - ANCIENT SPAIN LIQUID \n 174- cortadillo - ANCIENT SPAIN LIQUID')
+            print ('\n 175- moio - ANCIENT PORTUGAL DRIED \n 176- fanga - ANCIENT PORTUGAL DRIED \n 177- alqueire - ANCIENT PORTUGAL DRIED \n 178- quarta - ANCIENT PORTUGAL DRIED \n 179- oitava - ANCIENT PORTUGAL DRIED \n 180- maquia - ANCIENT PORTUGAL DRIED \n 181- selamim - ANCIENT PORTUGAL DRIED \n 182- meio-selamim - ANCIENT PORTUGAL DRIED \n 183- quarto de selamim - ANCIENT PORTUGAL DRIED')
+            print ('\n 184- tonel - ANCIENT PORTUGAL LIQUID \n 185- pipa - ANCIENT PORTUGAL LIQUID \n 186- almude - ANCIENT PORTUGAL LIQUID ' \
+            '\n 187- cântaro - ANCIENT PORTUGAL LIQUID \n 188- pote - ANCIENT PORTUGAL LIQUID \n 189- canada - ANCIENT PORTUGAL LIQUID ' \
+            '\n 190- quartilho - ANCIENT PORTUGAL LIQUID \n 191- meio-quartilho - ANCIENT PORTUGAL LIQUID \n 192- quarto de quartilho - ANCIENT PORTUGAL LIQUID')
+            print ('\n 193- minot - ANCIENT FRANCE \n 194- litron - ANCIENT FRANCE')
+            print ('\n 195- cetverik - ANCIENT RUSSIA DRIED \n 196- vedro - ANCIENT RUSSIA DRIED \n 197- garnetz - ANCIENT RUSSIA DRIED')
+            print ('\n 198- vedro - ANCIENT RUSSIA LIQUID \n 199- shtoff - ANCIENT RUSSIA LIQUID \n 200- chetvert - ANCIENT RUSSIA LIQUID \n 201- garrafa de vinho - ANCIENT RUSSIA LIQUID \n 202- garrafa de vodca - ANCIENT RUSSIA LIQUID \n 203- charka - ANCIENT RUSSIA LIQUID \n 204- shkalik - ANCIENT RUSSIA LIQUID')
+            print ('\n 205- coro - BIBLE DRIED \n 206- letec - BIBLE DRIED \n 207- efa - BIBLE DRIED \n 208- seá - BIBLE DRIED \n 209- cabe - BIBLE DRIED \n 210- log - BIBLE DRIED \n 211- bezah - BIBLE DRIED \n 212- kezayit - BIBLE DRIED')
+            print ('\n 213- bato - BIBLE LIQUID \n 214- hin - BIBLE LIQUID \n 215- log - BIBLE LIQUID')
 
 
-            opcao = input('\nVocê deseja converter l para qual unidade? ').strip()
+            opcao = input('\nYou want to convert l to which unit? ').strip()
 
             if opcao == '1':
                 print('{} hl'.format(a))
@@ -1514,7 +1514,7 @@ while (repeat=="Yes"):
             ln = n1 * 13123
             lo = n1 * 52493
 
-            print('\nOpções de conversão:')
+            print('\nConversion options:')
             print ('\n 1- km - METRIC MEASURES \n 2- hm - METRIC MEASURES \n 3- dam - METRIC MEASURES \n 4- m - METRIC MEASURES ' \
             '\n 5- dm - METRIC MEASURES \n 6- cm - METRIC MEASURES \n 7- mm - METRIC MEASURES \n 8- mícron - METRIC MEASURES ' \
             '\n 9- nm - METRIC MEASURES \n 10- Å - METRIC MEASURES \n 11- légua - USA AND ENGLAND \n 12- mi - USA AND ENGLAND ' \
@@ -1574,7 +1574,7 @@ while (repeat=="Yes"):
             '\n 306- linje anterior a 1855 - ANCIENT SWEDEN\n 307- linje posterior a 1855 - ANCIENT SWEDEN')
             print ('\n 308- côvado - BIBLE \n 309- palmo - BIBLE \n 310- tephach - BIBLE \n 311- etzbah - BIBLE')
 
-            opcao = input('\nVocê deseja converter km para qual unidade? ').strip()
+            opcao = input('\nYou want to convert km to which unit? ').strip()
 
             if opcao == '1':
                 print('{} km'.format(a))
@@ -2427,7 +2427,7 @@ while (repeat=="Yes"):
             hu = n1 / 10 * 2572
             hv = n1 / 10 * 7716
             hw = n1 * 15432
-            print('\nOpções de conversão:')
+            print('\nConversion options:')
             print ('\n 1- kT = Quilotonne (t) - COMMOM \n 2- T = Tonne (t) - COMMOM \n 3- kg = Quilograma (kg) - COMMOM \n 4- g = Grama (g) - COMMOM ' \
             '\n 5- cg = Centigrama (cg) - COMMOM \n 6- mg = Miligrama (mg) - COMMOM \n 7- mcg = Micrograma (mcg) - COMMOM \n 8- N = Newton (N) - COMMOM ' \
             '\n 9- kN = Quilonewton (kN) - COMMOM \n 10- ct = Quilate (ct) - COMMOM \n 11- centner métrico = Centner métrico - COMMOM ' \
@@ -2469,7 +2469,7 @@ while (repeat=="Yes"):
             print ('\n 216- metical - FAITH BAHÁ´I \n 217- nakhud - FAITH BAHÁ´I')
             print ('\n 218- talento - BIBLE \n 219- mina - BIBLE \n 220- siclo - BIBLE \n 221- pim - BIBLE \n 222- beca - BIBLE \n 223- gera - BIBLE')
 
-            opcao = input('\nVocê deseja converter kg para qual unidade? ').strip()
+            opcao = input('\nYou want to convert kg to which unit? ').strip()
 
             if opcao == '1':
                 print ('{} kT'.format(a))
