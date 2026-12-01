@@ -1,0 +1,3076 @@
+repeat="Yes"
+while (repeat=="Yes"):
+    print('Choices:\n 1 - Area\n 2 - Capacity\n 3 - Length\n 4 - Weight\n 5 - Temperature\n 6 - Speed')
+    x = input('Please enter a number: ')
+
+    match x:
+        case "1":
+            n1 = float(input ('Enter a value in m²: '))
+            a = n1
+            b = n1 * 100
+            c = n1 * 10000
+            d = n1 * 1000000
+            e = n1 * 10000000000000000000000000000
+            f = n1 / 1000000
+            g = n1 / 10000
+            h = n1 / 1000
+            i = n1 / 100
+
+            j = n1 * 1073 / 100000000000
+            k = n1 * 3861 / 10000000000
+            l = n1 * 1544 / 1000000000
+            m = n1 * 2471 / 10000000
+            n = n1 * 9884 / 10000000
+            o = n1 * 3954 / 100000
+            p = n1 * 3954 / 100000
+            q = n1 * 1196 / 1000
+            r = n1 * 1076 / 100
+            s = n1 * 1550
+            t = n1 * 1550003100
+
+            u = n1 * 3025 / 100
+            v = n1 * 3025 / 1000
+            w = n1 * 605 / 1000
+            x = n1 * 3025 / 10000
+            y = n1 * 3025 / 10000
+            z = n1 * 1008 / 100000
+            aa = n1 * 1008 / 1000000
+            ab = n1 * 1008 / 10000000
+
+            ac = n1 * 15 / 1000000
+            ad = n1 * 15 / 10000
+            ae = n1 * 15 / 1000
+            af = n1 * 9 / 100
+            ag = n1 * 15 / 100
+            ah = n1 * 15 / 10
+            ai = n1 * 9
+            aj = n1 * 900
+
+            ak = n1 * 1628 / 100000000
+            al = n1 * 1628 / 1000000
+            am = n1 * 1628 / 100000
+            an = n1 * 9766 / 100000
+            ao = n1 * 1628 / 10000
+            ap = n1 * 1628 / 1000
+            aq = n1 * 9766 / 1000
+            ar = n1 * 9766 / 10
+
+            ba = n1 * 625 / 1000000
+            bb = n1 * 25 / 10000
+            bc = n1 * 25 / 100
+
+            bd = n1 * 1053 / 1000000
+            be = n1 * 4211 / 1000000
+            bf = n1 * 6316 / 1000000
+            bg = n1 * 1263 / 100000
+            bh = n1 * 2437 / 100000
+            bi = n1 * 2924 / 100000
+            bj = n1 * 1053 / 10000
+            bk = n1 * 2924 / 10000
+            bl = n1 * 4211 / 10000
+            bm = n1 * 1053 / 100
+
+            bn = n1 * 4249 / 10000000000
+            bo = n1 * 17 / 10000000
+            bp = n1 * 17 / 100000
+            bq = n1 * 3399 / 10000000
+            br = n1 * 6799 / 10000000
+            bs = n1 * 272 / 100000
+            bt = n1 * 2448 / 100000
+            bu = n1 * 979 / 10000
+            bv = n1 * 979 / 100
+            bw = n1 * 114 / 10
+
+            bx = n1 * 2925 / 10000000
+            by = n1 * 2925 / 100000
+            bz = n1 * 2632 / 10000
+            ca = n1 * 9477 / 1000
+            cb = n1 * 1365 / 1000
+
+            cc = n1 * 5725 / 100000000000
+            cd = n1 * 1431 / 1000000000
+            ce = n1 * 2588 / 1000000000
+            cf = n1 * 3106 / 1000000000
+            cg = n1 * 1553 / 10000000
+            ch = n1 * 2236 / 10000000
+            ci = n1 * 2544 / 10000000
+            cj = n1 * 1863 / 1000000
+            ck = n1 * 7454 / 1000000
+            cl = n1 * 8945 / 100000
+            cm = n1 * 1431 / 1000
+            cn = n1 * 1288 / 100
+
+            co = n1 * 2066 / 10000
+            cp = n1 * 8264 / 10000
+            cq = n1 * 2066 / 100
+            cr = n1 * 1322
+
+            cs = n1 * 9153 / 100000000
+            ct = n1 * 6865 / 100000000
+            cu = n1 * 8787 / 10000000000
+            cv = n1 * 1977 / 1000
+            cw = n1 * 1176 / 100
+
+            cx = n1 / 1000
+            cy = n1 / 1000
+            cz = n1 * 2446 / 1000000
+            da = n1 / 1000
+            db = n1 / 1000
+            dc = n1 * 7874 / 10000000
+            dd = n1 * 4 / 10000
+            de = n1 / 1000
+            df = n1 * 1088 / 1000000
+            dg = n1 * 2381 / 10000000
+            dh = n1 * 5714 / 1000000
+            di = n1 / 10000
+            dj = n1 * 1197 / 10000000
+            dk = n1 * 1431 / 10000000
+            dl = n1 * 1417 / 10000000
+            dm = n1 * 1434 / 10000000
+            dn = n1 * 1429 / 10000000
+            do = n1 * 5928 / 100000000
+            dp = n1 * 6359 / 100000000
+            dq = n1 * 1417 / 10000000
+            dr = n1 * 1333 / 10000000
+            ds = n1 / 10000
+            dt = n1 * 1355 / 10000000
+            du = n1 * 1563 / 1000
+            dv = n1 * 1417 / 1000
+            dw = n1 * 1391 / 1000
+            dx = n1 * 1336 / 1000
+            dy = n1 * 8264 / 10000
+
+            dz = n1 * 1974
+            ea = n1 * 1973525
+            eb = n1 * 1973525241
+
+            ec = n1 / 1000000000000000000000000000000000000000000000000000000000000000000000000 * 3828
+
+            print('\nConversion options:')
+            print ('\n 1- m² - METRIC UNITS \n 2- dm² - METRIC UNITS \n 3- cm² - METRIC UNITS \n 4- mm² - METRIC UNITS \n 5- b - METRIC UNITS \n 6- km² - METRIC UNITS \n 7- hectare - METRIC UNITS \n 8- decare - METRIC UNITS \n 9- a - METRIC UNITS')
+            print ('\n 10- township - USA AND ENGLAND \n 11- square mile - USA AND ENGLAND \n 12- homestead - USA AND ENGLAND \n 13- acre - USA AND ENGLAND \n 14- rood - USA AND ENGLAND \n 15- square rod - USA AND ENGLAND \n 16- perch - USA AND ENGLAND \n 17- yd² - USA AND ENGLAND \n 18- ft² - USA AND ENGLAND \n 19- in² - USA AND ENGLAND \n 20- th² - USA AND ENGLAND')
+            print ('\n 21- shaku - JAPAN \n 22- go - JAPAN \n 23- jo - JAPAN \n 24- tsubo - JAPAN \n 25- bu - JAPAN \n 26- se - JAPAN \n 27- tan - JAPAN \n 28- cho - JAPAN')
+            print ('\n 29- qing - CHINA 1915#1930 \n 30- mu - CHINA 1915#1930 \n 31- fen - CHINA 1915#1930 \n 32- fang zhang - CHINA 1915#1930 \n 33- li - CHINA 1915#1930 \n 34- hao - CHINA 1915#1930 \n 35- fang chi - CHINA 1915#1930 \n 36- fang cun - CHINA 1915#1930')
+            print ('\n 37- qing - CHINA 1930#TODAY \n 38- mu - CHINA 1930#TODAY \n 39- fen - CHINA 1930#TODAY \n 40- fang zhang - CHINA 1930#TODAY \n 41- li - CHINA 1930#TODAY \n 42- hao - CHINA 1930#TODAY \n 43- fang chi - CHINA 1930#TODAY \n 44- fang cun - CHINA 1930#TODAY')
+            print ('\n 45- rai - THAILAND \n 46- ngan - THAILAND \n 47- tarang wah - THAILAND')
+            print ('\n 48- plethron - GREECE \n 49- aroura - GREECE \n 50- hektos - GREECE \n 51- hēmiektos - GREECE \n 52- dodecaorgion - GREECE \n 53- decaorgion - GREECE \n 54- akaina - GREECE \n 55- hexapodēs ou orgya - GREECE \n 56- bema ou diploum - GREECE \n 57- pous - GREECE')
+            print ('\n 58- saltus - ROME \n 59- centurium - ROME \n 60- geredium - ROME \n 61- uger - ROME \n 62- akt quadrado - ROME \n 63- klima - ROME \n 64- akt quadrado pequeno - ROME \n 65- decimpeda quadrada - ROME \n 66- ped quadrado comum - ROME \n 67- ped quadrado legal - ROME')
+            print ('\n 68- arpent - ANCIENT FRANCE \n 69- perche - ANCIENT FRANCE \n 70- toise quadrada - ANCIENT FRANCE \n 71- pied - ANCIENT FRANCE \n 72- pouce - ANCIENT FRANCE')
+            print ('\n 73- legua - ANCIENT SPAIN \n 74- labor - ANCIENT SPAIN \n 75- caballería - ANCIENT SPAIN \n 76- yugada - ANCIENT SPAIN \n 77- fanegada - ANCIENT SPAIN \n 78- aranzada - ANCIENT SPAIN \n 79- cuerda de Puerto Rico - ANCIENT SPAIN \n 80- celemin - ANCIENT SPAIN \n 81- cuartillo - ANCIENT SPAIN \n 82- estadal quadrado - ANCIENT SPAIN \n 83- vara quadrada - ANCIENT SPAIN \n 84- pie cuadrado - ANCIENT SPAIN')
+            print ('\n 85- braça quadrada - ANCIENT PORTUGAL \n 86- vara quadrada - ANCIENT PORTUGAL \n 87- palmo quadrado - ANCIENT PORTUGAL \n 88- polegada quadrada - ANCIENT PORTUGAL')
+            print ('\n 89- desyatina país - ANCIENT RUSSIA \n 90- desyatina fazendeiros - ANCIENT RUSSIA \n 91- verst quadrado - ANCIENT RUSSIA \n 92- arshin quadrado - ANCIENT RUSSIA \n 93- pé quadrado - ANCIENT RUSSIA')
+            print ('\n 94- dulum (дулум) da Bósnia, Herzegovina e Sérvia - NOWADAYS \n 95- dynym ou dylym da Albânia - NOWADAYS \n 96- donum do Chipre - NOWADAYS ' \
+            '\n 97- skales (σκάλες) do Chipre - NOWADAYS \n 98- stremma grega - NOWADAYS \n 99- stremma turca da Grécia - NOWADAYS \n 100- dunam do Iraque - NOWADAYS ' \
+            '\n 101- dunam (dönüm, دونم) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - NOWADAYS ' \
+            '\n 102- dunam (dönüm, دونم) antigo (anterior a 1928) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - NOWADAYS ' \
+            '\n 103- feddan (فدّان) do Egito, Sudão, Síria, Omã - NOWADAYS \n 104- kirat (قيراط) do Egito - NOWADAYS \n 105- manzana da Argentina - NOWADAYS \n 106- manzana da Belize - NOWADAYS ' \
+            '\n 107- manzana da Costa Rica - NOWADAYS \n 108- manzana da Guatemala - NOWADAYS \n 109- manzana da Honduras - NOWADAYS \n 110- manzana da Nicarágua - NOWADAYS \n 111- cuadra da Argentina - NOWADAYS ' \
+            '\n 112- cuadra do Chile - NOWADAYS \n 113- cuadra do Equador - NOWADAYS \n 114- cuadra do Paraguai - NOWADAYS \n 115- cuadra do Peru - NOWADAYS \n 116- cuadra do Uruguai - NOWADAYS ' \
+            '\n 117- vara quadrada do Panamá e da Colômbia - NOWADAYS \n 118- vara quadrada do Chile, Costa Rica, República Dominicana, Equador, El Salvador, Guatemala, Honduras, México, Nicarágua, Peru, São Tomé e Príncipe, Venezuela - NOWADAYS ' \
+            '\n 119- vara quadrada de Cuba - NOWADAYS \n 120- vara quadrada da Argentina, Paraguai, Uruguai - NOWADAYS \n 121- vara quadrada do Brasil - NOWADAYS')
+            print ('\n 122- polegada circular - GAUGE OF WIRES \n 123- kcmil, MCM - GAUGE OF WIRES \n 124- cmil - GAUGE OF WIRES')
+            print ('\n 125- L² - NATURALS')
+
+            opcao = input('\nYou want to convert m² to which unit? ').strip()
+
+            if opcao == '1':
+                print('{} m²'.format(a))
+            elif opcao == '2':
+                print('{} dm²'.format(b))
+            elif opcao == '3':
+                print('{} cm²'.format(c))
+            elif opcao == '4':
+                print('{} mm²'.format(d))
+            elif opcao == '5':
+                print('{} b'.format(e))
+            elif opcao == '6':
+                print('{} km²'.format(f))
+            elif opcao == '7':
+                print('{} hectare'.format(g))
+            elif opcao == '8':
+                print('{} decare'.format(h))
+            elif opcao == '9':
+                print('{} a'.format(i))
+            elif opcao == '10':
+                print('{} township'.format(j))
+            elif opcao == '11':
+                print('{} milha quadrada'.format(k))
+            elif opcao == '12':
+                print('{} homestead'.format(l))
+            elif opcao == '13':
+                print('{} acre'.format(m))
+            elif opcao == '14':
+                print('{} rood'.format(n))
+            elif opcao == '15':
+                print('{} rod quadrado'.format(o))
+            elif opcao == '16':
+                print('{} perch'.format(p))
+            elif opcao == '17':
+                print('{} yd²'.format(q))
+            elif opcao == '18':
+                print('{} ft²'.format(r))
+            elif opcao == '19':
+                print('{} in²'.format(s))
+            elif opcao == '20':
+                print('{} th²'.format(t))
+            elif opcao == '21':
+                print('{} shaku'.format(u))
+            elif opcao == '22':
+                print('{} go'.format(v))
+            elif opcao == '23':
+                print('{} jo'.format(w))
+            elif opcao == '24':
+                print('{} tsubo'.format(x))
+            elif opcao == '25':
+                print('{} bu'.format(y))
+            elif opcao == '26':
+                print('{} se'.format(z))
+            elif opcao == '27':
+                print('{} tan'.format(aa))
+            elif opcao == '28':
+                print('{} cho'.format(ab))
+            elif opcao == '29':
+                print('{} qing'.format(ac))
+            elif opcao == '30':
+                print('{} mu'.format(ad))
+            elif opcao == '31':
+                print('{} fen'.format(ae))
+            elif opcao == '32':
+                print('{} fang zhang'.format(af))
+            elif opcao == '33':
+                print('{} li'.format(ag))
+            elif opcao == '34':
+                print('{} hao'.format(ah))
+            elif opcao == '35':
+                print('{} fang chi'.format(ai))
+            elif opcao == '36':
+                print('{} fang cun 1915 China'.format(aj))
+            elif opcao == '37':
+                print('{} qing'.format(ak))
+            elif opcao == '38':
+                print('{} mu'.format(al))
+            elif opcao == '39':
+                print('{} fen'.format(am))
+            elif opcao == '40':
+                print('{} fang zhang'.format(an))
+            elif opcao == '41':
+                print('{} li'.format(ao))
+            elif opcao == '42':
+                print('{} hao'.format(ap))
+            elif opcao == '43':
+                print('{} fang chi'.format(aq))
+            elif opcao == '44':
+                print('{} fang cun China'.format(ar))
+            elif opcao == '45':
+                print('{} rai'.format(ba))
+            elif opcao == '46':
+                print('{} ngan'.format(bb))
+            elif opcao == '47':
+                print('{} tarang wah'.format(bc))
+            elif opcao == '48':
+                print('{} plethron'.format(bd))
+            elif opcao == '49':
+                print('{} aroura'.format(be))
+            elif opcao == '50':
+                print('{} hektos'.format(bf))
+            elif opcao == '51':
+                print('{} hēmiektos'.format(bg))
+            elif opcao == '52':
+                print('{} dodecaorgion'.format(bh))
+            elif opcao == '53':
+                print('{} decaorgion'.format(bi))
+            elif opcao == '54':
+                print('{} akaina'.format(bj))
+            elif opcao == '55':
+                print('{} hexapodēs ou orgya'.format(bk))
+            elif opcao == '56':
+                print('{} bema ou diploum'.format(bl))
+            elif opcao == '57':
+                print('{} pous'.format(bm))
+            elif opcao == '58':
+                print('{} saltus'.format(bn))
+            elif opcao == '59':
+                print('{} centurium'.format(bo))
+            elif opcao == '60':
+                print('{} geredium'.format(bp))
+            elif opcao == '61':
+                print('{} uger'.format(bq))
+            elif opcao == '62':
+                print('{} akt quadrado'.format(br))
+            elif opcao == '63':
+                print('{} klima'.format(bs))
+            elif opcao == '64':
+                print('{} akt quadrado pequeno'.format(bt))
+            elif opcao == '65':
+                print('{} decimpeda quadrada'.format(bu))
+            elif opcao == '66':
+                print('{} ped quadrado comum'.format(bv))
+            elif opcao == '67':
+                print('{} ped quadrado legal'.format(bw))
+            elif opcao == '68':
+                print('{} arpent'.format(bx))
+            elif opcao == '69':
+                print('{} perche'.format(by))
+            elif opcao == '70':
+                print('{} toise quadrada'.format(bz))
+            elif opcao == '71':
+                print('{} pied'.format(ca))
+            elif opcao == '72':
+                print('{} pouce'.format(cb))
+            elif opcao == '73':
+                print('{} legua'.format(cc))
+            elif opcao == '74':
+                print('{} labor'.format(cd))
+            elif opcao == '75':
+                print('{} caballería'.format(ce))
+            elif opcao == '76':
+                print('{} yugada'.format(cf))
+            elif opcao == '77':
+                print('{} fanegada'.format(cg))
+            elif opcao == '78':
+                print('{} aranzada'.format(ch))
+            elif opcao == '79':
+                print('{} cuerda de Puerto Rico'.format(ci))
+            elif opcao == '80':
+                print('{} celemin'.format(cj))
+            elif opcao == '81':
+                print('{} cuartillo'.format(ck))
+            elif opcao == '82':
+                print('{} estadal quadrado'.format(cl))
+            elif opcao == '83':
+                print('{} vara quadrada'.format(cm))
+            elif opcao == '84':
+                print('{} pie cuadrado'.format(cn))
+            elif opcao == '85':
+                print('{} braça quadrada'.format(co))
+            elif opcao == '86':
+                print('{} vara quadrada'.format(cp))
+            elif opcao == '87':
+                print('{} palmo quadrado'.format(cq))
+            elif opcao == '88':
+                print('{} polegada quadrada'.format(cr))
+            elif opcao == '89':
+                print('{} desyatina país'.format(cs))
+            elif opcao == '90':
+                print('{} desyatina fazendeiros'.format(ct))
+            elif opcao == '91':
+                print('{} verst quadrado'.format(cu))
+            elif opcao == '92':
+                print('{} arshin quadrado'.format(cv))
+            elif opcao == '93':
+                print('{} pé quadrado'.format(cw))
+            elif opcao == '94':
+                print('{} dulum'.format(cx))
+            elif opcao == '95':
+                print('{} dynym ou dylym'.format(cy))
+            elif opcao == '96':
+                print('{} donum'.format(cz))
+            elif opcao == '97':
+                print('{} skales'.format(da))
+            elif opcao == '98':
+                print('{} stremma grega'.format(db))
+            elif opcao == '99':
+                print('{} stremma turca'.format(dc))
+            elif opcao == '100':
+                print('{} dunam do Iraque'.format(dd))
+            elif opcao == '101':
+                print('{} dönüm'.format(de))
+            elif opcao == '102':
+                print('{} dönüm antigo'.format(df))
+            elif opcao == '103':
+                print('{} feddan'.format(dg))
+            elif opcao == '104':
+                print('{} kirat'.format(dh))
+            elif opcao == '105':
+                print('{} manzana da Argentina'.format(di))
+            elif opcao == '106':
+                print('{} manzana da Belize'.format(dj))
+            elif opcao == '107':
+                print('{} manzana da Costa Rica'.format(dk))
+            elif opcao == '108':
+                print('{} manzana da Guatemala'.format(dl))
+            elif opcao == '109':
+                print('{} manzana da Honduras'.format(dm))
+            elif opcao == '110':
+                print('{} manzana da Nicarágua'.format(dn))
+            elif opcao == '111':
+                print('{} cuadra da Argentina'.format(do))
+            elif opcao == '112':
+                print('{} cuadra do Chile'.format(dp))
+            elif opcao == '113':
+                print('{} cuadra do Equador'.format(dq))
+            elif opcao == '114':
+                print('{} cuadra do Paraguai'.format(dr))
+            elif opcao == '115':
+                print('{} cuadra do Peru'.format(ds))
+            elif opcao == '116':
+                print('{} cuadra do Uruguai'.format(dt))
+            elif opcao == '117':
+                print('{} vara quadrada do Panamá e da Colômbia'.format(du))
+            elif opcao == '118':
+                print('{} vara quadrada do Chile, Costa Rica, República Dominicana, Equador, El Salvador, Guatemala, Honduras, México, Nicarágua, Peru, São Tomé e Príncipe, Venezuela'.format(dv))
+            elif opcao == '119':
+                print('{} vara quadrada de Cuba'.format(dw))
+            elif opcao == '120':
+                print('{} vara quadrada da Argentina, Paraguai, Uruguai'.format(dx))
+            elif opcao == '121':
+                print('{} vara quadrada do Brasil'.format(dy))
+            elif opcao == '122':
+                print('{} polegada circular'.format(dz))
+            elif opcao == '123':
+                print('{} kcmil, MCM'.format(ea))
+            elif opcao == '124':
+                print('{} cmil'.format(eb))
+            elif opcao == '125':
+                print('{} L²'.format(ec))
+            else:
+                print('We had a problem with the data types you entered!')
+
+            print ('The CATEC thanks you for your inquiry!')
+        case "2":
+            n1 = float(input ('Enter a value in l: '))
+            a = n1 / 100
+            b = n1 / 10
+            c = n1
+            d = n1 * 10
+            e = n1 * 100
+            f = n1 * 1000
+            g = n1 * 1000000
+            h = n1 / 1000000000000
+            i = n1 / 1000
+            j = n1
+            k = n1 * 1000
+            l = n1 * 1000000
+
+            m = n1 / 10000000000 * 8107
+            n = n1 / 100000 * 629
+            o = n1 / 10000 * 2642 
+            p = n1 / 1000 * 1057
+            q = n1 / 1000 * 2113
+            r = n1 / 1000 * 8454
+            s = n1 / 100 * 3381
+            t = n1 / 10 * 2705
+            u = n1 * 16231
+
+            v = n1 / 1000000 *  8648
+            w = n1 / 100000 * 2838
+            x = n1 / 10000 * 1135
+            y = n1 / 1000 * 227
+            z = n1 / 10000 * 9081
+            aa = n1 / 1000 * 1816
+
+            ab = n1 / 1000 * 2113
+            ac = n1 / 1000 * 4227
+            ad = n1 / 1000 * 4227
+            ae = n1 / 1000 * 6763
+            af = n1 / 100 * 1691
+            ag = n1 / 100 * 3381
+            ah = n1 / 100 * 6763
+            ai = n1 / 10 * 1353
+            aj = n1 / 10 * 2705
+            ak = n1 / 10 * 2705
+            al = n1 * 16231
+
+            au = n1 / 1000000 * 1427
+            av = n1 / 100000 * 611
+            aw = n1 / 10000 * 275
+            ax = n1 / 100 * 11
+            ay = n1 / 100 * 22
+            az = n1 / 10000 * 8799
+            ba = n1 / 100 * 176
+            bb = n1 / 10 * 352
+            bc = n1 / 10 * 2816
+            bd = n1 / 10 * 8447
+            be = n1 * 16894
+
+            bf = n1 / 10000000000000000 * 2399
+            bg = n1 / 100000000 * 3531
+            bh = n1 / 1000000 * 1308
+            bi = n1 / 10000000 * 3531
+            bj = n1 / 100000 * 3531
+            bk = n1 / 100 * 6102
+
+            bl = n1 / 1000000 * 1047
+            bm = n1 / 1000000 * 2095
+            bn = n1 / 1000000 * 3142
+            bo = n1 / 100000 * 419
+            bp = n1 / 1000000 * 6285
+            bq = n1 / 100000 * 838
+            br = n1 / 100000 * 1466
+
+            bs = n1 / 1000000 * 1018
+            bt = n1 / 100000 * 611
+            bu = n1 / 100000 * 1222
+            bv = n1 / 100000 * 1222 * 2
+            bw = n1 / 100000 * 1222 * 4
+
+            bx = n1 / 1000000 * 8522
+            by = n1 / 100000 * 1704
+            bz = n1 / 100000 * 1704
+            ca = n1 / 100000 * 3409
+
+            cb = n1 / 1000 * 4227
+            cc = n1 / 100 * 6763
+            cd = n1 / 10 * 2029
+
+            ce = n1 * 50
+            cf = n1 * 100
+            cg = n1 * 200
+
+            ch = n1 / 1000 * 4167
+            ci = n1 / 100 * 6667
+            cj = n1 * 200
+
+            ck = n1 * 236731775796070000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+
+            cl = n1 / 100000000000000000000000000000000000000000000000000000000 * 3404
+            cm = n1 / 1000000000000000000000000000000000000000000000000000000 * 1181
+            cn = n1 / 10000000000000000000000000000000000000 * 1718
+            co = n1 / 100000000000000000000000000000000 * 3711
+
+            cp = n1 / 100000 * 14
+            cq = n1 / 10000000 * 3531
+            cr = n1 / 10000000 * 3531
+
+            cs = n1 / 10000000000 * 4238
+            ct = n1 / 10000000 * 2759
+            cu = n1 / 10000000 * 4238
+            cv = n1 / 10000000 * 5547
+            cw = n1 / 10000000 * 8829
+            cx = n1 / 1000 * 1
+            cy = n1 / 100000 * 2774
+            cz = n1 / 10000 * 4238
+
+            da = n1 / 10 * 5544
+            db = n1 / 100 * 5544
+            dc = n1 / 1000 * 5544
+            dd = n1 / 10000 * 5544
+            de = n1 / 100000 * 5544
+            df = n1 / 1000000 * 5544
+
+            dg = n1 / 1000000 * 9657
+            dh = n1 / 100000 * 1931
+            di = n1 / 100000 * 9657
+            dj = n1 / 10000 * 9657
+            dk = n1 / 1000 * 9657
+            dl = n1 / 100 * 9657
+
+            dm = n1 / 100
+            dn = n1 / 10
+            do = n1
+            dp = n1 * 10
+            dq = n1 * 100
+            dr = n1 * 1000
+
+            ds = n1 * 5 / 10000
+            dt = n1 * 4 / 100
+            du = n1 * 5 / 100
+            dv = n1 * 1
+            dw = n1 * 8
+            dx = n1 * 32
+            dy = n1 * 128
+
+            dz = n1 / 100000 * 1957
+            ea = n1 / 10000 * 1174
+            eb = n1 / 10000 * 2348
+            ec = n1 / 10000 * 9393
+            ed = n1 / 1000 * 1879
+            ee = n1 / 1000 * 3757
+            ef = n1 / 100 * 1503
+            eg = n1 / 100 * 2254
+            eh = n1 / 10 * 2254
+
+            ei = n1 / 100000 * 2609
+            ej = n1 / 100000 * 3914
+            ek = n1 / 10000 * 3131
+            el = n1 / 1000 * 1879
+            em = n1 / 1000 * 3757
+            en = n1 / 1000 * 7514
+            eo = n1 / 100 * 1503
+            ep = n1 / 100 * 2254
+            eq = n1 / 100 * 4509
+            er = n1 / 100 * 9017
+            es = n1 / 10 * 1127
+            et = n1 / 10 * 2254
+
+            eu = n1 / 1000000 * 1928
+            ev = n1 / 100000 * 3856
+            ew = n1 / 100000 * 7712
+            ex = n1 / 100000 * 7712
+            ey = n1 / 10000 * 1157
+            ez = n1 / 10000 * 2314
+            fa = n1 / 10000 * 3085
+            fb = n1 / 1000 * 1851
+            fc = n1 / 1000 * 3702
+            fd = n1 / 1000 * 3702
+            fe = n1 / 1000 * 5552
+            ff = n1 / 1000 * 7403
+            fg = n1 / 10 * 111
+            fh = n1 / 100 * 1481
+            fi = n1 / 100 * 2221
+            fj = n1 / 100 * 8884
+
+            fk = n1 / 1000000 * 1502
+            fl = n1 / 100000 * 1802
+            fm = n1 / 100000 * 7209
+            fn = n1 / 10000 * 2163
+            fo = n1 / 10000 * 4325
+            fp = n1 / 10000 * 8651
+            fq = n1 / 10000 * 2163
+
+            fr = n1 / 1000000 * 3875
+            fs = n1 / 1000 * 62
+            ft = n1 / 1000 * 62
+            fu = n1 / 1000 * 496
+            fv = n1 / 1000 * 1323
+            fw = n1 / 1000 * 1984
+            fx = n1 / 1000 * 7937
+            fy = n1 / 1000 * 7943
+            fz = n1 / 1000 * 7937
+
+            ga = n1 / 1000000 * 1208
+            gb = n1 / 100000 * 1812
+            gc = n1 / 100000 * 7246
+            gd = n1 / 10000 * 2899
+            ge = n1 / 10000 * 5797
+            gf = n1 / 1000 * 1159
+            gg = n1 / 1000 * 2319
+            gh = n1 / 1000 * 4638
+            gi = n1 / 1000 * 9275
+
+            gj = n1 / 100000 * 119
+            gk = n1 / 1000000 * 2381
+            gl = n1 / 100000 * 5952
+            gm = n1 / 100000 * 5952
+            gn = n1 / 1000 * 119
+            go = n1 / 10000 * 7143
+            gp = n1 / 1000 * 2857
+            gq = n1 / 1000 * 5714
+            gr = n1 / 100 * 1143
+
+            gs = n1 / 100000 * 2941
+            gt = n1 / 1000 * 1203
+
+            gu = n1 / 100000 * 3811
+            gv = n1 / 10000 * 813
+            gw = n1 / 10000 * 3049
+
+            gx = n1 / 10000 * 813
+            gy = n1 / 1000 * 813
+            gz = n1 / 10000 * 3252
+            ha = n1 / 1000 * 1301
+            hb = n1 / 1000 * 1626
+            hc = n1 / 100 * 813
+            hd = n1 / 100 * 1626
+
+            he = n1 / 1000000 * 4545
+            hf = n1 / 1000000 * 9091
+            hg = n1 / 100000 * 4545
+            hh = n1 / 10000 * 1364
+            hi = n1 / 10000 * 8182
+            hj = n1 / 1000 * 3273
+            hk = n1 / 100 * 1964
+            hl = n1 / 100 * 3927
+
+            hm = n1 / 100000 * 4545
+            hn = n1 / 10000 * 2727
+            ho = n1 / 1000 * 3273
+
+            print('\nConversion options:')
+            print('\n 1- hl - METRIC MEASURES \n 2- decalitro - METRIC MEASURES \n 3- l - METRIC MEASURES \n 4- dl - METRIC MEASURES ' \
+            '\n 5- cl - METRIC MEASURES \n 6- ml - METRIC MEASURES \n 7- µl - METRIC MEASURES \n 8- km³ - METRIC MEASURES ' \
+            '\n 9- m³ - METRIC MEASURES \n 10- dm³ - METRIC MEASURES \n 11- cc - METRIC MEASURES \n 12- mm³ - METRIC MEASURES ' \
+            '\n 13- acre-pé - USA LIQUIDS \n 14- barril (petróleo) - USA LIQUIDS \n 15- gal - USA LIQUIDS \n 16- qt - USA LIQUIDS ' \
+            '\n 17- pt - USA LIQUIDS \n 18- gill - USA LIQUIDS \n 19- fl oz - USA LIQUIDS \n 20- fl dr - USA LIQUIDS \n 21- min - USA LIQUIDS ' \
+            '\n 22- barril - USA DRY \n 23- bu - USA DRY \n 24- pk - USA DRY \n 25- gal - USA DRY \n 26- qt - USA DRY \n 27- pt - USA DRY '
+            '\n 28- pt - APOTHECARIES \n 29- copo de vidro - APOTHECARIES \n 30- xícara de café da manhã - APOTHECARIES ' \
+            '\n 31- xícara de chá - APOTHECARIES \n 32- taça de vinho - APOTHECARIES \n 33- ƒ℥ - APOTHECARIES \n 34- colher de sopa - APOTHECARIES ' \
+            '\n 35- colher de sobremesa - APOTHECARIES \n 36- ƒʒ - APOTHECARIES \n 37- colher de chá - APOTHECARIES \n 38- minim - APOTHECARIES ' \
+            '\n 39- perch - ENGLAND \n 40- barril - ENGLAND \n 41- bu - ENGLAND \n 42- pk - ENGLAND \n 43- gal - ENGLAND ' \
+            '\n 44- qt - ENGLAND \n 45- pt - ENGLAND \n 46- oz - ENGLAND \n 47- fl dr - ENGLAND \n 48- escrópulo líquido - ENGLAND \n 49- min - ENGLAND')
+            print('\n 50- mi³ - USA/ENGLAND \n 51- mcf - USA/ENGLAND \n 52- yd³ - USA/ENGLAND \n 53- ccf - USA/ENGLAND ' \
+            '\n 54- ft³ - USA/ENGLAND \n 55- in³ - USA/ENGLAND')
+            print('\n 56- tun - ENGLAND|WINE \n 57- butt - ENGLAND|WINE \n 58- puncheon - ENGLAND|WINE \n 59- hogsheads - ENGLAND|WINE ' \
+            '\n 60- tierce - ENGLAND|WINE \n 61- barril - ENGLAND|WINE \n 62- rundlet - ENGLAND|WINE')
+            print('\n 63- hogsheads - ENGLAND|BEER \n 64- barril - ENGLAND|BEER \n 65- kilderkin - ENGLAND|BEER \n 66- firkin - ENGLAND|BEER \n 67- pin - ENGLAND|BEER')
+            print('\n 68- Barril de cerveja norte-americano - USA|BEER \n 69- Meio-barril de cerveja norte-americano - USA|BEER \n 70- Barrilete de cerveja norte-americano (típico) - USA|BEER \n 71- Quarto de barril de cerveja norte-americano - USA|BEER')
+            print('\n 72- xícara - USA~KITCHEN \n 73- colher de sopa - USA~KITCHEN \n 74- colher de chá - USA~KITCHEN')
+            print('\n 75- colher de sopa - AUSTRÁLIA~KITCHEN \n 76- colher de sobremesa - AUSTRÁLIA~KITCHEN \n 77- colher de chá - AUSTRÁLIA~KITCHEN')
+            print('\n 78- xícara - KITCHEN \n 79- colher de sopa - KITCHEN \n 80- colher de chá - KITCHEN')
+            print('\n 81- L³ - NATURAL UNITS')
+            print('\n 82- pc³ - ASTRONOMY \n 83-  ano-luz cúbico - ASTRONOMY \n 84- minuto-luz cúbico - ASTRONOMY \n 85- segundo-luz cúbico - ASTRONOMY')
+            print('\n 86- arqueação - NAVAL \n 87- tonelada de registro - NAVAL \n 88- Sistema de Medição Universal do Canal do Panamá - NAVAL')
+            print('\n 89- milhão de board-feet (mmfbm, mmbdft, mmbf) - WOOD \n 90- corda - WOOD ' \
+            '\n 91- mil board-feet (mfbm, mbdft, mbf) - WOOD \n 92- HT - WOOD \n 93- tonelada cúbica de madeira - WOOD ' \
+            '\n 94- estere - WOOD \n 95- hoppus pé, hoppus ft³ (h ft) - WOOD \n 96- board-foot (fbmm, bdft, bf) - WOOD')
+            print ('\n 97- sai - JAPAN \n 98- shaku - JAPAN \n 99- go - JAPAN \n 100- sho - JAPAN \n 101- to - JAPAN \n 102- koku - JAPAN')
+            print ('\n 103- dan - CHINA 1915#1930 \n 104- hu - CHINA 1915#1930 \n 105- dou - CHINA 1915#1930 \n 106- sheng - CHINA 1915#1930 \n 107- ge - CHINA 1915#1930 \n 108- shao - CHINA 1915#1930')
+            print ('\n 109- dan - CHINA 1930#TODAY \n 110- dou - CHINA 1930#TODAY \n 111- sheng - CHINA 1930#TODAY \n 112- ge - CHINA 1930#TODAY \n 113- shao - CHINA 1930#TODAY \n 114- cuo - CHINA 1930#TODAY')
+            print ('\n 115- kwian - THAILAND \n 116- sat - THAILAND \n 117- thang - THAILAND \n 118- thanan - THAILAND \n 119- fai mue - THAILAND \n 120- kam mue - THAILAND \n 121- yip mue - THAILAND')
+            print ('\n 122- medimnos - GREECE ARTIC DRIED \n 123- hekteus - GREECE ARTIC DRIED \n 124- hēmiekton - GREECE ARTIC DRIED \n 125- choinix - GREECE ARTIC DRIED \n 126- xestēs - GREECE ARTIC DRIED \n 127- kotylē ou hēmina - GREECE ARTIC DRIED \n 128- oxybathon - GREECE ARTIC DRIED \n 129- kyathos - GREECE ARTIC DRIED \n 130- kochliarion - GREECE ARTIC DRIED')
+            print ('\n 131- metrētēs - GREECE ARTIC LIQUID \n 132- keramion - GREECE ARTIC LIQUID \n 133- chous - GREECE ARTIC LIQUID ' \
+            '\n 134- xestēs - GREECE ARTIC LIQUID \n 135- kotylē, tryblion ou hēmina - GREECE ARTIC LIQUID ' \
+            '\n 136- tetarton, hēmikotylē - GREECE ARTIC LIQUID \n 137- oxybathon - GREECE ARTIC LIQUID ' \
+            '\n 138- kyathos - GREECE ARTIC LIQUID \n 139- konchē - GREECE ARTIC LIQUID \n 140- mystron - GREECE ARTIC LIQUID ' \
+            '\n 141- chēmē - GREECE ARTIC LIQUID \n 142- kochliarion - GREECE ARTIC LIQUID')
+            print ('\n 143- culeus - ROME \n 144- amphora quadrantal - ROME \n 145- urna - ROME \n 146- modius castrensis - ROME \n 147- modius - ROME \n 148- semimodius - ROME \n 149- congius - ROME \n 150- sextarius - ROME \n 151- hemina - ROME \n 152- cotyla - ROME \n 153- triens - ROME \n 154- quartarius - ROME \n 155- sextans - ROME \n 156- acetabulum - ROME \n 157- cyathus - ROME \n 158- ligula - ROME')
+            print ('\n 159- cahíz - ANCIENT SPAIN DRIED \n 160- fanega - ANCIENT SPAIN DRIED \n 161- cuartilla - ANCIENT SPAIN DRIED \n 162- celemín - ANCIENT SPAIN DRIED \n 163- medio - ANCIENT SPAIN DRIED \n 164- cuartillo - ANCIENT SPAIN DRIED \n 165- ochavo - ANCIENT SPAIN DRIED')
+            print ('\n 166- moyo - ANCIENT SPAIN LIQUID \n 167- cántara - ANCIENT SPAIN LIQUID \n 168- arroba - ANCIENT SPAIN LIQUID \n 169- azumbre - ANCIENT SPAIN LIQUID \n 170- botella - ANCIENT SPAIN LIQUID \n 171- cuartillo - ANCIENT SPAIN LIQUID \n 172- copa - ANCIENT SPAIN LIQUID \n 173- panilla - ANCIENT SPAIN LIQUID \n 174- cortadillo - ANCIENT SPAIN LIQUID')
+            print ('\n 175- moio - ANCIENT PORTUGAL DRIED \n 176- fanga - ANCIENT PORTUGAL DRIED \n 177- alqueire - ANCIENT PORTUGAL DRIED \n 178- quarta - ANCIENT PORTUGAL DRIED \n 179- oitava - ANCIENT PORTUGAL DRIED \n 180- maquia - ANCIENT PORTUGAL DRIED \n 181- selamim - ANCIENT PORTUGAL DRIED \n 182- meio-selamim - ANCIENT PORTUGAL DRIED \n 183- quarto de selamim - ANCIENT PORTUGAL DRIED')
+            print ('\n 184- tonel - ANCIENT PORTUGAL LIQUID \n 185- pipa - ANCIENT PORTUGAL LIQUID \n 186- almude - ANCIENT PORTUGAL LIQUID ' \
+            '\n 187- cântaro - ANCIENT PORTUGAL LIQUID \n 188- pote - ANCIENT PORTUGAL LIQUID \n 189- canada - ANCIENT PORTUGAL LIQUID ' \
+            '\n 190- quartilho - ANCIENT PORTUGAL LIQUID \n 191- meio-quartilho - ANCIENT PORTUGAL LIQUID \n 192- quarto de quartilho - ANCIENT PORTUGAL LIQUID')
+            print ('\n 193- minot - ANCIENT FRANCE \n 194- litron - ANCIENT FRANCE')
+            print ('\n 195- cetverik - ANCIENT RUSSIA DRIED \n 196- vedro - ANCIENT RUSSIA DRIED \n 197- garnetz - ANCIENT RUSSIA DRIED')
+            print ('\n 198- vedro - ANCIENT RUSSIA LIQUID \n 199- shtoff - ANCIENT RUSSIA LIQUID \n 200- chetvert - ANCIENT RUSSIA LIQUID \n 201- garrafa de vinho - ANCIENT RUSSIA LIQUID \n 202- garrafa de vodca - ANCIENT RUSSIA LIQUID \n 203- charka - ANCIENT RUSSIA LIQUID \n 204- shkalik - ANCIENT RUSSIA LIQUID')
+            print ('\n 205- coro - BIBLE DRIED \n 206- letec - BIBLE DRIED \n 207- efa - BIBLE DRIED \n 208- seá - BIBLE DRIED \n 209- cabe - BIBLE DRIED \n 210- log - BIBLE DRIED \n 211- bezah - BIBLE DRIED \n 212- kezayit - BIBLE DRIED')
+            print ('\n 213- bato - BIBLE LIQUID \n 214- hin - BIBLE LIQUID \n 215- log - BIBLE LIQUID')
+
+
+            opcao = input('\nYou want to convert l to which unit? ').strip()
+
+            if opcao == '1':
+                print('{} hl'.format(a))
+            elif opcao == '2':
+                print('{} decalitro'.format(b))
+            elif opcao == '3':
+                print('{} l'.format(c))
+            elif opcao == '4':
+                print('{} dl'.format(d))
+            elif opcao == '5':
+                print('{} cl'.format(e))
+            elif opcao == '6':
+                print('{} ml'.format(f))
+            elif opcao == '7':
+                print('{} µl'.format(g))
+            elif opcao == '8':
+                print('{} km³'.format(h))
+            elif opcao == '9':
+                print('{} m³'.format(i))
+            elif opcao == '10':
+                print('{} dm³'.format(j))
+            elif opcao == '11':
+                print('{} cc'.format(k))
+            elif opcao == '12':
+                print('{} mm³'.format(l))
+            elif opcao == '13':
+                print('{} acre-pé'.format(m))
+            elif opcao == '14':
+                print('{} barril (petróleo)'.format(n))
+            elif opcao == '15':
+                print('{} gal'.format(o))
+            elif opcao == '16':
+                print('{} qt'.format(p))
+            elif opcao == '17':
+                print('{} pt'.format(q))
+            elif opcao == '18':
+                print('{} gill'.format(r))
+            elif opcao == '19':
+                print('{} fl oz'.format(s))
+            elif opcao == '20':
+                print('{} fl dr'.format(t))
+            elif opcao == '21':
+                print('{} min'.format(u))
+            elif opcao == '22':
+                print('{} barril'.format(v))
+            elif opcao == '23':
+                print('{} bu'.format(w))
+            elif opcao == '24':
+                print('{} pk'.format(x))
+            elif opcao == '25':
+                print('{} gal'.format(y))
+            elif opcao == '26':
+                print('{} qt'.format(z))
+            elif opcao == '27':
+                print('{} pt'.format(aa))
+            elif opcao == '28':
+                print('{} pt'.format(ab))
+            elif opcao == '29':
+                print('{} copo de vidro'.format(ac))
+            elif opcao == '30':
+                print('{} xícara de café da manhã'.format(ad))
+            elif opcao == '31':
+                print('{} xícara de chá'.format(ae))
+            elif opcao == '32':
+                print('{} taça de vinho'.format(af))
+            elif opcao == '33':
+                print('{} ƒ℥'.format(ag))
+            elif opcao == '34':
+                print('{} colher de sopa'.format(ah))
+            elif opcao == '35':
+                print('{} colher de sobremesa'.format(ai))
+            elif opcao == '36':
+                print('{} ƒʒ'.format(aj))
+            elif opcao == '37':
+                print('{} colher de chá'.format(ak))
+            elif opcao == '38':
+                print('{} minim'.format(al))
+            elif opcao == '39':
+                print('{} perch'.format(au))
+            elif opcao == '40':
+                print('{} barril'.format(av))
+            elif opcao == '41':
+                print('{} bu'.format(aw))
+            elif opcao == '42':
+                print('{} pk'.format(ax))
+            elif opcao == '43':
+                print('{} gal'.format(ay))
+            elif opcao == '44':
+                print('{} qt'.format(az))
+            elif opcao == '45':
+                print('{} pt'.format(ba))
+            elif opcao == '46':
+                print('{} oz'.format(bb))
+            elif opcao == '47':
+                print('{} fl dr'.format(bc))
+            elif opcao == '48':
+                print('{} escrópulo líquido'.format(bd))
+            elif opcao == '49':
+                print('{} min'.format(be))
+            elif opcao == '50':
+                print('{} mi³'.format(bf))
+            elif opcao == '51':
+                print('{} mcf'.format(bg))
+            elif opcao == '52':
+                print('{} yd³'.format(bh))
+            elif opcao == '53':
+                print('{} ccf'.format(bi))
+            elif opcao == '54':
+                print('{} ft³'.format(bj))
+            elif opcao == '55':
+                print('{} in³'.format(bk))
+            elif opcao == '56':
+                print('{} tun'.format(bl))
+            elif opcao == '57':
+                print('{} butt'.format(bm))
+            elif opcao == '58':
+                print('{} puncheon'.format(bn))
+            elif opcao == '59':
+                print('{} hogsheads'.format(bo))
+            elif opcao == '60':
+                print('{} tierce'.format(bp))
+            elif opcao == '61':
+                print('{} barril'.format(bq))
+            elif opcao == '62':
+                print('{} rundlet'.format(br))
+            elif opcao == '63':
+                print('{} hogsheads'.format(bs))
+            elif opcao == '64':
+                print('{} barril'.format(bt))
+            elif opcao == '65':
+                print('{} kilderkin'.format(bu))
+            elif opcao == '66':
+                print('{} firkin'.format(bv))
+            elif opcao == '67':
+                print('{} pin'.format(bw))
+            elif opcao == '68':
+                print('{} Barril de cerveja norte-americano'.format(bx))
+            elif opcao == '69':
+                print('{} Meio-barril de cerveja norte-americano'.format(by))
+            elif opcao == '70':
+                print('{} Barrilete de cerveja norte-americano (típico)'.format(bz))
+            elif opcao == '71':
+                print('{} Quarto de barril de cerveja norte-americano'.format(ca))
+            elif opcao == '72':
+                print('{} xícara'.format(cb))
+            elif opcao == '73':
+                print('{} colher de sopa'.format(cc))
+            elif opcao == '74':
+                print('{} colher de chá'.format(cd))
+            elif opcao == '75':
+                print('{} colher de sopa'.format(ce))
+            elif opcao == '76':
+                print('{} colher de sobremesa'.format(cf))
+            elif opcao == '77':
+                print('{} colher de chá'.format(cg))
+            elif opcao == '78':
+                print('{} xícara'.format(ch))
+            elif opcao == '79':
+                print('{} colher de sopa'.format(ci))
+            elif opcao == '80':
+                print('{} colher de chá'.format(cj))
+            elif opcao == '81':
+                print('{} L³'.format(ck))
+            elif opcao == '82':
+                print('{} pc³'.format(cl))
+            elif opcao == '83':
+                print('{} ano-luz cúbico'.format(cm))
+            elif opcao == '84':
+                print('{} minuto-luz cúbico'.format(cn))
+            elif opcao == '85':
+                print('{} segundo-luz cúbico'.format(co))
+            elif opcao == '86':
+                print('{} arqueação'.format(cp))
+            elif opcao == '87':
+                print('{} tonelada de registro'.format(cq))
+            elif opcao == '88':
+                print('{} Sistema de Medição Universal do Canal do Panamá'.format(cr))
+            elif opcao == '89':
+                print('{} milhão de board-feet (mmfbm, mmbdft, mmbf)'.format(cs))
+            elif opcao == '90':
+                print('{} corda'.format(ct))
+            elif opcao == '91':
+                print('{} mil board-feet (mfbm, mbdft, mbf)'.format(cu))
+            elif opcao == '92':
+                print('{} HT'.format(cv))
+            elif opcao == '93':
+                print('{} tonelada cúbica de madeira'.format(cw))
+            elif opcao == '94':
+                print('{} estere'.format(cx))
+            elif opcao == '95':
+                print('{} hoppus pé, hoppus ft³ (h ft)'.format(cy))
+            elif opcao == '96':
+                print('{} board-foot (fbmm, bdft, bf)'.format(cz))
+            elif opcao == '97':
+                print('{} sai'.format(da))
+            elif opcao == '98':
+                print('{} shaku'.format(db))
+            elif opcao == '99':
+                print('{} go'.format(dc))
+            elif opcao == '100':
+                print('{} sho'.format(dd))
+            elif opcao == '101':
+                print('{} to'.format(de))
+            elif opcao == '102':
+                print('{} koku'.format(df))
+            elif opcao == '103':
+                print('{} dan'.format(dg))
+            elif opcao == '104':
+                print('{} hu'.format(dh))
+            elif opcao == '105':
+                print('{} dou'.format(di))
+            elif opcao == '106':
+                print('{} sheng'.format(dj))
+            elif opcao == '107':
+                print('{} ge'.format(dk))
+            elif opcao == '108':
+                print('{} shao'.format(dl))
+            elif opcao == '109':
+                print('{} dan'.format(dm))
+            elif opcao == '110':
+                print('{} dou'.format(dn))
+            elif opcao == '111':
+                print('{} sheng'.format(do))
+            elif opcao == '112':
+                print('{} ge'.format(dp))
+            elif opcao == '113':
+                print('{} shao'.format(dq))
+            elif opcao == '114':
+                print('{} cuo'.format(dr))
+            elif opcao == '115':
+                print('{} kwian'.format(ds))
+            elif opcao == '116':
+                print('{} sat'.format(dt))
+            elif opcao == '117':
+                print('{} thang'.format(du))
+            elif opcao == '118':
+                print('{} thanan'.format(dv))
+            elif opcao == '119':
+                print('{} fai mue'.format(dw))
+            elif opcao == '120':
+                print('{} kam mue'.format(dx))
+            elif opcao == '121':
+                print('{} yip mue'.format(dy))
+            elif opcao == '122':
+                print('{} medimnos'.format(dz))
+            elif opcao == '123':
+                print('{} hekteus'.format(ea))
+            elif opcao == '124':
+                print('{} hēmiekton'.format(eb))
+            elif opcao == '125':
+                print('{} choinix'.format(ec))
+            elif opcao == '126':
+                print('{} xestēs'.format(ed))
+            elif opcao == '127':
+                print('{} kotylē ou hēmina'.format(ee))
+            elif opcao == '128':
+                print('{} oxybathon'.format(ef))
+            elif opcao == '129':
+                print('{} kyathos'.format(eg))
+            elif opcao == '130':
+                print('{} kochliarion'.format(eh))
+            elif opcao == '131':
+                print('{} metrētēs'.format(ei))
+            elif opcao == '132':
+                print('{} keramion'.format(ej))
+            elif opcao == '133':
+                print('{} chous'.format(ek))
+            elif opcao == '134':
+                print('{} xestēs'.format(el))
+            elif opcao == '135':
+                print('{} kotylē, tryblion ou hēmina'.format(em))
+            elif opcao == '136':
+                print('{} tetarton, hēmikotylē'.format(en))
+            elif opcao == '137':
+                print('{} oxybathon'.format(eo))
+            elif opcao == '138':
+                print('{} kyathos'.format(ep))
+            elif opcao == '139':
+                print('{} konchē'.format(eq))
+            elif opcao == '140':
+                print('{} mystron'.format(er))
+            elif opcao == '141':
+                print('{} chēmē'.format(es))
+            elif opcao == '142':
+                print('{} kochliarion'.format(et))
+            elif opcao == '143':
+                print('{} culeus'.format(eu))
+            elif opcao == '144':
+                print('{} amphora quadrantal'.format(ev))
+            elif opcao == '145':
+                print('{} urna'.format(ew))
+            elif opcao == '146':
+                print('{} modius castrensis'.format(ex))
+            elif opcao == '147':
+                print('{} modius'.format(ey))
+            elif opcao == '148':
+                print('{} semimodius'.format(ez))
+            elif opcao == '149':
+                print('{} congius'.format(fa))
+            elif opcao == '150':
+                print('{} sextarius'.format(fb))
+            elif opcao == '151':
+                print('{} hemina'.format(fc))
+            elif opcao == '152':
+                print('{} cotyla'.format(fd))
+            elif opcao == '153':
+                print('{} triens'.format(fe))
+            elif opcao == '154':
+                print('{} quartarius'.format(ff))
+            elif opcao == '155':
+                print('{} sextans'.format(fg))
+            elif opcao == '156':
+                print('{} acetabulum'.format(fh))
+            elif opcao == '157':
+                print('{} cyathus'.format(fi))
+            elif opcao == '158':
+                print('{} ligula'.format(fj))
+            elif opcao == '159':
+                print('{} cahíz'.format(fk))
+            elif opcao == '160':
+                print('{} fanega'.format(fl))
+            elif opcao == '161':
+                print('{} cuartilla'.format(fm))
+            elif opcao == '162':
+                print('{} celemín'.format(fn))
+            elif opcao == '163':
+                print('{} medio'.format(fo))
+            elif opcao == '164':
+                print('{} cuartillo'.format(fp))
+            elif opcao == '165':
+                print('{} ochavo'.format(fq))
+            elif opcao == '166':
+                print('{} moyo'.format(fr))
+            elif opcao == '167':
+                print('{} cántara'.format(fs))
+            elif opcao == '168':
+                print('{} arroba'.format(ft))
+            elif opcao == '169':
+                print('{} azumbre'.format(fu))
+            elif opcao == '170':
+                print('{} botella'.format(fv))
+            elif opcao == '171':
+                print('{} cuartillo'.format(fw))
+            elif opcao == '172':
+                print('{} copa'.format(fx))
+            elif opcao == '173':
+                print('{} panilla'.format(fy))
+            elif opcao == '174':
+                print('{} cortadillo'.format(fz))
+            elif opcao == '175':
+                print('{} moio'.format(ga))
+            elif opcao == '176':
+                print('{} fanga'.format(gb))
+            elif opcao == '177':
+                print('{} alqueire'.format(gc))
+            elif opcao == '178':
+                print('{} quarta'.format(gd))
+            elif opcao == '179':
+                print('{} oitava'.format(ge))
+            elif opcao == '180':
+                print('{} maquia'.format(gf))
+            elif opcao == '181':
+                print('{} selamim'.format(gg))
+            elif opcao == '182':
+                print('{} meio-selamim'.format(gh))
+            elif opcao == '183':
+                print('{} quarto de selamim'.format(gi))
+            elif opcao == '184':
+                print('{} tonel'.format(gj))
+            elif opcao == '185':
+                print('{} pipa'.format(gk))
+            elif opcao == '186':
+                print('{} almude'.format(gl))
+            elif opcao == '187':
+                print('{} cântaro'.format(gm))
+            elif opcao == '188':
+                print('{} pote'.format(gn))
+            elif opcao == '189':
+                print('{} canada'.format(go))
+            elif opcao == '190':
+                print('{} quartilho'.format(gp))
+            elif opcao == '191':
+                print('{} meio-quartilho'.format(gq))
+            elif opcao == '192':
+                print('{} quarto de quartilho'.format(gr))
+            elif opcao == '193':
+                print('{} minot'.format(gs))
+            elif opcao == '194':
+                print('{} litron'.format(gt))
+            elif opcao == '195':
+                print('{} cetverik'.format(gu))
+            elif opcao == '196':
+                print('{} vedro'.format(gv))
+            elif opcao == '197':
+                print('{} garnetz'.format(gw))
+            elif opcao == '198':
+                print('{} vedro'.format(gx))
+            elif opcao == '199':
+                print('{} shtoff'.format(gy))
+            elif opcao == '200':
+                print('{} chetvert'.format(gz))
+            elif opcao == '201':
+                print('{} garrafa de vinho'.format(ha))
+            elif opcao == '202':
+                print('{} garrafa de vodca'.format(hb))
+            elif opcao == '203':
+                print('{} charka'.format(hc))
+            elif opcao == '204':
+                print('{} shkalik'.format(hd))
+            elif opcao == '205':
+                print('{} coro'.format(he))
+            elif opcao == '206':
+                print('{} letec'.format(hf))
+            elif opcao == '207':
+                print('{} efa'.format(hg))
+            elif opcao == '208':
+                print('{} seá'.format(hh))
+            elif opcao == '209':
+                print('{} cabe'.format(hi))
+            elif opcao == '210':
+                print('{} log'.format(hj))
+            elif opcao == '211':
+                print('{} bezah'.format(hk))
+            elif opcao == '212':
+                print('{} kezayit'.format(hl))
+            elif opcao == '213':
+                print('{} bato'.format(hm))
+            elif opcao == '214':
+                print('{} him'.format(hn))
+            elif opcao == '215':
+                print('{} log'.format(ho))
+            else:
+                print('We had a problem with the data types you entered!')
+
+            print ('The CATEC thanks you for your inquiry!')
+        case "3":
+            n1 = float(input ('Enter a value in km: '))
+            a = n1
+            b = n1 * 10
+            c = n1 * 100
+            d = n1 * 1000
+            e = n1 * 10000
+            f = n1 * 100000
+            g = n1 * 1000000
+            h = n1 * 1000000000
+            i = n1 * 1000000000000
+            j = n1 * 10000000000000
+
+            k = n1 / 10000 * 2071
+            l = n1 / 10000 * 6214
+            m = n1 / 10000 * 6214
+            n = n1 / 1000 * 4971
+            o = n1 / 100 * 2734 
+            p = n1 / 100 * 4971
+            q = n1 / 10 * 1988
+            r = n1 / 10 * 1988
+            s = n1 / 10 * 1988
+            t = n1 * 1094
+            u = n1 * 3281
+            v = n1 * 4374
+            w = n1 * 9843
+            x = n1 * 39370
+            y = n1 * 472441
+            z = n1 * 39370079
+            aa = n1 * 39370078740
+
+            ab = n1 / 10000 * 2071
+            ac = n1 / 10000 * 6214
+            ad = n1 / 10000 * 6214
+            ae = n1 / 1000 * 9113
+            af = n1 / 100 * 2734
+            ag = n1 / 100 * 3645
+            ah = n1 / 1000 * 4971
+            ai = n1 / 100 * 4971
+            aj = n1 * 164
+            ak = n1 / 10 * 1988
+            al = n1 / 10 * 7291
+            au = n1 / 10 * 8749
+            av = n1 * 1094
+            aw = n1 * 1312
+            ax = n1 * 2187
+            ay = n1 * 3281
+            az = n1 * 4374
+            ba = n1 * 4374
+            bb = n1 * 6562
+            bc = n1 * 9843
+            bd = n1 * 13123
+            be = n1 * 39370
+            bf = n1 * 44994
+            bg = n1 * 52494
+            bh = n1 * 118110
+            bi = n1 * 472441
+            bj = n1 * 472441
+            bk = n1 * 472441
+            bl = n1 * 3937015
+            bm = n1 * 39370147
+            bn = n1 * 39370147
+
+            bo = n1 / 1000 * 4971
+            bp = n1 / 100 * 3281
+            bq = n1 / 100 * 4971
+            br = n1 / 100 * 9942
+            bs = n1 / 10 * 1988
+            bt = n1 * 1094
+            bu = n1 * 3281
+            bv = n1 * 4971
+            bw = n1 * 4971
+            bx = n1 * 3281
+
+            by = n1 / 100 * 18
+            bz = n1 / 100 * 54
+            ca = n1 / 10 * 54
+            cb = n1 / 10 * 5468
+
+            cc = n1 / 10000 * 5396
+            cd = n1 / 1000 * 4557
+            ce = n1 / 10 * 5468
+
+            cf = n1 / 10000 * 5396
+            cg = n1 / 1000 * 5396
+
+            ch = n1 / 1000 * 7698
+            ci = n1 * 10
+            cj = n1 / 1000 * 7975
+            ck = n1 / 10 * 125
+            cl = n1 / 10 * 119
+            cm = n1 / 10 * 119
+            cn = n1 / 100 * 1154
+            co = n1 / 100 * 1164
+            cp = n1 * 1155
+            cq = n1 / 10 * 9091
+            cr = n1 * 1196
+            cs = n1 * 1250
+            ct = n1 * 1196
+            cu = n1 * 1179
+            cv = n1 * 1196
+            cw = n1 * 1190
+            cx = n1 * 1193
+            cy = n1 * 1190
+            cz = n1 * 1198
+            da = n1 * 1193
+            db = n1 * 1190
+            dc = n1 * 1250
+            dd = n1 * 1151
+            de = n1 * 1193
+            df = n1 * 1196
+            dg = n1 * 1164
+            dh = n1 * 1190
+            di = n1 * 1196
+
+            dj = n1 / 10000 * 2546
+            dk = n1 / 1000 * 9167
+            dl = n1 * 330
+            dm = n1 * 550
+            dn = n1 * 550
+            do = n1 * 3300
+            dp = n1 * 33000
+            dq = n1 * 330000
+            dr = n1 * 3300000
+            ds = n1 * 33000000
+
+            dt = n1 / 10 * 1736
+            du = n1 / 100 * 3125
+            dv = n1 / 10 * 3125
+            dw = n1 * 625
+            dx = n1 * 3125
+            dy = n1 * 31250
+            dz = n1 * 312500
+            ea = n1 * 3125000
+            eb = n1 * 31250000
+            ec = n1 * 312500000
+            ed = n1 * 3125000000
+
+            ee = n1 * 2
+            ef = n1 * 30
+            eg = n1 * 300
+            eh = n1 * 3000
+            ei = n1 * 30000
+            ej = n1 * 300000
+            ek = n1 * 3000000
+            el = n1 * 30000000
+            em = n1 * 300000000
+            en = n1 * 3000000000
+            eo = n1 * 3000000
+
+            ep = n1 * 2692
+            eq = n1 * 26920
+            er = n1 * 269197
+
+            es = n1 / 10000 * 625
+            et = n1 * 25
+            eu = n1 * 500
+            ev = n1 * 2000
+            ew = n1 * 4000
+            ex = n1 * 48000
+            ey = n1 * 192000
+
+            ez = n1 / 1000
+
+            fa = n1 / 10000 * 1348
+
+            fb = n1 * 22497
+            fc = n1 * 196850
+
+            fd = n1 * 236220
+            fe = n1 * 236220
+            ff = n1 * 2834646
+            fg = n1 * 2834646
+            fh = n1 * 3779528
+            fi = n1 * 56692913
+
+            fj = n1 * 221648
+            fk = n1 * 2659776
+
+            fl = n1 * 150000
+
+            fm = n1 / 1000000000000000000000000000 * 7676
+            fn = n1 / 100000000000000000 * 3241
+            fo = n1 / 10000000000000000 * 1057
+            fp = n1 / 1000000000000 * 6685
+            fq = n1 / 100000000000 * 5559
+            fr = n1 / 1000000000 * 3336
+
+            fs = n1 * 3336
+            ft = n1 * 3336
+            fu = n1 * 3335641
+
+            fv = n1 / 10000000000000000000000000000000000000000 * 6187
+
+            fw = n1 / 100000 * 9524
+            fx = n1 / 100 * 1905
+            fy = n1 * 1778
+            fz = n1 * 1905
+            ga = n1 * 2222
+            gb = n1 * 2667
+            gc = n1 * 3333
+            gd = n1 * 3810
+            ge = n1 * 4444
+            gf = n1 * 8889
+            gg = n1 * 10667
+            gh = n1 * 13333
+            gi = n1 * 53333
+
+            gj = n1 / 10000 * 1349
+            gk = n1 / 10000 * 1799
+            gl = n1 / 10000 * 4498
+            gm = n1 / 10000 * 6747
+            gn = n1 / 1000 * 1349
+            go = n1 / 1000 * 2699
+            gp = n1 / 1000 * 5397
+            gq = n1 / 1000 * 5201
+            gr = n1 / 1000 * 5406
+            gs = n1 / 1000 * 5405
+            gt = n1 / 100 * 3238
+            gu = n1 / 100 * 5397
+            gv = n1 / 10 * 3238
+            gw = n1 / 10 * 3238
+            gx = n1 / 10 * 3238
+            gy = n1 / 10 * 5397
+            gz = n1 / 10 * 6477
+            ha = n1 * 1295
+            hb = n1 * 2159
+            hc = n1 * 2591
+            hd = n1 * 2879
+            he = n1 * 3238
+            hf = n1 * 4318
+            hg = n1 * 4710
+            hh = n1 * 5181
+            hi = n1 * 6477
+            hj = n1 * 6477
+            hk = n1 * 12953
+            hl = n1 * 12953
+            hm = n1 * 25907
+            hn = n1 * 51813
+
+            ho = n1 / 10000 * 1689
+            hp = n1 / 10000 * 4505
+            hq = n1 / 10000 * 6757
+            hr = n1 / 1000 * 5405
+            hs = n1 / 100 * 2815
+            ht = n1 / 10 * 3378
+            hu = n1 / 10 * 3378
+            hv = n1 / 10 * 6757
+            hw = n1 * 1351
+            hx = n1 * 1351
+            hy = n1 * 2252
+            hz = n1 * 2703
+            ia = n1 * 3378
+            ib = n1 * 4505
+            ic = n1 * 13514
+            id = n1 * 40541
+            ie = n1 * 40541
+            ig = n1 * 54054
+
+            ih = n1 / 10000 * 1495
+            ii = n1 / 10000 * 1794
+            ij = n1 / 10000 * 2393
+            ik = n1 / 10000 * 5383
+            il = n1 / 10000 * 7178
+            im = n1 / 100 * 2991
+            io = n1 * 145
+            ip = n1 / 10 * 2991
+            iq = n1 / 10 * 2991 * 2
+            ir = n1 / 10 * 7178
+            it = n1 * 1196
+            iu = n1 * 1794
+            iv = n1 * 2393
+            iw = n1 * 3589
+            ix = n1 * 4785
+            iy = n1 * 9570
+            iz = n1 * 43067
+            ja = n1 * 516805
+            jb = n1 * 6201662
+
+            jc = n1 / 10 * 4545
+            jd = n1 / 10 * 7576
+            je = n1 / 10 * 6061
+            jf = n1 / 10 * 9091
+            jg = n1 * 1515
+            jh = n1 * 1515 * 2
+            ji = n1 * 1515 * 3
+            jj = n1 * 36364
+            jk = n1 * 436364
+            jl = n1 * 5236364
+
+            jm = n1 / 10000 * 2246
+            jn = n1 / 10000 * 2252
+            jo = n1 / 10000 * 2565
+            jp = n1 / 100 * 25
+            jq = n1 / 10 * 171
+            jr = n1 * 171
+            js = n1 / 10 * 5131
+            jt = n1 * 3078
+            ju = n1 * 36941
+            jv = n1 * 443295
+
+            jw = n1 / 10000 * 1339
+            jx = n1 / 10000 * 9374
+            jy = n1 / 10000 * 4687
+            jz = n1 / 10 * 4032
+            ka = n1 / 10 * 4687
+            kb = n1 / 10 * 5682
+            kc = n1 * 1406
+            kd = n1 * 2381
+            ke = n1 * 3281
+            kf = n1 * 5624
+            kg = n1 * 22497
+            kh = n1 * 39370
+            ki = n1 * 393701
+
+            kj = n1 / 10000 * 1328
+            kk = n1 / 10 * 2655
+            kl = n1 * 1499
+            km = n1 * 3186
+            kn = n1 * 38233
+            ko = n1 * 458793
+
+            kp = n1 / 10000 * 1318
+            kq = n1 / 10 * 2636
+            kr = n1 / 10 * 5273
+            ks = n1 * 3164
+            kt = n1 * 37965
+            ku = n1 * 455581
+            kv = n1 * 5466970
+
+            kw = n1 / 10
+            kx = n1 / 100000 * 9356
+            ky = n1 / 10000 * 3742
+            kz = n1 / 100 * 2105
+            la = n1 / 100 * 3368
+            lb = n1 / 10 * 2105
+            lc = n1 / 10 * 5614
+            ld = n1 * 1684
+            le = n1 * 3368
+            lf = n1 * 6736
+            lg = n1 * 10104
+            lh = n1 * 40418
+            li = n1 * 33681
+            lj = n1 * 485012
+            lk = n1 * 404176
+
+            ll = n1 * 2187
+            lm = n1 * 4374
+            ln = n1 * 13123
+            lo = n1 * 52493
+
+            print('\nConversion options:')
+            print ('\n 1- km - METRIC MEASURES \n 2- hm - METRIC MEASURES \n 3- dam - METRIC MEASURES \n 4- m - METRIC MEASURES ' \
+            '\n 5- dm - METRIC MEASURES \n 6- cm - METRIC MEASURES \n 7- mm - METRIC MEASURES \n 8- mícron - METRIC MEASURES ' \
+            '\n 9- nm - METRIC MEASURES \n 10- Å - METRIC MEASURES \n 11- légua - USA AND ENGLAND \n 12- mi - USA AND ENGLAND ' \
+            '\n 13- land - USA AND ENGLAND \n 14- furlong - USA AND ENGLAND \n 15- bolt - USA AND ENGLAND \n 16- chain - USA AND ENGLAND ' \
+            '\n 17- pole - USA AND ENGLAND \n 18- rd - USA AND ENGLAND \n 19- perch - USA AND ENGLAND \n 20- yd - USA AND ENGLAND ' \
+            '\n 21- ft - USA AND ENGLAND \n 22- palmo - USA AND ENGLAND \n 23- hand - USA AND ENGLAND \n 24- in - USA AND ENGLAND ' \
+            '\n 25- linha - USA AND ENGLAND \n 26- mil - USA AND ENGLAND \n 27- micropolegada - USA AND ENGLAND')
+            print ('\n 28- légua - ENGLAND \n 29- mi - ENGLAND \n 30- land - ENGLAND \n 31- skein - ENGLAND \n 32- bolt - ENGLAND ' \
+            '\n 33- shackle - ENGLAND \n 34- furlong - ENGLAND \n 35- corrente - ENGLAND \n 36- rope - ENGLAND \n 37- pole - ENGLAND \n 38- goad - ENGLAND ' \
+            '\n 39- ell - ENGLAND \n 40- yd - ENGLAND \n 41- ritmo - ENGLAND \n 42- côvado - ENGLAND \n 43- ft - ENGLAND \n 44- palmo - ENGLAND \n 45- nail - ENGLAND ' \
+            '\n 46- shaftment - ENGLAND \n 47- hd - ENGLAND \n 48- plm - ENGLAND \n 49- in - ENGLAND \n 50- finger - ENGLAND \n 51- digitus - ENGLAND \n 52- grãos de cevada - ENGLAND ' \
+            '\n 53- sementes de papoula - ENGLAND \n 54- linha - ENGLAND \n 55- botão - ENGLAND \n 56- calibre - ENGLAND \n 57- thou - ENGLAND \n 58- mil - ENGLAND')
+            print ('\n 59- furlong - SURVEYING OF USA \n 60- corrente de ramsden - engenharia - SURVEYING OF USA \n 61- corrente de gunter - agrimensor - SURVEYING OF USA ' \
+            '\n 62- corrente de gurley - SURVEYING OF USA \n 63- pole de gunter - SURVEYING OF USA \n 64- yard de gunter - SURVEYING OF USA \n 65- link de ramsden - SURVEYING OF USA \n 66- link de gunter - SURVEYING OF USA ' \
+            '\n 67- link de gurley - SURVEYING OF USA \n 68- pé de gunter - SURVEYING OF USA')
+            print ('\n 69- naut.leg - NAUTIC \n 70- naut.mi - NAUTIC \n 71- cbl - NAUTIC \n 72- fath - NAUTIC')
+            print ('\n 73- milha marítima norte-americana - NAUTIC USA \n 74- cabo norte-americano - NAUTIC USA \n 75- fath - NAUTIC USA')
+            print ('\n 76- mira do almirantado - NAUTIC ENGLAND \n 77- cabo do almirantado - NAUTIC ENGLAND')
+            print ('\n 78- cuadra da Argentina - SPAIN \n 79- cuadra da Bolívia - SPAIN \n 80- cuadra do Chile - SPAIN \n 81- cuadra da Colômbia - SPAIN \n 82- cuadra do Equador - SPAIN \n 83- cuadra da Nicarágua - SPAIN \n 84- cuadra do Paraguai - SPAIN \n 85- cuadra do Uruguai - SPAIN ' \
+            '\n 86- vara da Argentina - SPAIN \n 87- vara do Brasil - SPAIN \n 88- vara do Chile - SPAIN \n 89- vara da Colômbia - SPAIN \n 90- vara da Costa Rica - SPAIN \n 91- vara de Cuba - SPAIN \n 92- vara da República Dominicana - SPAIN \n 93- vara do Equador - SPAIN \n 94- vara de El Salvador - SPAIN ' \
+            '\n 95- vara da Guatemala - SPAIN \n 96- vara de Honduras - SPAIN \n 97- vara do México - SPAIN \n 98- vara da Nicarágua - SPAIN \n 99- vara do Panamá - SPAIN \n 100- vara do Paraguai - SPAIN \n 101- vara do Peru - peruano - SPAIN \n 102- vara do Peru - espanhol - SPAIN \n 103- vara do Uruguai - SPAIN \n 104- vara de São Tomé e Príncipe - SPAIN \n 105- vara da Venezuela - SPAIN')
+            print ('\n 106- ri - JAPAN \n 107- cho - JAPAN \n 108- jo - JAPAN \n 109- hiro - JAPAN \n 110- ken - JAPAN \n 111- shaku - JAPAN \n 112- sun - JAPAN \n 113- bu - JAPAN \n 114- rin - JAPAN \n 115- mo - JAPAN')
+            print ('\n 116- li - CHINA 1915#1930 \n 117- yin - CHINA 1915#1930 \n 118- zhang - CHINA 1915#1930 \n 119- bu - CHINA 1915#1930 \n 120- chi - CHINA 1915#1930 \n 121- cun - CHINA 1915#1930 \n 122- fen - CHINA 1915#1930 \n 123- li - CHINA 1915#1930 \n 124- hao - CHINA 1915#1930 \n 125- si - CHINA 1915#1930 \n 126- hu - CHINA 1915#1930')
+            print ('\n 127- li - CHINA 1930#TODAY \n 128- dou - CHINA 1930#TODAY \n 129- sheng - CHINA 1930#TODAY \n 130- ge - CHINA 1930#TODAY \n 131- shao - CHINA 1930#TODAY \n 132- cuo - CHINA 1930#TODAY')
+            print ('\n 133- cek - HONG KONG \n 134- tsun - HONG KONG \n 135- fan - HONG KONG')
+            print ('\n 136- yot - THAILAND \n 137- sen - THAILAND \n 138- wa - THAILAND \n 139- sok - THAILAND \n 140- khuep - THAILAND \n 141- nio - THAILAND \n 142- krabiat - THAILAND')
+            print ('\n 143- dioptria - OPTIC')
+            print ('\n 144- milha geográfica - GERMANY GEOGRAPHIC')
+            print ('\n 145- U - COMPUTER \n 146- HP - COMPUTER')
+            print ('\n 147- paica - ATA \n 148- paica - PostScript - ATA \n 149- ponto - ATA \n 150- ponto - PostScript - ATA \n 151- px - ATA \n 152- twip - ATA \n')
+            print ('\n 153- cícero - DIDOT \n 154- ponto - DIDOT \n')
+            print ('\n 155- ponto parisiense - EUROPEAN SHOES')
+            print ('\n 156- z - ASTRONOMY \n 157- pc - ASTRONOMY \n 158- ano-luz - ASTRONOMY \n 159- au - ASTRONOMY \n 160- minuto-luz - ASTRONOMY \n 161- segundo-luz - ASTRONOMY ')
+            print ('\n 162- microssegundo-luz - GRACE HOPPER \n 163- nanossegundo-luz - GRACE HOPPER \n 164- picossegundo-luz - GRACE HOPPER')
+            print ('\n 165- L - NATURALS')
+            print ('\n 166- iteru - EGYPT \n 167- knet - EGYPT \n 168- nbiw - EGYPT \n 169- meh niswt - EGYPT \n 170- meh nedjes - EGYPT \n 171- remen - EGYPT \n 172- djeser - EGYPT \n 173- pedj-aa - EGYPT \n 174- pedj-sheser - EGYPT \n 175- amem - EGYPT \n 176- deret - EGYPT \n 177- shesep - EGYPT \n 178- djeba - EGYPT \n')
+            print ('\n 179- schoinos - GREECE \n 180- parasanges - GREECE \n 181- dolichos - GREECE \n 182- mílion - GREECE \n 183- hippikon - GREECE ' \
+            '\n 184- diaulos - GREECE \n 185- stadion - GREECE \n 186- estádio olímpico - GREECE \n 187- estádio ático - GREECE ' \
+            '\n 188- estádio ptolemaico - GREECE \n 189- plethron - GREECE \n 190- hamma - GREECE \n 191- dekapous - GREECE \n 192- akaina - GREECE ' \
+            '\n 193- kalamos - GREECE \n 194- orgyia - GREECE \n 195- diploun bēma - GREECE \n 196- haploun bēma - GREECE \n 197- pēchys - GREECE ' \
+            '\n 198- pygōn - GREECE \n 199- pygmē - GREECE \n 200- pous - GREECE \n 201- spithamē - GREECE \n 202- orthodōron - GREECE \n 203- lichas - GREECE ' \
+            '\n 204- hemipodion - GREECE \n 205- dichas - GREECE \n 206- dōron - GREECE \n 207- palaiste - GREECE \n 208- kondylos - GREECE \n 209- daktylos - GREECE')
+            print ('\n 210- schœnus - ROME \n 211- leuga - ROME \n 212- mille passus - ROME \n 213- stadium - ROME \n 214- actus - ROME \n 215- decempada - ROME ' \
+            '\n 216- pertica - ROME \n 217- passus - ROME \n 218- pes sestertius - ROME \n 219- gradus - ROME \n 220- cubitus - ROME \n 221- palmipes - ROME ' \
+            '\n 222- pes - ROME \n 223- palmus major - ROME \n 224- palmus - ROME \n 225- uncia - ROME \n 226- pollex - ROME \n 227- digitus - ROME')
+            print ('\n 228- legua de por grado - ANCIENT SPAIN \n 229- legua marina - ANCIENT SPAIN \n 230- legua - ANCIENT SPAIN \n 231- milla marina - ANCIENT SPAIN \n 232- milla - ANCIENT SPAIN \n 233- cuerda de Valencia - ANCIENT SPAIN \n 234- cuerda - ANCIENT SPAIN \n 235- estadal - ANCIENT SPAIN \n 236- braza - ANCIENT SPAIN \n 237- paso - ANCIENT SPAIN \n 238- vara - ANCIENT SPAIN ' \
+            '\n 239- codo de ribera - ANCIENT SPAIN \n 240- codo - ANCIENT SPAIN \n 241- pie - ANCIENT SPAIN \n 242- palmo - ANCIENT SPAIN \n 243- coto - ANCIENT SPAIN \n 244- pulgada - ANCIENT SPAIN \n 245- linea - ANCIENT SPAIN \n 246- punto - ANCIENT SPAIN')
+            print ('\n 247- braça - ANCIENT PORTUGAL \n 248- toesa - ANCIENT PORTUGAL \n 249- passo geométrico - ANCIENT PORTUGAL \n 250- vara - ANCIENT PORTUGAL \n 251- côvado - ANCIENT PORTUGAL \n 252- pé - ANCIENT PORTUGAL \n 253- palmo de craveira - ANCIENT PORTUGAL \n 254- polegada - ANCIENT PORTUGAL \n 255- linha - ANCIENT PORTUGAL \n 256- ponto - ANCIENT PORTUGAL')
+            print ('\n 257- lieue commune - ANCIENT FRANCE \n 258- lieue marine - ANCIENT FRANCE \n 259- lieue de post - ANCIENT FRANCE \n 260- lieue metrique - ANCIENT FRANCE \n 261- arpent - ANCIENT FRANCE \n 262- perche - ANCIENT FRANCE \n 263- toise - ANCIENT FRANCE \n 264- pied - ANCIENT FRANCE \n 265- pouce - ANCIENT FRANCE \n 266- linha - ANCIENT FRANCE')
+            print ('\n 267- milha - ANCIENT RUSSIA \n 268- verst - ANCIENT RUSSIA \n 269- mezhevaya verst - ANCIENT RUSSIA \n 270- kosaya sazhen - ANCIENT RUSSIA \n 271- sazhen - ANCIENT RUSSIA \n 272- makhovaya sazhen - ANCIENT RUSSIA \n 273- arshin - ANCIENT RUSSIA \n 274- lokot - ANCIENT RUSSIA \n 275- pé - ANCIENT RUSSIA \n 276- pyad - ANCIENT RUSSIA \n 277- vershok - ANCIENT RUSSIA \n 278- polegada - ANCIENT RUSSIA \n 279- linha - ANCIENT RUSSIA')
+            print ('\n 280- meile - ANCIENT PRUSSIA \n 281- ruthe - ANCIENT PRUSSIA \n 282- elle - ANCIENT PRUSSIA \n 283- fuss - ANCIENT PRUSSIA \n 284- zoll - ANCIENT PRUSSIA \n 285- linie - ANCIENT PRUSSIA')
+            print ('\n 286- meile - ANCIENT AUSTRIA \n 287- ruthe - ANCIENT AUSTRIA \n 288- klafner - ANCIENT AUSTRIA \n 289- fuss - ANCIENT AUSTRIA \n 290- zoll - ANCIENT AUSTRIA \n 291- linie - ANCIENT AUSTRIA \n 292- punkt - ANCIENT AUSTRIA')
+            print ('\n 293- nymil - ANCIENT SWEDEN \n 294- milha - ANCIENT SWEDEN \n 295- fjärdingsväg - ANCIENT SWEDEN ' \
+            '\n 296- rev anterior a 1855 - ANCIENT SWEDEN \n 297- rev posterior a 1855 - ANCIENT SWEDEN \n 298- stång - ANCIENT SWEDEN ' \
+            '\n 299- famn - ANCIENT SWEDEN \n 300- aln - ANCIENT SWEDEN \n 301- fot - ANCIENT SWEDEN \n 302- kvarter - ANCIENT SWEDEN ' \
+            '\n 303- tvärhand - ANCIENT SWEDEN \n 304- tum anterior a 1855 - ANCIENT SWEDEN \n 305- tum posterior a 1855 - ANCIENT SWEDEN ' \
+            '\n 306- linje anterior a 1855 - ANCIENT SWEDEN\n 307- linje posterior a 1855 - ANCIENT SWEDEN')
+            print ('\n 308- côvado - BIBLE \n 309- palmo - BIBLE \n 310- tephach - BIBLE \n 311- etzbah - BIBLE')
+
+            opcao = input('\nYou want to convert km to which unit? ').strip()
+
+            if opcao == '1':
+                print('{} km'.format(a))
+            elif opcao == '2':
+                print('{} hm'.format(b))
+            elif opcao == '3':
+                print('{} dam'.format(c))
+            elif opcao == '4':
+                print('{} m'.format(d))
+            elif opcao == '5':
+                print('{} dm'.format(e))
+            elif opcao == '6':
+                print('{} cm'.format(f))
+            elif opcao == '7':
+                print('{} mm'.format(g))
+            elif opcao == '8':
+                print('{} mícron'.format(h))
+            elif opcao == '9':
+                print('{} nm'.format(i))
+            elif opcao == '10':
+                print('{} Å'.format(j))
+            elif opcao == '11':
+                print('{} légua'.format(k))
+            elif opcao == '12':
+                print('{} mi'.format(l))
+            elif opcao == '13':
+                print('{} land'.format(m))
+            elif opcao == '14':
+                print('{} furlong'.format(n))
+            elif opcao == '15':
+                print('{} bolt'.format(o))
+            elif opcao == '16':
+                print('{} chain'.format(p))
+            elif opcao == '17':
+                print('{} pole'.format(q))
+            elif opcao == '18':
+                print('{} rd'.format(r))
+            elif opcao == '19':
+                print('{} perch'.format(s))
+            elif opcao == '20':
+                print('{} yd'.format(t))
+            elif opcao == '21':
+                print('{} ft'.format(u))
+            elif opcao == '22':
+                print('{} palmo'.format(v))
+            elif opcao == '23':
+                print('{} hand'.format(w))
+            elif opcao == '24':
+                print('{} in'.format(x))
+            elif opcao == '25':
+                print('{} linha'.format(y))
+            elif opcao == '26':
+                print('{} mil'.format(z))
+            elif opcao == '27':
+                print('{} micropolegada'.format(aa))
+            elif opcao == '28':
+                print('{} légua'.format(ab))
+            elif opcao == '29':
+                print('{} mi'.format(ac))
+            elif opcao == '30':
+                print('{} land'.format(ad))
+            elif opcao == '31':
+                print('{} skein'.format(ae))
+            elif opcao == '32':
+                print('{} bolt'.format(af))
+            elif opcao == '33':
+                print('{} shackle'.format(ag))
+            elif opcao == '34':
+                print('{} furlong'.format(ah))
+            elif opcao == '35':
+                print('{} corrente'.format(ai))
+            elif opcao == '36':
+                print('{} rope'.format(aj))
+            elif opcao == '37':
+                print('{} pole'.format(ak))
+            elif opcao == '38':
+                print('{} goad'.format(al))
+            elif opcao == '39':
+                print('{} ell'.format(au))
+            elif opcao == '40':
+                print('{} yd'.format(av))
+            elif opcao == '41':
+                print('{} ritmo'.format(aw))
+            elif opcao == '42':
+                print('{} côvado'.format(ax))
+            elif opcao == '43':
+                print('{} ft'.format(ay))
+            elif opcao == '44':
+                print('{} palmo'.format(az))
+            elif opcao == '45':
+                print('{} nail'.format(ba))
+            elif opcao == '46':
+                print('{} shaftment'.format(bb))
+            elif opcao == '47':
+                print('{} hd'.format(bc))
+            elif opcao == '48':
+                print('{} plm'.format(bd))
+            elif opcao == '49':
+                print('{} in'.format(be))
+            elif opcao == '50':
+                print('{} finger'.format(bf))
+            elif opcao == '51':
+                print('{} digitus'.format(bg))
+            elif opcao == '52':
+                print('{} grãos de cevada'.format(bh))
+            elif opcao == '53':
+                print('{} sementes de papoula'.format(bi))
+            elif opcao == '54':
+                print('{} linha'.format(bj))
+            elif opcao == '55':
+                print('{} botão'.format(bk))
+            elif opcao == '56':
+                print('{} calibre'.format(bl))
+            elif opcao == '57':
+                print('{} thou'.format(bm))
+            elif opcao == '58':
+                print('{} mil'.format(bn))
+            elif opcao == '59':
+                print('{} furlong'.format(bo))
+            elif opcao == '60':
+                print('{} corrente de ramsden - engenharia'.format(bp))
+            elif opcao == '61':
+                print('{} corrente de gunter - agrimensor'.format(bq))
+            elif opcao == '62':
+                print('{} corrente de gurley'.format(br))
+            elif opcao == '63':
+                print('{} pole de gunter'.format(bs))
+            elif opcao == '64':
+                print('{} yard de gunter'.format(bt))
+            elif opcao == '65':
+                print('{} link de ramsden'.format(bu))
+            elif opcao == '66':
+                print('{} link de gunter'.format(bv))
+            elif opcao == '67':
+                print('{} link de gurley'.format(bw))
+            elif opcao == '68':
+                print('{} pé de gunter'.format(bx))
+            elif opcao == '69':
+                print('{} naut.leg'.format(by))
+            elif opcao == '70':
+                print('{} naut.mi'.format(bz))
+            elif opcao == '71':
+                print('{} cbl'.format(ca))
+            elif opcao == '72':
+                print('{} fath'.format(cb))
+            elif opcao == '73':
+                print('{} milha marítima norte-americana'.format(cc))
+            elif opcao == '74':
+                print('{} cabo norte-americano'.format(cd))
+            elif opcao == '75':
+                print('{} fath'.format(ce))
+            elif opcao == '76':
+                print('{} mira do almirantado'.format(cf))
+            elif opcao == '77':
+                print('{} cabo do almirantado'.format(cg))
+            elif opcao == '78':
+                print('{} cuadra da Argentina'.format(ch))
+            elif opcao == '79':
+                print('{} cuadra da Bolívia'.format(ci))
+            elif opcao == '80':
+                print('{} cuadra da Chile'.format(cj))
+            elif opcao == '81':
+                print('{} cuadra da Colômbia'.format(ck))
+            elif opcao == '82':
+                print('{} cuadra da Equador'.format(cl))
+            elif opcao == '83':
+                print('{} cuadra da Nicarágua'.format(cm))
+            elif opcao == '84':
+                print('{} cuadra da Paraguai'.format(cn))
+            elif opcao == '85':
+                print('{} cuadra da Uruguai'.format(co))
+            elif opcao == '86':
+                print('{} vara da Argentina'.format(cp))
+            elif opcao == '87':
+                print('{} vara do Brasil'.format(cq))
+            elif opcao == '88':
+                print('{} vara do Chile'.format(cr))
+            elif opcao == '89':
+                print('{} vara da Colômbia'.format(cs))
+            elif opcao == '90':
+                print('{} vara da Costa Rica'.format(ct))
+            elif opcao == '91':
+                print('{} vara de Cuba'.format(cu))
+            elif opcao == '92':
+                print('{} vara da República Dominicana'.format(cv))
+            elif opcao == '93':
+                print('{} vara do Equador'.format(cw))
+            elif opcao == '94':
+                print('{} vara de El Salvador'.format(cx))
+            elif opcao == '95':
+                print('{} vara da Guatemala'.format(cy))
+            elif opcao == '96':
+                print('{} vara de Honduras'.format(cz))
+            elif opcao == '97':
+                print('{} vara de México'.format(da))
+            elif opcao == '98':
+                print('{} vara da Nicarágua'.format(db))
+            elif opcao == '99':
+                print('{} vara de Panamá'.format(dc))
+            elif opcao == '100':
+                print('{} vara do Paraguai'.format(dd))
+            elif opcao == '101':
+                print('{} vara do Peru - peruano'.format(de))
+            elif opcao == '102':
+                print('{} vara do Peru - espanhol'.format(df))
+            elif opcao == '103':
+                print('{} vara do Uruguai'.format(dg))
+            elif opcao == '104':
+                print('{} vara de São Tomé e Príncipe'.format(dh))
+            elif opcao == '105':
+                print('{} vara da Venezuela'.format(di))
+            elif opcao == '106':
+                print('{} ri'.format(dj))
+            elif opcao == '107':
+                print('{} cho'.format(dk))
+            elif opcao == '108':
+                print('{} jo'.format(dl))
+            elif opcao == '109':
+                print('{} hiro'.format(dm))
+            elif opcao == '110':
+                print('{} ken'.format(dn))
+            elif opcao == '111':
+                print('{} shaku'.format(do))
+            elif opcao == '112':
+                print('{} sun'.format(dp))
+            elif opcao == '113':
+                print('{} bu'.format(dq))
+            elif opcao == '114':
+                print('{} rin'.format(dr))
+            elif opcao == '115':
+                print('{} mo'.format(ds))
+            elif opcao == '116':
+                print('{} li'.format(dt))
+            elif opcao == '117':
+                print('{} yin'.format(du))
+            elif opcao == '118':
+                print('{} zhang'.format(dv))
+            elif opcao == '119':
+                print('{} bu'.format(dw))
+            elif opcao == '120':
+                print('{} chi'.format(dx))
+            elif opcao == '121':
+                print('{} cun'.format(dy))
+            elif opcao == '122':
+                print('{} fen'.format(dz))
+            elif opcao == '123':
+                print('{} li2'.format(ea))
+            elif opcao == '124':
+                print('{} hao'.format(eb))
+            elif opcao == '125':
+                print('{} si'.format(ec))
+            elif opcao == '126':
+                print('{} hu'.format(ed))
+            elif opcao == '127':
+                print('{} li'.format(ee))
+            elif opcao == '128':
+                print('{} dou'.format(ef))
+            elif opcao == '129':
+                print('{} sheng'.format(eg))
+            elif opcao == '130':
+                print('{} ge'.format(eh))
+            elif opcao == '131':
+                print('{} shao'.format(ei))
+            elif opcao == '132':
+                print('{} cuo'.format(ej))
+            elif opcao == '133':
+                print('{} cek'.format(ek))
+            elif opcao == '134':
+                print('{} tsun'.format(el))
+            elif opcao == '135':
+                print('{} fan'.format(em))
+            elif opcao == '136':
+                print('{} yot'.format(es))
+            elif opcao == '137':
+                print('{} sen'.format(et))
+            elif opcao == '138':
+                print('{} wa'.format(eu))
+            elif opcao == '139':
+                print('{} sok'.format(ev))
+            elif opcao == '140':
+                print('{} khuep'.format(ew))
+            elif opcao == '141':
+                print('{} nio'.format(ex))
+            elif opcao == '142':
+                print('{} krabiat'.format(ey))
+            elif opcao == '143':
+                print('{} dioptria'.format(ez))
+            elif opcao == '144':
+                print('{} milha geográfica'.format(fa))
+            elif opcao == '145':
+                print('{} U'.format(fb))
+            elif opcao == '146':
+                print('{} HP'.format(fc))
+            elif opcao == '147':
+                print('{} paica'.format(fd))
+            elif opcao == '148':
+                print('{} paica - PostScript'.format(fe))
+            elif opcao == '149':
+                print('{} ponto'.format(ff))
+            elif opcao == '150':
+                print('{} ponto - PostScript'.format(fg))
+            elif opcao == '151':
+                print('{} px'.format(fh))
+            elif opcao == '152':
+                print('{} twip'.format(fi))
+            elif opcao == '153':
+                print('{} cícero Didot'.format(fj))
+            elif opcao == '154':
+                print('{} ponto Didot'.format(fk))
+            elif opcao == '155':
+                print('{} ponto parisiense'.format(fl))
+            elif opcao == '156':
+                print('{} z'.format(fm))
+            elif opcao == '157':
+                print('{} pc'.format(fn))
+            elif opcao == '158':
+                print('{} ano-luz'.format(fo))
+            elif opcao == '159':
+                print('{} au'.format(fp))
+            elif opcao == '160':
+                print('{} minuto-luz'.format(fq))
+            elif opcao == '161':
+                print('{} segundo-luz'.format(fr))
+            elif opcao == '162':
+                print('{} microssegundo-luz'.format(fs))
+            elif opcao == '163':
+                print('{} nanossegundo-luz'.format(ft))
+            elif opcao == '164':
+                print('{} picossegundo-luz'.format(fu))
+            elif opcao == '165':
+                print('{} L'.format(fv))
+            elif opcao == '166':
+                print('{} iteru'.format(fw))
+            elif opcao == '167':
+                print('{} knet'.format(fx))
+            elif opcao == '168':
+                print('{} nbiw'.format(fy))
+            elif opcao == '169':
+                print('{} meh niswt'.format(fz))
+            elif opcao == '170':
+                print('{} meh nedjes'.format(ga))
+            elif opcao == '171':
+                print('{} remen'.format(gb))
+            elif opcao == '172':
+                print('{} djeser'.format(gc))
+            elif opcao == '173':
+                print('{} pedj-aa'.format(gd))
+            elif opcao == '174':
+                print('{} pedj-sheser'.format(ge))
+            elif opcao == '175':
+                print('{} amem'.format(gf))
+            elif opcao == '176':
+                print('{} deret'.format(gg))
+            elif opcao == '177':
+                print('{} shesep'.format(gh))
+            elif opcao == '178':
+                print('{} djeba'.format(gi))
+            elif opcao == '179':
+                print('{} schoinos'.format(gj))
+            elif opcao == '180':
+                print('{} parasanges'.format(gk))
+            elif opcao == '181':
+                print('{} dolichos'.format(gl))
+            elif opcao == '182':
+                print('{} mílion'.format(gm))
+            elif opcao == '183':
+                print('{} hippikon'.format(gn))
+            elif opcao == '184':
+                print('{} diaulos'.format(go))
+            elif opcao == '185':
+                print('{} stadion'.format(gp))
+            elif opcao == '186':
+                print('{} estádio olímpico'.format(gq))
+            elif opcao == '187':
+                print('{} estádio ático'.format(gr))
+            elif opcao == '188':
+                print('{} estádio ptolemaico'.format(gs))
+            elif opcao == '189':
+                print('{} plethron'.format(gt))
+            elif opcao == '190':
+                print('{} hamma'.format(gu))
+            elif opcao == '191':
+                print('{} dekapous'.format(gv))
+            elif opcao == '192':
+                print('{} akaina'.format(gw))
+            elif opcao == '193':
+                print('{} kalamos'.format(gx))
+            elif opcao == '194':
+                print('{} orgya'.format(gy))
+            elif opcao == '195':
+                print('{} diploun bēma'.format(gz))
+            elif opcao == '196':
+                print('{} haploun bēma'.format(ha))
+            elif opcao == '197':
+                print('{} pēchys'.format(hb))
+            elif opcao == '198':
+                print('{} pygōn'.format(hc))
+            elif opcao == '199':
+                print('{} pygmē'.format(hd))
+            elif opcao == '200':
+                print('{} pous'.format(he))
+            elif opcao == '201':
+                print('{} spithamē'.format(hf))
+            elif opcao == '202':
+                print('{} orthodōron'.format(hg))
+            elif opcao == '203':
+                print('{} lichas'.format(hh))
+            elif opcao == '204':
+                print('{} hemipodion'.format(hi))
+            elif opcao == '205':
+                print('{} dichas'.format(hj))
+            elif opcao == '206':
+                print('{} dōron'.format(hk))
+            elif opcao == '207':
+                print('{} palaiste'.format(hl))
+            elif opcao == '208':
+                print('{} kondylos'.format(hm))
+            elif opcao == '209':
+                print('{} daktylos'.format(hn))
+            elif opcao == '210':
+                print('{} schœnus'.format(ho))
+            elif opcao == '211':
+                print('{} leuga'.format(hp))
+            elif opcao == '212':
+                print('{} mille passus'.format(hq))
+            elif opcao == '213':
+                print('{} stadium'.format(hr))
+            elif opcao == '214':
+                print('{} actus'.format(hs))
+            elif opcao == '215':
+                print('{} decempada'.format(ht))
+            elif opcao == '216':
+                print('{} pertica'.format(hu))
+            elif opcao == '217':
+                print('{} passus'.format(hv))
+            elif opcao == '218':
+                print('{} pes sestertius'.format(hw))
+            elif opcao == '219':
+                print('{} gradus'.format(hx))
+            elif opcao == '220':
+                print('{} cubitus'.format(hy))
+            elif opcao == '221':
+                print('{} palmipes'.format(hz))
+            elif opcao == '222':
+                print('{} pes'.format(ia))
+            elif opcao == '223':
+                print('{} palmus major'.format(ib))
+            elif opcao == '224':
+                print('{} palmus'.format(ic))
+            elif opcao == '225':
+                print('{} uncia'.format(id))
+            elif opcao == '226':
+                print('{} pollex'.format(ie))
+            elif opcao == '227':
+                print('{} digitus'.format(ig))
+            elif opcao == '228':
+                print('{} legua de por grado'.format(ih))
+            elif opcao == '229':
+                print('{} legua marina'.format(ii))
+            elif opcao == '230':
+                print('{} legua'.format(ij))
+            elif opcao == '231':
+                print('{} milla marina'.format(ik))
+            elif opcao == '232':
+                print('{} milla'.format(il))
+            elif opcao == '233':
+                print('{} cuerda de Valencia'.format(im))
+            elif opcao == '234':
+                print('{} cuerda'.format(io))
+            elif opcao == '235':
+                print('{} estadal'.format(ip))
+            elif opcao == '236':
+                print('{} braza'.format(iq))
+            elif opcao == '237':
+                print('{} paso'.format(ir))
+            elif opcao == '238':
+                print('{} vara'.format(it))
+            elif opcao == '239':
+                print('{} codo de ribera'.format(iu))
+            elif opcao == '240':
+                print('{} codo'.format(iv))
+            elif opcao == '241':
+                print('{} pie'.format(iw))
+            elif opcao == '242':
+                print('{} palmo'.format(ix))
+            elif opcao == '243':
+                print('{} coto'.format(iy))
+            elif opcao == '244':
+                print('{} pulgada'.format(iz))
+            elif opcao == '245':
+                print('{} linea'.format(ja))
+            elif opcao == '246':
+                print('{} punto'.format(jb))
+            elif opcao == '247':
+                print('{} braça'.format(jc))
+            elif opcao == '248':
+                print('{} toesa'.format(jd))
+            elif opcao == '249':
+                print('{} passo geométrico'.format(je))
+            elif opcao == '250':
+                print('{} vara'.format(jf))
+            elif opcao == '251':
+                print('{} côvado'.format(jg))
+            elif opcao == '252':
+                print('{} pé'.format(jh))
+            elif opcao == '253':
+                print('{} palmo de craveira'.format(ji))
+            elif opcao == '254':
+                print('{} polegada'.format(jj))
+            elif opcao == '255':
+                print('{} linha'.format(jk))
+            elif opcao == '256':
+                print('{} ponto'.format(jl))
+            elif opcao == '257':
+                print('{} lieue commune'.format(jm))
+            elif opcao == '258':
+                print('{} lieue marine'.format(jn))
+            elif opcao == '259':
+                print('{} lieue de post'.format(jo))
+            elif opcao == '260':
+                print('{} lieue metrique'.format(jp))
+            elif opcao == '261':
+                print('{} arpent'.format(jq))
+            elif opcao == '262':
+                print('{} perche'.format(jr))
+            elif opcao == '263':
+                print('{} toise'.format(js))
+            elif opcao == '264':
+                print('{} pied'.format(jt))
+            elif opcao == '265':
+                print('{} pouce'.format(ju))
+            elif opcao == '266':
+                print('{} ligne'.format(jv))
+            elif opcao == '267':
+                print('{} milha'.format(jw))
+            elif opcao == '268':
+                print('{} verst'.format(jx))
+            elif opcao == '269':
+                print('{} mezhevaya verst'.format(jy))
+            elif opcao == '270':
+                print('{} kosaya sazhen'.format(jz))
+            elif opcao == '271':
+                print('{} sazhen'.format(ka))
+            elif opcao == '272':
+                print('{} makhovaya sazhen'.format(kb))
+            elif opcao == '273':
+                print('{} arshin'.format(kc))
+            elif opcao == '274':
+                print('{} lokot'.format(kd))
+            elif opcao == '275':
+                print('{} pé'.format(ke))
+            elif opcao == '276':
+                print('{} pyad'.format(kf))
+            elif opcao == '277':
+                print('{} vershok'.format(kg))
+            elif opcao == '278':
+                print('{} polegada'.format(kh))
+            elif opcao == '279':
+                print('{} linha'.format(ki))
+            elif opcao == '280':
+                print('{} meile'.format(kj))
+            elif opcao == '281':
+                print('{} ruthe'.format(kk))
+            elif opcao == '282':
+                print('{} elle'.format(kl))
+            elif opcao == '283':
+                print('{} fuss'.format(km))
+            elif opcao == '284':
+                print('{} zoll'.format(kn))
+            elif opcao == '285':
+                print('{} linie'.format(ko))
+            elif opcao == '286':
+                print('{} meile'.format(kp))
+            elif opcao == '287':
+                print('{} ruthe'.format(kq))
+            elif opcao == '288':
+                print('{} klafner'.format(kr))
+            elif opcao == '289':
+                print('{} fuss'.format(ks))
+            elif opcao == '290':
+                print('{} zoll'.format(kt))
+            elif opcao == '291':
+                print('{} linie'.format(ku))
+            elif opcao == '292':
+                print('{} punkt'.format(kv))
+            elif opcao == '293':
+                print('{} nymil'.format(kw))
+            elif opcao == '294':
+                print('{} milha'.format(kx))
+            elif opcao == '295':
+                print('{} fjärdingsväg'.format(ky))
+            elif opcao == '296':
+                print('{} rev anterior a 1855'.format(kz))
+            elif opcao == '297':
+                print('{} rev posterior a 1855'.format(la))
+            elif opcao == '298':
+                print('{} stång'.format(lb))
+            elif opcao == '299':
+                print('{} famn'.format(lc))
+            elif opcao == '300':
+                print('{} aln'.format(ld))
+            elif opcao == '301':
+                print('{} fot'.format(le))
+            elif opcao == '302':
+                print('{} kvarter'.format(lf))
+            elif opcao == '303':
+                print('{} tvärhand'.format(lg))
+            elif opcao == '304':
+                print('{} tum anterior a 1855'.format(lh))
+            elif opcao == '305':
+                print('{} tum posterior a 1855'.format(li))
+            elif opcao == '306':
+                print('{} linje anterior a 1855'.format(lj))
+            elif opcao == '307':
+                print('{} linje posterior a 1855'.format(lk))
+            elif opcao == '308':
+                print('{} côvado'.format(ll))
+            elif opcao == '309':
+                print('{} palmo'.format(lm))
+            elif opcao == '310':
+                print('{} tephach'.format(ln))
+            elif opcao == '311':
+                print('{} etzbah'.format(lo))
+            else:
+                print('We had a problem with the data types you entered!')
+
+            print ('The CATEC thanks you for your inquiry!')
+        case "4":
+            n1 = float(input ('Enter a value in kg: '))
+            a = n1 / 1000000
+            b = n1 / 1000
+            c = n1 
+            d = n1 * 1000
+            e = n1 * 100000
+            f = n1 * 1000000
+            g = n1 * 1000000000
+            h = n1 / 1000 * 9807
+            i = n1 / 1000000 * 9807
+            j = n1 * 5000
+            k = n1 / 100
+            l = n1 / 100
+            m = n1 * 602214129011674000000000000
+            n = n1 / 100000 * 6808
+            o = n1 / 100000 * 1261 
+            p = n1 / 100000 * 6808 / 4
+            q = n1 / 100000 * 6808 * 32
+            r = n1 / 100000 * 6808 * 128
+            s = n1 / 100000 * 6808 * 512
+            t = n1 / 100000 * 6808 * 4096
+            u = n1 / 100000 * 6808 * 12288
+            v = n1 / 100000 * 6808 * 294912
+            w = n1 / 1000000 * 3623
+            x = n1 / 100000 * 3212
+            y = n1 / 100000 * 2415
+            z = n1 / 100000 * 3105
+            aa = n1 / 100000 * 3623
+            ab = n1 / 10000 * 1449
+            ac = n1 / 1000 * 2174
+            ad = n1 / 1000 * 2174 * 2
+            ae = n1 / 1000 * 2174 * 4
+            af = n1 / 1000 * 2174 * 16
+            ag = n1 / 1000 * 2174 * 128
+            ah = n1 / 1000 * 2174 * 256
+            ai = n1 / 1000 * 2174 * 9216
+            aj = n1 / 100000 * 2043
+            ak = n1 / 1000 * 2043
+            al = n1 / 1000000 * 6105
+            au = n1 / 1000000 * 6105 * 10
+            av = n1 / 1000000 * 6105 * 400
+            aw = n1 / 1000000 * 6105 * 12800
+            ax = n1 / 1000000 * 6105 * 38400
+            ay = n1 / 1000000 * 6105 * 3686400
+            az = n1 / 1000000 * 6479
+            ba = n1 / 1000000 * 9719
+            bb = n1 / 100000 * 1944
+            bc = n1 / 100000 * 9719
+            bd = n1 / 1000 * 2138
+            be = n1 / 1000 * 2138 * 2
+            bf = n1 / 100 * 3421
+            bg = n1 / 100 * 3421 * 2
+            bh = n1 / 10 * 2053
+            bi = n1 / 10 * 2737
+            bj = n1 * 1095
+            bk = n1 * 16420
+            bl = n1 / 1000000 * 4464
+            bm = n1 / 1000000 * 6493
+            bn = n1 / 100000 * 1786
+            bo = n1 / 100000 * 8117
+            bp = n1 / 1000 * 1786
+            bq = n1 / 1000 * 1786 * 2
+            br = n1 / 1000 * 1786 * 4
+            bs = n1 / 1000 * 1786 * 16
+            bt = n1 / 100 * 6842
+            bu = n1 / 100 * 6842 * 4
+            bv = n1 / 100 * 6842 * 16
+            bw = n1 / 1000000 * 5881
+            bx = n1 / 1000000 * 5881 * 20
+            by = n1 / 1000 * 196
+            bz = n1 / 1000000 * 5881 * 400
+            ca = n1 / 1000000 * 5881 * 800
+            cb = n1 / 1000000 * 5881 * 40000
+            cc = n1 / 1000000 * 1102
+            cd = n1 / 1000000 * 1102 * 2000
+            ce = n1 / 1000000 * 1102 * 32000
+            cf = n1 / 10 * 2746
+            cg = n1 * 5217
+            ch = n1 / 100000 * 2939
+            ci = n1 / 100000 * 2939 * 60
+            cj = n1 / 100000 * 2939 * 3000
+            ck = n1 / 100000 * 2939 * 4500
+            cl = n1 / 100000 * 2939 * 6000
+            cm = n1 / 100000 * 2939 * 60000
+            cn = n1 / 100 * 3649 / 12
+            co = n1 / 100 * 3649
+            cp = n1 / 100 * 3649 * 2
+            cq = n1 / 100 * 3649 * 3
+            cr = n1 / 100 * 3649 * 4
+            cs = n1 / 100 * 3649 * 6
+            ct = n1 / 100 * 3649 * 8
+            cu = n1 / 100 * 3649 * 12
+            cv = n1 / 100 * 3649 * 24
+            cw = n1 / 100 * 3649 * 48
+            cx = n1 / 100 * 3649 * 144
+            cy = n1 / 1000 * 3317
+            cz = n1 / 1000 * 3649
+            da = n1 / 1000 * 4054
+            db = n1 / 1000 * 4561
+            dc = n1 / 1000 * 5212
+            dd = n1 / 100 * 3649 / 6
+            de = n1 / 1000 * 7297
+            df = n1 / 100 * 3649 / 4
+            dg = n1 / 100 * 3649 / 3
+            dh = n1 / 100 * 3649 / 3
+            di = n1 / 100 * 3649 / 2
+            dj = n1 / 100 * 2432
+            dk = n1 / 100000 * 2646
+            dl = n1 / 100000 * 2646 * 60
+            dm = n1 / 100000 * 2646 * 600
+            dn = n1 / 100000 * 2646 * 1500
+            do = n1 / 100000 * 2646 * 3000
+            dp = n1 / 100000 * 2646 * 3000
+            dq = n1 / 100000 * 2646 * 6000
+            dr = n1 / 100000 * 2646 * 9000
+            ds = n1 / 100000 * 2646 * 12000
+            dt = n1 / 100000 * 2646 * 18000
+            du = n1 / 100000 * 2646 * 36000
+            dv = n1 / 100000 * 2646 * 48000
+            dw = n1 / 100000 * 2646 * 72000
+            dx = n1 / 100000 * 2646 * 24000
+            dy = n1 / 100000 * 2646 * 144000
+            dz = n1 / 100000 * 2646 * 288000
+            ea = n1 / 100000 * 3858
+            eb = n1 / 100000 * 3858 * 60
+            ec = n1 / 100000 * 3858 * 600
+            ed = n1 / 100000 * 3858 * 1500
+            ee = n1 / 100000 * 3858 * 3000
+            ef = n1 / 100000 * 3858 * 3000
+            eg = n1 / 100000 * 3858 * 6000
+            eh = n1 / 100000 * 3858 * 9000
+            ei = n1 / 100000 * 3858 * 12000
+            ej = n1 / 100000 * 3858 * 18000
+            ek = n1 / 100000 * 3858 * 36000
+            el = n1 / 100000 * 3858 * 48000
+            em = n1 / 100000 * 3858 * 72000
+            en = n1 / 100000 * 3858 * 24000
+            eo = n1 / 100000 * 3858 * 144000
+            ep = n1 / 100000 * 3858 * 288000
+            eq = n1 * 45945087
+            er = n1 / 100000 * 1667
+            es = n1 / 100000 * 1667 * 50
+            et = n1 / 100000 * 1667 * 1000
+            eu = n1 / 100000 * 1667 * 4000
+            ev = n1 / 100 * 6596
+            ew = n1 / 100000 * 1667 * 8000
+            ex = n1 / 100000 * 1667 * 16000
+            ey = n1 / 100000 * 1667 * 32000
+            ez = n1 / 100000 * 1667 * 64000
+            fa = n1 / 100000 * 1667 * 128000
+            fb = n1 / 100000 * 1667 * 256000
+            fc = n1 / 100000 * 1667 * 512000
+            fd = n1 / 100000 * 1667 * 25600000
+            fe = n1 / 100000 * 134
+            ff = n1 / 100000 * 134 * 20
+            fg = n1 / 100000 * 134 * 160
+            fh = n1 / 100000 * 134 * 640
+            fi = n1 / 100000 * 134 * 800
+            fj = n1 / 100000 * 134 * 3200
+            fk = n1 / 100000 * 134 * 12800
+            fl = n1 / 100000 * 134 * 2400
+            fm = n1 / 100000 * 134 * 57600
+            fn = n1 / 100000 * 134 * 64000
+            fo = n1 / 100000 * 134 * 768000
+            fp = n1 / 100000 * 134 * 6144000
+            fq = n1 / 10000 * 2667
+            fr = n1 / 1000 * 1667
+            fs = n1 / 10000 * 2667 * 10
+            ft = n1 / 10000 * 2667 * 1000
+            fu = n1 / 10000 * 2667 * 10000
+            fv = n1 / 100000 * 1653
+            fw = n1 / 1000 * 1653
+            fx = n1 / 100 * 2646
+            fy = n1 / 10 * 2646
+            fz = n1 * 2646
+            ga = n1 / 100 * 2672
+            gb = n1 / 10 * 2672
+            gc = n1 * 2672
+            gd = n1 / 1000 * 1676
+            ge = n1 / 1000 * 1676 * 16
+            gf = n1 / 1000 * 1676 * 160
+            gg = n1 / 1000 * 1676 * 1600
+            gh = n1 / 1000 * 1676 * 16000
+            gi = n1 / 1000 * 1676 * 160000
+            gj = n1 / 100 * 2
+            gk = n1 * 2
+            gl = n1 * 32
+            gm = n1 * 320
+            gn = n1 * 3200
+            go = n1 * 32000
+            gp = n1 * 320000
+            gq = n1 * 3200000
+            gr = n1 / 100 * 2
+            gs = n1 * 2
+            gt = n1 * 20
+            gu = n1 * 200
+            gv = n1 * 2000
+            gw = n1 * 20000
+            gx = n1 * 200000
+            gy = n1 * 2000000
+            gz = n1 * 20000000
+            ha = n1 / 10000000 * 9842
+            hb = n1 / 1000000 * 1102
+            hc = n1 / 1000000 * 2205
+            hd = n1 / 100000 * 1968
+            he = n1 / 100000 * 1968
+            hf = n1 / 100000 * 2205
+            hg = n1 / 10000 * 1575
+            hh = n1 / 1000 * 2205
+            hi = n1 / 100 * 3527
+            hj = n1 / 10 * 5644
+            hk = n1 * 15432
+            hl = n1 / 1000 * 2679
+            hm = n1 / 100 * 3215
+            hn = n1 * 643
+            ho = n1 * 4878
+            hp = n1 * 15432
+            hq = n1 * 308647
+            hr = n1 * 7407532
+            hs = n1 / 1000 * 2679
+            ht = n1 / 100 * 3215
+            hu = n1 / 10 * 2572
+            hv = n1 / 10 * 7716
+            hw = n1 * 15432
+            print('\nConversion options:')
+            print ('\n 1- kT = Quilotonne (t) - COMMOM \n 2- T = Tonne (t) - COMMOM \n 3- kg = Quilograma (kg) - COMMOM \n 4- g = Grama (g) - COMMOM ' \
+            '\n 5- cg = Centigrama (cg) - COMMOM \n 6- mg = Miligrama (mg) - COMMOM \n 7- mcg = Micrograma (mcg) - COMMOM \n 8- N = Newton (N) - COMMOM ' \
+            '\n 9- kN = Quilonewton (kN) - COMMOM \n 10- ct = Quilate (ct) - COMMOM \n 11- centner métrico = Centner métrico - COMMOM ' \
+            '\n 12- quintal métrico = Quintal métrico - COMMOM \n 13- amu = Unidade de massa atômica (amu) - COMMOM \n 14- M = Massa molar (M) - COMMOM')
+            print ('\n 15- lb = Libra (lb) - APOTHECARIES \n 16- onça = Onça (oz) - APOTHECARIES \n 17- dracma = Dracma (dr) - APOTHECARIES \n 18- escrópulo = Escrópulo (scr) - APOTHECARIES ' \
+            '\n 19- grão = Grão (gr) - APOTHECARIES')
+            print ('\n 20- lb = Libra (lb) - TROY \n 21- ozt = Onça troy (ozt) - TROY \n 22- dwt = Pennyweight (dwt) - TROY \n 23- ct = Quilate (ct) - TROY ' \
+            '\n 24- grão = Grão (gr) - TROY \n 25- mite = Mite (mite) - TROY \n 26- doite = Doite (doit) - TROY')
+            print ('\n 27- T longa INGLATERRA = Tonelada longa (T longa) - AVOIRDUPOIS \n 28- T curta EUA = Tonelada curta (T curta) - AVOIRDUPOIS \n 29- klb Massa = Quilolivre (klb) - AVOIRDUPOIS ' \
+            '\n 30- quintal longo REINO UNIDO = Quintal longo (quintal longo) - AVOIRDUPOIS \n 31- centner britânico = Centner britânico - AVOIRDUPOIS \n 32- quintal curto EUA = Quintal curto (quintal curto) - AVOIRDUPOIS ' \
+            '\n 33- st = Stone (st) - AVOIRDUPOIS \n 34- lb = Libra (lb) - AVOIRDUPOIS \n 35- oz = Onça (oz) - AVOIRDUPOIS \n 36- dr = Dracma (dr) - AVOIRDUPOIS \n 37- gr = Grão (gr) - AVOIRDUPOIS')
+            print ('\n 38- @ = Arroba (@) - PORTUGAL \n 39- T = Tonelada (T) - PORTUGAL \n 40- quintal = Quintal (quintal) - PORTUGAL \n 41- arrátel = Arrátel (arrátel) - PORTUGAL ' \
+            '\n 42- quarta = Quarta (quarta) - PORTUGAL \n 43- onça = Onça (onça) - PORTUGAL \n 44- oitava = Oitava (oitava) - PORTUGAL \n 45- escrópulo = Escrópulo (escrópulo) - PORTUGAL \n 46- grão = Grão (grão) - PORTUGAL')
+            print ('\n 47- T = Tonelada (T) - SPAIN \n 48- alqueire de trigo = Alqueire de trigo (alqueire de trigo) - SPAIN \n 49- alqueire de centeio = Alqueire de centeio (alqueire de centeio) - SPAIN \n 50- alqueire de cevada = Alqueire de cevada (alqueire de cevada) - SPAIN ' \
+            '\n 51- quintal = Quintal (quintal) - SPAIN \n 52- @ = Arroba (@) - SPAIN \n 53- £ = Libra (£) - SPAIN \n 54- marco = Marco (marco) - SPAIN \n 55- cuarterón = Cuarterón (cuarterón) - SPAIN \n 56- onça = Onça (onça) - SPAIN ' \
+            '\n 57- oitava = Oitava (oitava) - SPAIN \n 58- adame = Adame (adame) - SPAIN \n 59- grão = Grão (grão) - SPAIN')
+            print ('\n 60- quintal = Quintal (quintal) - FRANCE \n 61- £ = Libra (£) - FRANCE')
+            print ('\n 62- berkovets = Berkovets (berkovets) - RUSSIA \n 63- pud = Pud (pud) - RUSSIA \n 64- £ = Libra (£) - RUSSIA \n 65- lot = Lot (lot) - RUSSIA \n 66- zolotnik = Zolotnik (zolotnik) - RUSSIA \n 67- dolya = Dolya (dolya) - RUSSIA')
+            print ('\n 68- schiffspfund = Schiffspfund (schiffspfund) - PRUSSIA \n 69- doppelzentner = Doppelzentner (doppelzentner) - PRUSSIA \n 70- zentner = Zentner (zentner) - PRUSSIA \n 71- stain = Stain (stain) - PRUSSIA \n 72- pfund = Pfund (pfund) - PRUSSIA \n 73- mark = Mark (mark) - PRUSSIA ' \
+            '\n 74- unze = Unze (unze) - PRUSSIA \n 75- loth = Loth (loth) - PRUSSIA \n 76- quentchen = Quentchen (quentchen) - PRUSSIA \n 77- quint = Quint (quint) - PRUSSIA \n 78- pfennig = Pfennig (pfennig) - PRUSSIA \n 79- gran = Gran (gran) - PRUSSIA')
+            print ('\n 80- kauch = Kauch (kauch) - AUSTRIA \n 81- saum = Saum (saum) - AUSTRIA \n 82- zentner = Zentner (zentner) - AUSTRIA \n 83- stain = Stain (stain) - AUSTRIA \n 84- pfund = Pfund (pfund) - AUSTRIA \n 85- mark = Mark (mark) - AUSTRIA ' \
+            '\n 86- vierding = Vierding (vierding) - AUSTRIA \n 87- unze = Unze (unze) - AUSTRIA \n 88- loth = Loth (loth) - AUSTRIA \n 89- quentchen = Quentchen (quentchen) - AUSTRIA \n 90- denzt = Denzt (denzt) - AUSTRIA')
+            print ('\n 91- skeppspund = Skeppspund (skeppspund) - SWEDEN \n 92- lispund = Lispund (lispund) - SWEDEN \n 93- bismerpund = Bismerpund (bismerpund) - SWEDEN \n 94- skålpund = Skålpund (skålpund) - SWEDEN \n 95- mark = Mark (mark) - SWEDEN \n 96- ort = Ort (ort) - SWEDEN')
+            print ('\n 97- jin = Jin (jin) - CHINA 1915#1930 \n 98- liang = Liang (liang) - CHINA 1915#1930 \n 99- qian = Qian (qian) - CHINA 1915#1930 \n 100- fen = Fen (fen) - CHINA 1915#1930 \n 101- li = Li (li) - CHINA 1915#1930 \n 102- hao = Hao (hao) - CHINA 1915#1930')
+            print ('\n 103- dan = Dan (dan) - CHINA 1930#1959 \n 104- jin = Jin (jin) - CHINA 1930#1959 \n 105- liang = Liang (liang) - CHINA 1930#1959 \n 106- qian = Qian (qian) - CHINA 1930#1959 \n 107- fen = Fen (fen) - CHINA 1930#1959 \n 108- li = Li (li) - CHINA 1930#1959 \n 109- hao = Hao (hao) - CHINA 1930#1959 \n 110- si = Si (si) - CHINA 1930#1959')
+            print ('\n 111- dan = Dan (dan) - CHINA 1959#TODAY \n 112- jin = Jin (jin) - CHINA 1959#TODAY \n 113- liang = Liang (liang) - CHINA 1959#TODAY \n 114- qian = Qian (qian) - CHINA 1959#TODAY \n 115- fen = Fen (fen) - CHINA 1959#TODAY \n 116- li = Li (li) - CHINA 1959#TODAY \n 117- hao = Hao (hao) - CHINA 1959#TODAY \n 118- si = Si (si) - CHINA 1959#TODAY \n 119- hu = Hu (hu) - CHINA 1959#TODAY')
+            print ('\n 120- T curta - USA \n 121- lb = Libra (lb) - USA \n 122- oz = Onça (oz) - USA') 
+            print ('\n 123- picul - HONG KONG \n 124- catty - HONG KONG \n 125- tael - HONG KONG \n 126- mace - HONG KONG \n 127- candareen - HONG KONG \n 128- tael troy - HONG KONG \n 129- mace troy - HONG KONG \n 130- candareen troy - HONG KONG')
+            print ('\n 131- kan - JAPAN \n 132- kin - JAPAN \n 133- nyakume - JAPAN \n 134- monnme - JAPAN \n 135- fun - JAPAN')
+            print ('\n 136- candy - INDIA \n 137- maund - INDIA \n 138- dhurra - INDIA \n 139- halk - INDIA \n 140- sèr - INDIA \n 141- powa - INDIA \n 142- chittak - INDIA \n 143- parah - INDIA \n 144- tank - INDIA \n 145- tolä - INDIA \n 146- māshā - INDIA \n 147- rattī - INDIA \n')
+            print ('\n 148- hap - THAILAND \n 149- chang - THAILAND \n 150- tamlueng - THAILAND \n 151- baht - THAILAND \n 152- baht ouro - THAILAND \n 153- mayon - THAILAND ' \
+            '\n 154- salueng - THAILAND \n 155- fueang - THAILAND \n 156- seek - THAILAND \n 157- siao - THAILAND \n 158- ath - THAILAND \n 159- solos - THAILAND \n 160- bia - THAILAND')
+            print ('\n 161- £ - ROME \n 162- onça - ROME \n 163- semionça - ROME \n 164- duella - ROME \n 165- sicílico - ROME \n 166- sextula - ROME \n 167- dracma - ROME \n 168- semisextula - ROME ' \
+            '\n 169- escrópulo - ROME \n 170- óbolo - ROME \n 171- síliqua - ROME \n 172- deunx - ROME \n 173- dextans - ROME \n 174- dodrans - ROME \n 175- bes - ROME \n 176- septunx - ROME \n 177- semisse - ROME \n 178- quincunx - ROME \n 179- triente - ROME \n 180- quadrante - ROME \n 181- terúncio - ROME \n 182- sextante - ROME \n 183- sescúncia - ROME')
+            print ('\n 184- talento - EGINETIC GREECE \n 185- mina - EGINETIC GREECE \n 186- decadracma - EGINETIC GREECE \n 187- tetradracma - EGINETIC GREECE \n 188- didracma - EGINETIC GREECE ' \
+            '\n 189- estáter - EGINETIC GREECE \n 190- dracma - EGINETIC GREECE \n 191- tetróbolo - EGINETIC GREECE \n 192- trióbolo - EGINETIC GREECE \n 193- dióbolo - EGINETIC GREECE \n 194- óbolo - EGINETIC GREECE \n 195- tritartemorion - EGINETIC GREECE \n 196- hemióbolo - EGINETIC GREECE \n 197- trihemitetartemorion - EGINETIC GREECE \n 198- tetartemorion - EGINETIC GREECE \n 199- hemitetartemorion - EGINETIC GREECE')
+            print ('\n 200- talento - ATTIC GREECE \n 201- mina - ATTIC GREECE \n 202- decadracma - ATTIC GREECE \n 203- tetradracma - ATTIC GREECE \n 204- didracma - ATTIC GREECE ' \
+            '\n 205- estáter - ATTIC GREECE \n 206- dracma - ATTIC GREECE \n 207- tetróbolo - ATTIC GREECE \n 208- trióbolo - ATTIC GREECE \n 209- dióbolo - ATTIC GREECE \n 210- óbolo - ATTIC GREECE \n 211- tritartemorion - ATTIC GREECE \n 212- hemióbolo - ATTIC GREECE \n 213- trihemitetartemorion - ATTIC GREECE \n 214- tetartemorion - ATTIC GREECE \n 215- hemitetartemorion - ATTIC GREECE')
+            print ('\n 216- metical - FAITH BAHÁ´I \n 217- nakhud - FAITH BAHÁ´I')
+            print ('\n 218- talento - BIBLE \n 219- mina - BIBLE \n 220- siclo - BIBLE \n 221- pim - BIBLE \n 222- beca - BIBLE \n 223- gera - BIBLE')
+
+            opcao = input('\nYou want to convert kg to which unit? ').strip()
+
+            if opcao == '1':
+                print ('{} kT'.format(a))
+            elif opcao == '2':
+                print ('{} T'.format(b))
+            elif opcao == '3':
+                print ('{} kg'.format(c))
+            elif opcao == '4':
+                print ('{} g'.format(d))
+            elif opcao == '5':
+                print ('{} cg'.format(e))
+            elif opcao == '6':
+                print ('{} mg'.format(f))
+            elif opcao == '7':
+                print ('{} mcg'.format(g))
+            elif opcao == '8':
+                print ('{} N'.format(h))
+            elif opcao == '9':
+                print ('{} kN'.format(i))
+            elif opcao == '10':
+                print ('{} ct'.format(j))
+            elif opcao == '11':
+                print ('{} centner métrico'.format(k))
+            elif opcao == '12':
+                print ('{} quintal métrico'.format(l))
+            elif opcao == '13':
+                print ('{} amu'.format(m))
+            elif opcao == '14':
+                print ('{} M'.format(eq))
+            elif opcao == '15':
+                print ('{} lb'.format(hs))
+            elif opcao == '16':
+                print ('{} onça'.format(ht))
+            elif opcao == '17':
+                print ('{} dracma'.format(hu))
+            elif opcao == '18':
+                print ('{} escrópulo'.format(hv))
+            elif opcao == '19':
+                print ('{} grão'.format(hw))
+            elif opcao == '20':
+                print ('{} lb'.format(hl))
+            elif opcao == '21':
+                print ('{} ozt'.format(hm))
+            elif opcao == '22':
+                print ('{} dwt'.format(hn))
+            elif opcao == '23':
+                print ('{} ct'.format(ho))
+            elif opcao == '24':
+                print ('{} grão'.format(hp))
+            elif opcao == '25':
+                print ('{} mite'.format(hq))
+            elif opcao == '26':
+                print ('{} doite'.format(hr))
+            elif opcao == '27':
+                print ('{} T longa INGLATERRA'.format(ha))
+            elif opcao == '28':
+                print ('{} T curta EUA'.format(hb))
+            elif opcao == '29':
+                print ('{} klb Massa'.format(hc))
+            elif opcao == '30':
+                print ('{} quintal longo REINO UNIDO'.format(hd))
+            elif opcao == '31':
+                print ('{} centner britânico'.format(he))
+            elif opcao == '32':
+                print ('{} quintal curto EUA'.format(hf))
+            elif opcao == '33':
+                print ('{} st'.format(hg))
+            elif opcao == '34':
+                print ('{} lb'.format(hh))
+            elif opcao == '35':
+                print ('{} oz'.format(hi))
+            elif opcao == '36':
+                print ('{} dr'.format(hj))
+            elif opcao == '37':
+                print ('{} gr'.format(hk))
+            elif opcao == '38':
+                print ('{} @'.format(n))
+            elif opcao == '39':
+                print ('{} T'.format(o))
+            elif opcao == '40':
+                print ('{} quintal'.format(p))
+            elif opcao == '41':
+                print ('{} arrátel'.format(q))
+            elif opcao == '42':
+                print ('{} quarta'.format(r))
+            elif opcao == '43':
+                print ('{} onça'.format(s))
+            elif opcao == '44':
+                print ('{} oitava'.format(t))
+            elif opcao == '45':
+                print ('{} escrópulo'.format(u))
+            elif opcao == '46':
+                print ('{} grão'.format(v))
+            elif opcao == '47':
+                print ('{} T'.format(w))
+            elif opcao == '48':
+                print ('{} alqueire de trigo'.format(x))
+            elif opcao == '49':
+                print ('{} alqueire de centeio'.format(y))
+            elif opcao == '50':
+                print ('{} alqueire de cevada'.format(z))
+            elif opcao == '51':
+                print ('{} quintal'.format(aa))
+            elif opcao == '52':
+                print ('{} @'.format(ab))
+            elif opcao == '53':
+                print ('{} £'.format(ac))
+            elif opcao == '54':
+                print ('{} marco'.format(ad))
+            elif opcao == '55':
+                print ('{} cuarterón'.format(ae))
+            elif opcao == '56':
+                print ('{} onça'.format(af))
+            elif opcao == '57':
+                print ('{} oitava'.format(ag))
+            elif opcao == '58':
+                print ('{} adame'.format(ah))
+            elif opcao == '59':
+                print ('{} grão'.format(ai))
+            elif opcao == '60':
+                print ('{} quintal'.format(aj))
+            elif opcao == '61':
+                print ('{} £'.format(ak))
+            elif opcao == '62':
+                print ('{} berkovets'.format(al))
+            elif opcao == '63':
+                print ('{} pud'.format(au))
+            elif opcao == '64':
+                print ('{} £'.format(av))
+            elif opcao == '65':
+                print ('{} lot'.format(aw))
+            elif opcao == '66':
+                print ('{} zolotnik'.format(ax))
+            elif opcao == '67':
+                print ('{} dolya'.format(ay))
+            elif opcao == '68':
+                print ('{} schiffspfund'.format(az))
+            elif opcao == '69':
+                print ('{} doppelzentner'.format(ba))
+            elif opcao == '70':
+                print ('{} zentner'.format(bb))
+            elif opcao == '71':
+                print ('{} stain'.format(bc))
+            elif opcao == '72':
+                print ('{} pfund'.format(bd))
+            elif opcao == '73':
+                print ('{} mark'.format(be))
+            elif opcao == '74':
+                print ('{} unze'.format(bf))
+            elif opcao == '75':
+                print ('{} loth'.format(bg))
+            elif opcao == '76':
+                print ('{} quentchen'.format(bh))
+            elif opcao == '77':
+                print ('{} quint'.format(bi))
+            elif opcao == '78':
+                print ('{} pfennig'.format(bj))
+            elif opcao == '79':
+                print ('{} gran'.format(bk))
+            elif opcao == '80':
+                print ('{} kauch'.format(bl))
+            elif opcao == '81':
+                print ('{} saum'.format(bm))
+            elif opcao == '82':
+                print ('{} zentner'.format(bn))
+            elif opcao == '83':
+                print ('{} stain'.format(bo))
+            elif opcao == '84':
+                print ('{} pfund'.format(bp))
+            elif opcao == '85':
+                print ('{} mark'.format(bq))
+            elif opcao == '86':
+                print ('{} vierding'.format(br))
+            elif opcao == '87':
+                print ('{} unze'.format(bs))
+            elif opcao == '88':
+                print ('{} loth'.format(bt))
+            elif opcao == '89':
+                print ('{} quentchen'.format(bu))
+            elif opcao == '90':
+                print ('{} denzt'.format(bv))
+            elif opcao == '91':
+                print ('{} skeppspund'.format(bw))
+            elif opcao == '92':
+                print ('{} lispund'.format(bx))
+            elif opcao == '93':
+                print ('{} bismerpund'.format(by))
+            elif opcao == '94':
+                print ('{} skålpund'.format(bz))
+            elif opcao == '95':
+                print ('{} mark'.format(ca))
+            elif opcao == '96':
+                print ('{} ort'.format(cb))
+            elif opcao == '97':
+                print ('{} jin'.format(gd))
+            elif opcao == '98':
+                print ('{} liang'.format(ge))
+            elif opcao == '99':
+                print ('{} qian'.format(gf))
+            elif opcao == '100':
+                print ('{} fen'.format(gg))
+            elif opcao == '101':
+                print ('{} li'.format(gh))
+            elif opcao == '102':
+                print ('{} hao'.format(gi))
+            elif opcao == '103':
+                print ('{} dan'.format(gj))
+            elif opcao == '104':
+                print ('{} jin'.format(gk))
+            elif opcao == '105':
+                print ('{} liang'.format(gl))
+            elif opcao == '106':
+                print ('{} qian'.format(gm))
+            elif opcao == '107':
+                print ('{} fen'.format(gn))
+            elif opcao == '108':
+                print ('{} li'.format(go))
+            elif opcao == '109':
+                print ('{} hao'.format(gp))
+            elif opcao == '110':
+                print ('{} si'.format(gq))
+            elif opcao == '111':
+                print ('{} dan'.format(gr))
+            elif opcao == '112':
+                print ('{} jin'.format(gs))
+            elif opcao == '113':
+                print ('{} liang'.format(gt))
+            elif opcao == '114':
+                print ('{} qian'.format(gu))
+            elif opcao == '115':
+                print ('{} fen'.format(gv))
+            elif opcao == '116':
+                print ('{} li'.format(gw))
+            elif opcao == '117':
+                print ('{} hao'.format(gx))
+            elif opcao == '118':
+                print ('{} si'.format(gy))
+            elif opcao == '119':
+                print ('{} hu'.format(gz))
+            elif opcao == '120':
+                print ('{} T curta'.format(cc))
+            elif opcao == '121':
+                print ('{} lb'.format(cd))
+            elif opcao == '122':
+                print ('{} oz'.format(ce))
+            elif opcao == '123':
+                print ('{} picul'.format(fv))
+            elif opcao == '124':
+                print ('{} catty'.format(fw))
+            elif opcao == '125':
+                print ('{} tael'.format(fx))
+            elif opcao == '126':
+                print ('{} mace'.format(fy))
+            elif opcao == '127':
+                print ('{} candareen'.format(fz))
+            elif opcao == '128':
+                print ('{} tael troy'.format(ga))
+            elif opcao == '129':
+                print ('{} mace troy'.format(gb))
+            elif opcao == '130':
+                print ('{} candareen troy'.format(gc))
+            elif opcao == '131':
+                print ('{} kan'.format(fq))
+            elif opcao == '132':
+                print ('{} kin'.format(fr))
+            elif opcao == '133':
+                print ('{} nyakume'.format(fs))
+            elif opcao == '134':
+                print ('{} monnme'.format(ft))
+            elif opcao == '135':
+                print ('{} fun'.format(fu))
+            elif opcao == '136':
+                print ('{} candy'.format(fe))
+            elif opcao == '137':
+                print ('{} maund'.format(ff))
+            elif opcao == '138':
+                print ('{} dhurra'.format(fg))
+            elif opcao == '139':
+                print ('{} halk'.format(fh))
+            elif opcao == '140':
+                print ('{} sèr'.format(fi))
+            elif opcao == '141':
+                print ('{} powa'.format(fj))
+            elif opcao == '142':
+                print ('{} chittak'.format(fk))
+            elif opcao == '143':
+                print ('{} parah'.format(fl))
+            elif opcao == '144':
+                print ('{} tank'.format(fm))
+            elif opcao == '145':
+                print ('{} tolä'.format(fn))
+            elif opcao == '146':
+                print ('{} māshā'.format(fo))
+            elif opcao == '147':
+                print ('{} rattī'.format(fp))
+            elif opcao == '148':
+                print ('{} hap'.format(er))
+            elif opcao == '149':
+                print ('{} chang'.format(es))
+            elif opcao == '150':
+                print ('{} tamlueng'.format(et))
+            elif opcao == '151':
+                print ('{} baht'.format(eu))
+            elif opcao == '152':
+                print ('{} baht ouro'.format(ev))
+            elif opcao == '153':
+                print ('{} mayon'.format(ew))
+            elif opcao == '154':
+                print ('{} salueng'.format(ex))
+            elif opcao == '155':
+                print ('{} fueang'.format(ey))
+            elif opcao == '156':
+                print ('{} seek'.format(ez))
+            elif opcao == '157':
+                print ('{} siao'.format(fa))
+            elif opcao == '158':
+                print ('{} ath'.format(fb))
+            elif opcao == '159':
+                print ('{} solos'.format(fc))
+            elif opcao == '160':
+                print ('{} bia'.format(fd))
+            elif opcao == '161':
+                print ('{} £'.format(cn))
+            elif opcao == '162':
+                print ('{} onça'.format(co))
+            elif opcao == '163':
+                print ('{} semionça'.format(cp))
+            elif opcao == '164':
+                print ('{} duella'.format(cq))
+            elif opcao == '165':
+                print ('{} sicílico'.format(cr))
+            elif opcao == '166':
+                print ('{} sextula'.format(cs))
+            elif opcao == '167':
+                print ('{} dracma'.format(ct))
+            elif opcao == '168':
+                print ('{} semisextula'.format(cu))
+            elif opcao == '169':
+                print ('{} escrópulo'.format(cv))
+            elif opcao == '170':
+                print ('{} óbolo'.format(cw))
+            elif opcao == '171':
+                print ('{} síliqua'.format(cx))
+            elif opcao == '172':
+                print ('{} deunx'.format(cy))
+            elif opcao == '173':
+                print ('{} dextans'.format(cz))
+            elif opcao == '174':
+                print ('{} dodrans'.format(da))
+            elif opcao == '175':
+                print ('{} bes'.format(db))
+            elif opcao == '176':
+                print ('{} septunx'.format(dc))
+            elif opcao == '177':
+                print ('{} semisse'.format(dd))
+            elif opcao == '178':
+                print ('{} quincunx'.format(de))
+            elif opcao == '179':
+                print ('{} triente'.format(df))
+            elif opcao == '180':
+                print ('{} quadrante'.format(dg))
+            elif opcao == '181':
+                print ('{} terúncio'.format(dh))
+            elif opcao == '182':
+                print ('{} sextante'.format(di))
+            elif opcao == '183':
+                print ('{} sescúncia'.format(dj))
+            elif opcao == '184':
+                print ('{} talento'.format(dk))
+            elif opcao == '185':
+                print ('{} mina'.format(dl))
+            elif opcao == '186':
+                print ('{} decadracma'.format(dm))
+            elif opcao == '187':
+                print ('{} tetradracma'.format(dn))
+            elif opcao == '188':
+                print ('{} didracma'.format(do))
+            elif opcao == '189':
+                print ('{} estáter'.format(dp))
+            elif opcao == '190':
+                print ('{} dracma'.format(dq))
+            elif opcao == '191':
+                print ('{} tetróbolo'.format(dr))
+            elif opcao == '192':
+                print ('{} trióbolo'.format(ds))
+            elif opcao == '193':
+                print ('{} dióbolo'.format(dt))
+            elif opcao == '194':
+                print ('{} óbolo'.format(du))
+            elif opcao == '195':
+                print ('{} tritartemorion'.format(dv))
+            elif opcao == '196':
+                print ('{} hemióbolo'.format(dw))
+            elif opcao == '197':
+                print ('{} trihemitetartemorion'.format(dx))
+            elif opcao == '198':
+                print ('{} tetartemorion'.format(dy))
+            elif opcao == '199':
+                print ('{} hemitetartemorion'.format(dz))
+            elif opcao == '200':
+                print ('{} talento'.format(ea))
+            elif opcao == '201':
+                print ('{} mina'.format(eb))
+            elif opcao == '202':
+                print ('{} decadracma'.format(ec))
+            elif opcao == '203':
+                print ('{} tetradracma'.format(ed))
+            elif opcao == '204':
+                print ('{} didracma'.format(ee))
+            elif opcao == '205':
+                print ('{} estáter'.format(ef))
+            elif opcao == '206':
+                print ('{} dracma'.format(eg))
+            elif opcao == '207':
+                print ('{} tetróbolo'.format(eh))
+            elif opcao == '208':
+                print ('{} trióbolo'.format(ei))
+            elif opcao == '209':
+                print ('{} dióbolo'.format(ej))
+            elif opcao == '210':
+                print ('{} óbolo'.format(ek))
+            elif opcao == '211':
+                print ('{} tritartemorion'.format(el))
+            elif opcao == '212':
+                print ('{} hemióbolo'.format(em))
+            elif opcao == '213':
+                print ('{} trihemitetartemorion'.format(en))
+            elif opcao == '214':
+                print ('{} tetartemorion'.format(eo))
+            elif opcao == '215':
+                print ('{} hemitetartemorion'.format(ep))
+            elif opcao == '216':
+                print ('{} metical'.format(cf))
+            elif opcao == '217':
+                print ('{} nakhud'.format(cg))
+            elif opcao == '218':
+                print ('{} talento'.format(ch))
+            elif opcao == '219':
+                print ('{} mina'.format(ci))
+            elif opcao == '220':
+                print ('{} siclo'.format(cj))
+            elif opcao == '221':
+                print ('{} pim'.format(ck))
+            elif opcao == '222':
+                print ('{} beca'.format(cl))
+            elif opcao == '223':
+                print ('{} gera'.format(cm))
+            else:
+                print('We had a problem with the data types you entered!')
+
+            print ('The CATEC thanks you for your inquiry!')
+        case "5":
+            n1 = float(input ('Enter a value in ºC: '))
+            a = n1
+            b = a * 1.8 + 32
+            c = 273.15 + a
+            d = a * 0.8
+            e = c / 1000000000000000000000000000000000000 * 7058
+            f = 491.7 + a * 1.8
+            g = a * 0.33
+            h = 7.5 + a * 0.525
+            i = 150 - a * 1.5
+            print('\nConversion options:')
+            print('\n °F - Fahrenheit - NOWADAYS \n K - Kelvin - NOWADAYS \n °Re - Réaumur - NOWADAYS \n Θ - CURRENT \n °R - Rankine - HISTORY ' \
+            '\n °N - Newton - HISTORY \n °Rø - Rømer - HISTORY \n °De - Delisle - HISTORY')
+
+            opcao = input('\nYou want to convert ºC to which unit? ').strip()
+
+            if opcao == 'ºC' or opcao == 'C':
+                print(f'{a}ºC')
+            elif opcao == 'ºF' or opcao == 'F':
+                print(f'{b}ºF')
+            elif opcao == 'K' or opcao == 'k':
+                print(f'{c}K')
+            elif opcao == 'ºRe' or opcao == 'Re':
+                print(f'{d}ºRe')
+            elif opcao == 'Θ' or opcao == 'O':
+                print(f'{e}Θ')
+            elif opcao == 'ºR' or opcao == 'R':
+                print(f'{f}ºR')
+            elif opcao == 'ºN' or opcao == 'N':
+                print(f'{g}ºN')
+            elif opcao == 'ºRø' or opcao == 'Ro':
+                print(f'{h}ºRø')
+            elif opcao == 'ºDe' or opcao == 'De':
+                print(f'{i}ºDe')
+            else:
+                print('We had a problem with the data types you entered!')
+            print ('The CATEC thanks you for your inquiry!')
+        case "6":
+            n1 = float(input ('Enter a value in km/h: '))
+            a = n1 / 10000000 * 2778
+            b = n1 / 10000 * 2778
+            c = n1 / 100000 * 1667
+            d = n1 / 100 * 1667
+            e = n1
+            f = n1 * 1000
+            g = n1 * 8766
+            h = n1 * 8765813
+            i = n1 / 10000000 * 1726
+            j = n1 / 10000 * 9113
+            k = n1 / 100 * 1094
+            l = n1 / 100000 * 1036
+            m = n1 / 100 * 5468
+            n = n1 / 10 * 6562
+            o = n1 / 10000 * 6214
+            p = n1 * 3281
+            q = n1 * 39370
+            r = n1 * 5447
+            s = n1 * 28759228
+            t = n1 * 345110740
+            u = n1 * 60 / e / e
+            v = n1 * 3600 / e / e
+            w = n1 * 360 / e / e
+            x = n1 / 100 * 9656 / e / e
+            y = n1 * 5794 / e / e
+            z = n1 / 10 * 3292 / e / e
+            aa = n1 * 1800 / e / e
+            ab = n1 / 100 * 54
+            ac = n1 / 100 * 54
+            ad = n1 / 1000000 * 817
+            ae = n1 / 1000000000000 * 926
+            print('\nConversion options:')
+            print('\n km/s - Kilometer per second - METRIC UNITS \n m/s - Meter per second - METRIC UNITS \n km/min - Kilometer per minute - METRIC UNITS ' \
+            '\n m/min - Meter per minute - METRIC UNITS \n km/h - Kilometer per hour - METRIC UNITS \n m/h - Meter per hour - METRIC UNITS \n km/year - Kilometer per year - METRIC UNITS ' \
+            '\n m/year - Meter per year - METRIC UNITS \n mi/s - Mile per second - USA AND UK \n ft/s - Foot per second - USA AND UK \n in/s - Inch per second - USA AND UK ' \
+            '\n mi/min - Mile per minute - USA AND UK \n ft/min - Foot per minute - USA AND UK \n in/min - Inch per minute - USA AND UK \n mph - Mile per hour - USA AND UK ' \
+            '\n ft/h - Foot per hour - USA AND UK \n in/h - Inch per hour - USA AND UK \n mi/year - Mile per year - USA AND UK \n ft/year - Foot per year - USA AND UK ' \
+            '\n in/year - Inch per year - USA AND UK \n min/km - Minutes per kilometer - RITHM \n s/km - Seconds per kilometer - RITHM ' \
+            '\n s/100m - Seconds per 100 meters - RITHM \n min/mi - Minutes per mile - RITHM \n s/mi - Seconds per mile - RITHM ' \
+            '\n s/100yds - Seconds per 100 yards - RITHM \n s/500m - Seconds per 500 meters - RITHM \n knot - Knot (nautical mile per hour) - NAUTICAL UNITS ' \
+            '\n mi/h nautical - Nautical mile per hour - NAUTICAL UNITS \n speed of sound in air - Speed of sound in air - PHYSICS \n speed of light in vacuum - Speed of light in vacuum - PHYSICS')
+            opcao = input('\nYou want to convert km/h to which unit? ').strip()
+            if opcao == 'km/s':
+                print(f'{a} km/s')
+            elif opcao == 'm/s':
+                print(f'{b} m/s')
+            elif opcao == 'km/min':
+                print(f'{c} km/min')
+            elif opcao == 'm/min':
+                print(f'{d} m/min')
+            elif opcao == 'km/h':
+                print(f'{e} km/h')
+            elif opcao == 'm/h':
+                print(f'{f} m/h')
+            elif opcao == 'km/year':
+                print(f'{g} km/year')
+            elif opcao == 'm/year':
+                print(f'{h} m/year')
+            elif opcao == 'mi/s':
+                print(f'{i} mi/s')
+            elif opcao == 'ft/s':
+                print(f'{j} ft/s')
+            elif opcao == 'in/s':
+                print(f'{k} in/s')
+            elif opcao == 'mi/min':
+                print(f'{l} mi/min')
+            elif opcao == 'ft/min':
+                print(f'{m} ft/min')
+            elif opcao == 'in/min':
+                print(f'{n} in/min')
+            elif opcao == 'mph':
+                print(f'{o} mph')
+            elif opcao == 'ft/h':
+                print(f'{p} ft/h')
+            elif opcao == 'in/h':
+                print(f'{q} in/h')
+            elif opcao == 'mi/year':
+                print(f'{r} mi/year')
+            elif opcao == 'ft/year':
+                print(f'{s} ft/year')
+            elif opcao == 'in/year':
+                print(f'{t} in/year')
+            elif opcao == 'min/km':
+                print(f'{u} min/km')
+            elif opcao == 's/km':
+                print(f'{v} s/km')
+            elif opcao == 's/100m':
+                print(f'{w} s/100m')
+            elif opcao == 'min/mi':
+                print(f'{x} min/mi')
+            elif opcao == 's/mi':
+                print(f'{y} s/mi')
+            elif opcao == 's/100yds':
+                print(f'{z} s/100yds')
+            elif opcao == 's/500m':
+                print(f'{aa} s/500m')
+            elif opcao == 'knot':
+                print(f'{ab} knot')
+            elif opcao == 'mi/h nautical':
+                print(f'{ac} mi/h nautical')
+            elif opcao == 'speed of sound in air':
+                print(f'{ad} speed of sound in air')
+            elif opcao == 'speed of light in vacuum':
+                print(f'{ae} speed of light in vacuum')
+            else:
+                print('We had a problem with the data types you entered!')
+
+            print ('The CATEC thanks you for your inquiry!')
+        case _:
+            print('We had a problem with the data types you entered!')
+    print('Do you want to perform another search?')
+    repeat = input('Type [Yes] to proceed, otherwise the new search will not be performed\n> ')
+print ('The CATEC thanks you for your inquiry!')
