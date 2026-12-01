@@ -1,0 +1,1 @@
+whiptail --title "Conversor de Unidades - CATEC" --msgbox "A la espera de novedades..." --fb 10 80
