@@ -2994,11 +2994,11 @@ while (repetir=="Si"):
             ae = n1 / 1000000000000 * 926
             print('\nOpciones de conversión:')
             print('\n km/s - Kilómetro por segundo - TAMAÑOS MÉTRICOS \n m/s - Metro por segundo - TAMAÑOS MÉTRICOS \n km/min - Kilómetro por minuto - TAMAÑOS MÉTRICOS ' \
-            '\n m/min - Metro por minuto - TAMAÑOS MÉTRICOS \n km/h - Kilómetro por hora - TAMAÑOS MÉTRICOS \n m/h - Metro por hora - TAMAÑOS MÉTRICOS \n km/ano - Kilómetro por año - TAMAÑOS MÉTRICOS ' \
-            '\n m/ano - Metro por año - TAMAÑOS MÉTRICOS \n mi/s - Milla por segundo - EEUU Y INGLATERRA \n ft/s - Pie por segundo - EEUU Y INGLATERRA \n in/s - Pulgada por segundo - EEUU Y INGLATERRA ' \
+            '\n m/min - Metro por minuto - TAMAÑOS MÉTRICOS \n km/h - Kilómetro por hora - TAMAÑOS MÉTRICOS \n m/h - Metro por hora - TAMAÑOS MÉTRICOS \n km/año - Kilómetro por año - TAMAÑOS MÉTRICOS ' \
+            '\n m/año - Metro por año - TAMAÑOS MÉTRICOS \n mi/s - Milla por segundo - EEUU Y INGLATERRA \n ft/s - Pie por segundo - EEUU Y INGLATERRA \n in/s - Pulgada por segundo - EEUU Y INGLATERRA ' \
             '\n mi/min - Milla por minuto - EEUU Y INGLATERRA \n ft/min - Pie por minuto - EEUU Y INGLATERRA \n in/min - Pulgada por minuto - EEUU Y INGLATERRA \n mph - Milla por hora - EEUU Y INGLATERRA ' \
-            '\n ft/h - Pie por hora - EEUU Y INGLATERRA \n in/h - Pulgada por hora - EEUU Y INGLATERRA \n mi/ano - Milla por año - EEUU Y INGLATERRA \n ft/ano - Pie por año - EEUU Y INGLATERRA ' \
-            '\n in/ano - Pulgada por año - EEUU Y INGLATERRA \n min/km - Minutos por kilómetro - RITMO \n s/km - Segundos por kilómetro - RITMO ' \
+            '\n ft/h - Pie por hora - EEUU Y INGLATERRA \n in/h - Pulgada por hora - EEUU Y INGLATERRA \n mi/año - Milla por año - EEUU Y INGLATERRA \n ft/año - Pie por año - EEUU Y INGLATERRA ' \
+            '\n in/año - Pulgada por año - EEUU Y INGLATERRA \n min/km - Minutos por kilómetro - RITMO \n s/km - Segundos por kilómetro - RITMO ' \
             '\n s/100m - Segundos por 100 metros - RITMO \n min/mi - Minutos por milla - RITMO \n s/mi - Segundos por milla - RITMO ' \
             '\n s/100yds - Segundos por 100 yardas - RITMO \n s/500m - Segundos por 500 metros - RITMO \n nó - Nó (milla náutica por hora) - UNIDADES NÁUTICAS ' \
             '\n mi/h maritima - Milla marítima por hora - UNIDADES NÁUTICAS \n Velocidad del sonido - Velocidad del sonido en el aire - FÍSICA \n Velocidad de la luz - Velocidad de la luz en el vacío - FÍSICA')
@@ -3015,10 +3015,10 @@ while (repetir=="Si"):
                 print(f'{e} km/h')
             elif opcao == 'm/h':
                 print(f'{f} m/h')
-            elif opcao == 'km/ano':
-                print(f'{g} km/ano')
-            elif opcao == 'm/ano':
-                print(f'{h} m/ano')
+            elif opcao == 'km/año':
+                print(f'{g} km/año')
+            elif opcao == 'm/año':
+                print(f'{h} m/año')
             elif opcao == 'mi/s':
                 print(f'{i} mi/s')
             elif opcao == 'ft/s':
@@ -3037,12 +3037,12 @@ while (repetir=="Si"):
                 print(f'{p} ft/h')
             elif opcao == 'in/h':
                 print(f'{q} in/h')
-            elif opcao == 'mi/ano':
-                print(f'{r} mi/ano')
-            elif opcao == 'ft/ano':
-                print(f'{s} ft/ano')
-            elif opcao == 'in/ano':
-                print(f'{t} in/ano')
+            elif opcao == 'mi/año':
+                print(f'{r} mi/año')
+            elif opcao == 'ft/año':
+                print(f'{s} ft/año')
+            elif opcao == 'in/año':
+                print(f'{t} in/año')
             elif opcao == 'min/km':
                 print(f'{u} min/km')
             elif opcao == 's/km':
