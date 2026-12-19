@@ -153,22 +153,22 @@ while (repeat=="Yes"):
             print ('\n 29- qing - CHINA 1915#1930 \n 30- mu - CHINA 1915#1930 \n 31- fen - CHINA 1915#1930 \n 32- fang zhang - CHINA 1915#1930 \n 33- li - CHINA 1915#1930 \n 34- hao - CHINA 1915#1930 \n 35- fang chi - CHINA 1915#1930 \n 36- fang cun - CHINA 1915#1930')
             print ('\n 37- qing - CHINA 1930#TODAY \n 38- mu - CHINA 1930#TODAY \n 39- fen - CHINA 1930#TODAY \n 40- fang zhang - CHINA 1930#TODAY \n 41- li - CHINA 1930#TODAY \n 42- hao - CHINA 1930#TODAY \n 43- fang chi - CHINA 1930#TODAY \n 44- fang cun - CHINA 1930#TODAY')
             print ('\n 45- rai - THAILAND \n 46- ngan - THAILAND \n 47- tarang wah - THAILAND')
-            print ('\n 48- plethron - GREECE \n 49- aroura - GREECE \n 50- hektos - GREECE \n 51- hēmiektos - GREECE \n 52- dodecaorgion - GREECE \n 53- decaorgion - GREECE \n 54- akaina - GREECE \n 55- hexapodēs ou orgya - GREECE \n 56- bema ou diploum - GREECE \n 57- pous - GREECE')
-            print ('\n 58- saltus - ROME \n 59- centurium - ROME \n 60- geredium - ROME \n 61- uger - ROME \n 62- akt quadrado - ROME \n 63- klima - ROME \n 64- akt quadrado pequeno - ROME \n 65- decimpeda quadrada - ROME \n 66- ped quadrado comum - ROME \n 67- ped quadrado legal - ROME')
-            print ('\n 68- arpent - ANCIENT FRANCE \n 69- perche - ANCIENT FRANCE \n 70- toise quadrada - ANCIENT FRANCE \n 71- pied - ANCIENT FRANCE \n 72- pouce - ANCIENT FRANCE')
-            print ('\n 73- legua - ANCIENT SPAIN \n 74- labor - ANCIENT SPAIN \n 75- caballería - ANCIENT SPAIN \n 76- yugada - ANCIENT SPAIN \n 77- fanegada - ANCIENT SPAIN \n 78- aranzada - ANCIENT SPAIN \n 79- cuerda de Puerto Rico - ANCIENT SPAIN \n 80- celemin - ANCIENT SPAIN \n 81- cuartillo - ANCIENT SPAIN \n 82- estadal quadrado - ANCIENT SPAIN \n 83- vara quadrada - ANCIENT SPAIN \n 84- pie cuadrado - ANCIENT SPAIN')
+            print ('\n 48- plethron - GREECE \n 49- aroura - GREECE \n 50- hektos - GREECE \n 51- hēmiektos - GREECE \n 52- dodecaorgion - GREECE \n 53- decaorgion - GREECE \n 54- akaina - GREECE \n 55- hexapodēs or orgya - GREECE \n 56- bema or diploum - GREECE \n 57- pous - GREECE')
+            print ('\n 58- saltus - ROME \n 59- centurium - ROME \n 60- geredium - ROME \n 61- uger - ROME \n 62- akt square - ROME \n 63- klima - ROME \n 64- akt small square - ROME \n 65- decimpeda square - ROME \n 66- ped commom square - ROME \n 67- ped legal square - ROME')
+            print ('\n 68- arpent - ANCIENT FRANCE \n 69- perche - ANCIENT FRANCE \n 70- toise square - ANCIENT FRANCE \n 71- pied - ANCIENT FRANCE \n 72- pouce - ANCIENT FRANCE')
+            print ('\n 73- legua - ANCIENT SPAIN \n 74- labor - ANCIENT SPAIN \n 75- caballería - ANCIENT SPAIN \n 76- yugada - ANCIENT SPAIN \n 77- fanegada - ANCIENT SPAIN \n 78- aranzada - ANCIENT SPAIN \n 79- cuerda de Puerto Rico - ANCIENT SPAIN \n 80- celemin - ANCIENT SPAIN \n 81- cuartillo - ANCIENT SPAIN \n 82- square estadal - ANCIENT SPAIN \n 83 - square rod - ANCIENT SPAIN \n 84- pie cuadrado - ANCIENT SPAIN')
             print ('\n 85- braça quadrada - ANCIENT PORTUGAL \n 86- vara quadrada - ANCIENT PORTUGAL \n 87- palmo quadrado - ANCIENT PORTUGAL \n 88- polegada quadrada - ANCIENT PORTUGAL')
-            print ('\n 89- desyatina país - ANCIENT RUSSIA \n 90- desyatina fazendeiros - ANCIENT RUSSIA \n 91- verst quadrado - ANCIENT RUSSIA \n 92- arshin quadrado - ANCIENT RUSSIA \n 93- pé quadrado - ANCIENT RUSSIA')
-            print ('\n 94- dulum (дулум) da Bósnia, Herzegovina e Sérvia - NOWADAYS \n 95- dynym ou dylym da Albânia - NOWADAYS \n 96- donum do Chipre - NOWADAYS ' \
-            '\n 97- skales (σκάλες) do Chipre - NOWADAYS \n 98- stremma grega - NOWADAYS \n 99- stremma turca da Grécia - NOWADAYS \n 100- dunam do Iraque - NOWADAYS ' \
-            '\n 101- dunam (dönüm, دونم) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - NOWADAYS ' \
-            '\n 102- dunam (dönüm, دونم) antigo (anterior a 1928) da Turquia, Síria, Israel, Palestina, Jordânia, Líbano - NOWADAYS ' \
-            '\n 103- feddan (فدّان) do Egito, Sudão, Síria, Omã - NOWADAYS \n 104- kirat (قيراط) do Egito - NOWADAYS \n 105- manzana da Argentina - NOWADAYS \n 106- manzana da Belize - NOWADAYS ' \
-            '\n 107- manzana da Costa Rica - NOWADAYS \n 108- manzana da Guatemala - NOWADAYS \n 109- manzana da Honduras - NOWADAYS \n 110- manzana da Nicarágua - NOWADAYS \n 111- cuadra da Argentina - NOWADAYS ' \
-            '\n 112- cuadra do Chile - NOWADAYS \n 113- cuadra do Equador - NOWADAYS \n 114- cuadra do Paraguai - NOWADAYS \n 115- cuadra do Peru - NOWADAYS \n 116- cuadra do Uruguai - NOWADAYS ' \
-            '\n 117- vara quadrada do Panamá e da Colômbia - NOWADAYS \n 118- vara quadrada do Chile, Costa Rica, República Dominicana, Equador, El Salvador, Guatemala, Honduras, México, Nicarágua, Peru, São Tomé e Príncipe, Venezuela - NOWADAYS ' \
-            '\n 119- vara quadrada de Cuba - NOWADAYS \n 120- vara quadrada da Argentina, Paraguai, Uruguai - NOWADAYS \n 121- vara quadrada do Brasil - NOWADAYS')
-            print ('\n 122- polegada circular - GAUGE OF WIRES \n 123- kcmil, MCM - GAUGE OF WIRES \n 124- cmil - GAUGE OF WIRES')
+            print ('\n 89- desyatina per country - ANCIENT RUSSIA \n 90- desyatina per farmer - ANCIENT RUSSIA \n 91- square verst - ANCIENT RUSSIA \n 92- square arshin - ANCIENT RUSSIA \n 93- square foot - ANCIENT RUSSIA')
+            print ('\n 94- dulum (дулум) from Bosnia, Herzegovina, and Serbia - NOWADAYS \n 95- dynym or dylym from Albania - NOWADAYS \n 96- donum from Cyprus - NOWADAYS ' \
+            '\n 97- skales (σκάλες) from Cyprus - NOWADAYS \n 98- Greek stremma - NOWADAYS \n 99- Turkish stremma from Greece - NOWADAYS \n 100- dunam of Iraq - NOWADAYS ' \
+            '\n 101- dunam (dönüm, دونم) from Turkey, Syria, Israel, Palestine, Jordan, Lebanon - NOWADAYS ' \
+            '\n 102- dunam (dönüm, دونم) ancient (before 1928) from Turkey, Syria, Israel, Palestine, Jordan, Lebanon - NOWADAYS ' \
+            '\n 103- feddan (فدّان) from Egypt, Sudan, Syria, Oman - NOWADAYS \n 104- kirat (قيراط) from Egypt - NOWADAYS \n 105- manzana from Argentina - NOWADAYS \n 106- manzana from Belize - NOWADAYS ' \
+            '\n 107- manzana from Costa Rica - NOWADAYS \n 108- manzana from Guatemala - NOWADAYS \n 109- manzana from Honduras - NOWADAYS \n 110- manzana from Nicaragua - NOWADAYS \n 111- cuadra from Argentina - NOWADAYS ' \
+            '\n 112- cuadra from Chile - NOWADAYS \n 113- cuadra from Ecuador - NOWADAYS \n 114- cuadra from Paraguay - NOWADAYS \n 115- cuadra from Peru - NOWADAYS \n 116- cuadra from Uruguay - NOWADAYS ' \
+            '\n 117- square rod from Panama and Colombia - NOWADAYS \n 118- square rod from Chile, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Peru, Sao Tome and Principe, and Venezuela - NOWADAYS ' \
+            '\n 119- Cuban square rod - NOWADAYS \n 120- Argentine, Paraguayan, and Uruguayan square rod - NOWADAYS \n 121- Brazilian square rod - NOWADAYS')
+            print ('\n 122- circular inch - GAUGE OF WIRES \n 123- kcmil, MCM - GAUGE OF WIRES \n 124- cmil - GAUGE OF WIRES')
             print ('\n 125- L² - NATURALS')
 
             opcao = input('\nYou want to convert m² to which unit? ').strip()
@@ -194,7 +194,7 @@ while (repeat=="Yes"):
             elif opcao == '10':
                 print('{} township'.format(j))
             elif opcao == '11':
-                print('{} milha quadrada'.format(k))
+                print('{} square mile'.format(k))
             elif opcao == '12':
                 print('{} homestead'.format(l))
             elif opcao == '13':
@@ -202,7 +202,7 @@ while (repeat=="Yes"):
             elif opcao == '14':
                 print('{} rood'.format(n))
             elif opcao == '15':
-                print('{} rod quadrado'.format(o))
+                print('{} square rod'.format(o))
             elif opcao == '16':
                 print('{} perch'.format(p))
             elif opcao == '17':
@@ -282,9 +282,9 @@ while (repeat=="Yes"):
             elif opcao == '54':
                 print('{} akaina'.format(bj))
             elif opcao == '55':
-                print('{} hexapodēs ou orgya'.format(bk))
+                print('{} hexapodēs or orgya'.format(bk))
             elif opcao == '56':
-                print('{} bema ou diploum'.format(bl))
+                print('{} bema or diploum'.format(bl))
             elif opcao == '57':
                 print('{} pous'.format(bm))
             elif opcao == '58':
@@ -296,23 +296,23 @@ while (repeat=="Yes"):
             elif opcao == '61':
                 print('{} uger'.format(bq))
             elif opcao == '62':
-                print('{} akt quadrado'.format(br))
+                print('{} akt square'.format(br))
             elif opcao == '63':
                 print('{} klima'.format(bs))
             elif opcao == '64':
-                print('{} akt quadrado pequeno'.format(bt))
+                print('{} akt small square'.format(bt))
             elif opcao == '65':
-                print('{} decimpeda quadrada'.format(bu))
+                print('{} decimpeda square'.format(bu))
             elif opcao == '66':
-                print('{} ped quadrado comum'.format(bv))
+                print('{} ped common square'.format(bv))
             elif opcao == '67':
-                print('{} ped quadrado legal'.format(bw))
+                print('{} ped legal square'.format(bw))
             elif opcao == '68':
                 print('{} arpent'.format(bx))
             elif opcao == '69':
                 print('{} perche'.format(by))
             elif opcao == '70':
-                print('{} toise quadrada'.format(bz))
+                print('{} toise square'.format(bz))
             elif opcao == '71':
                 print('{} pied'.format(ca))
             elif opcao == '72':
@@ -336,9 +336,9 @@ while (repeat=="Yes"):
             elif opcao == '81':
                 print('{} cuartillo'.format(ck))
             elif opcao == '82':
-                print('{} estadal quadrado'.format(cl))
+                print('{} square estadal'.format(cl))
             elif opcao == '83':
-                print('{} vara quadrada'.format(cm))
+                print('{} square rod'.format(cm))
             elif opcao == '84':
                 print('{} pie cuadrado'.format(cn))
             elif opcao == '85':
@@ -350,15 +350,15 @@ while (repeat=="Yes"):
             elif opcao == '88':
                 print('{} polegada quadrada'.format(cr))
             elif opcao == '89':
-                print('{} desyatina país'.format(cs))
+                print('{} desyatina per country'.format(cs))
             elif opcao == '90':
-                print('{} desyatina fazendeiros'.format(ct))
+                print('{} desyatina per farmer'.format(ct))
             elif opcao == '91':
-                print('{} verst quadrado'.format(cu))
+                print('{} square verst'.format(cu))
             elif opcao == '92':
-                print('{} arshin quadrado'.format(cv))
+                print('{} square arshin'.format(cv))
             elif opcao == '93':
-                print('{} pé quadrado'.format(cw))
+                print('{} square foot'.format(cw))
             elif opcao == '94':
                 print('{} dulum'.format(cx))
             elif opcao == '95':
@@ -368,55 +368,55 @@ while (repeat=="Yes"):
             elif opcao == '97':
                 print('{} skales'.format(da))
             elif opcao == '98':
-                print('{} stremma grega'.format(db))
+                print('{} stremma of Greece'.format(db))
             elif opcao == '99':
-                print('{} stremma turca'.format(dc))
+                print('{} stremma of Turkey'.format(dc))
             elif opcao == '100':
-                print('{} dunam do Iraque'.format(dd))
+                print('{} dunam of Iraq'.format(dd))
             elif opcao == '101':
                 print('{} dönüm'.format(de))
             elif opcao == '102':
-                print('{} dönüm antigo'.format(df))
+                print('{} dönüm ancient'.format(df))
             elif opcao == '103':
                 print('{} feddan'.format(dg))
             elif opcao == '104':
                 print('{} kirat'.format(dh))
             elif opcao == '105':
-                print('{} manzana da Argentina'.format(di))
+                print('{} manzana from Argentina'.format(di))
             elif opcao == '106':
-                print('{} manzana da Belize'.format(dj))
+                print('{} manzana from Belize'.format(dj))
             elif opcao == '107':
-                print('{} manzana da Costa Rica'.format(dk))
+                print('{} manzana from Costa Rica'.format(dk))
             elif opcao == '108':
-                print('{} manzana da Guatemala'.format(dl))
+                print('{} manzana from Guatemala'.format(dl))
             elif opcao == '109':
-                print('{} manzana da Honduras'.format(dm))
+                print('{} manzana from Honduras'.format(dm))
             elif opcao == '110':
-                print('{} manzana da Nicarágua'.format(dn))
+                print('{} manzana from Nicaragua'.format(dn))
             elif opcao == '111':
-                print('{} cuadra da Argentina'.format(do))
+                print('{} cuadra from Argentina'.format(do))
             elif opcao == '112':
-                print('{} cuadra do Chile'.format(dp))
+                print('{} cuadra from Chile'.format(dp))
             elif opcao == '113':
-                print('{} cuadra do Equador'.format(dq))
+                print('{} cuadra from Ecuador'.format(dq))
             elif opcao == '114':
-                print('{} cuadra do Paraguai'.format(dr))
+                print('{} cuadra from Paraguay'.format(dr))
             elif opcao == '115':
-                print('{} cuadra do Peru'.format(ds))
+                print('{} cuadra from Peru'.format(ds))
             elif opcao == '116':
-                print('{} cuadra do Uruguai'.format(dt))
+                print('{} cuadra from Uruguay'.format(dt))
             elif opcao == '117':
-                print('{} vara quadrada do Panamá e da Colômbia'.format(du))
+                print('{} square rod from Panama and Colombia'.format(du))
             elif opcao == '118':
-                print('{} vara quadrada do Chile, Costa Rica, República Dominicana, Equador, El Salvador, Guatemala, Honduras, México, Nicarágua, Peru, São Tomé e Príncipe, Venezuela'.format(dv))
+                print('{} square rod from Chile, Costa Rica, Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, Peru, Sao Tome and Principe, and Venezuela'.format(dv))
             elif opcao == '119':
-                print('{} vara quadrada de Cuba'.format(dw))
+                print('{} Cuban square rod'.format(dw))
             elif opcao == '120':
-                print('{} vara quadrada da Argentina, Paraguai, Uruguai'.format(dx))
+                print('{} square rod from Argentina, Paraguay, and Uruguay'.format(dx))
             elif opcao == '121':
-                print('{} vara quadrada do Brasil'.format(dy))
+                print('{} Brazilian square rod'.format(dy))
             elif opcao == '122':
-                print('{} polegada circular'.format(dz))
+                print('{} circular inch'.format(dz))
             elif opcao == '123':
                 print('{} kcmil, MCM'.format(ea))
             elif opcao == '124':
@@ -680,34 +680,34 @@ while (repeat=="Yes"):
             print('\n 1- hl - METRIC MEASURES \n 2- decalitro - METRIC MEASURES \n 3- l - METRIC MEASURES \n 4- dl - METRIC MEASURES ' \
             '\n 5- cl - METRIC MEASURES \n 6- ml - METRIC MEASURES \n 7- µl - METRIC MEASURES \n 8- km³ - METRIC MEASURES ' \
             '\n 9- m³ - METRIC MEASURES \n 10- dm³ - METRIC MEASURES \n 11- cc - METRIC MEASURES \n 12- mm³ - METRIC MEASURES ' \
-            '\n 13- acre-pé - USA LIQUIDS \n 14- barril (petróleo) - USA LIQUIDS \n 15- gal - USA LIQUIDS \n 16- qt - USA LIQUIDS ' \
+            '\n 13- acre-foot - USA LIQUIDS \n 14- barrel (oil) - USA LIQUIDS \n 15- gal - USA LIQUIDS \n 16- qt - USA LIQUIDS ' \
             '\n 17- pt - USA LIQUIDS \n 18- gill - USA LIQUIDS \n 19- fl oz - USA LIQUIDS \n 20- fl dr - USA LIQUIDS \n 21- min - USA LIQUIDS ' \
-            '\n 22- barril - USA DRY \n 23- bu - USA DRY \n 24- pk - USA DRY \n 25- gal - USA DRY \n 26- qt - USA DRY \n 27- pt - USA DRY '
-            '\n 28- pt - APOTHECARIES \n 29- copo de vidro - APOTHECARIES \n 30- xícara de café da manhã - APOTHECARIES ' \
-            '\n 31- xícara de chá - APOTHECARIES \n 32- taça de vinho - APOTHECARIES \n 33- ƒ℥ - APOTHECARIES \n 34- colher de sopa - APOTHECARIES ' \
-            '\n 35- colher de sobremesa - APOTHECARIES \n 36- ƒʒ - APOTHECARIES \n 37- colher de chá - APOTHECARIES \n 38- minim - APOTHECARIES ' \
-            '\n 39- perch - ENGLAND \n 40- barril - ENGLAND \n 41- bu - ENGLAND \n 42- pk - ENGLAND \n 43- gal - ENGLAND ' \
-            '\n 44- qt - ENGLAND \n 45- pt - ENGLAND \n 46- oz - ENGLAND \n 47- fl dr - ENGLAND \n 48- escrópulo líquido - ENGLAND \n 49- min - ENGLAND')
+            '\n 22- barrel - USA DRY \n 23- bu - USA DRY \n 24- pk - USA DRY \n 25- gal - USA DRY \n 26- qt - USA DRY \n 27- pt - USA DRY '
+            '\n 28- pt - APOTHECARIES \n 29- glass cup - APOTHECARIES \n 30- morning cup - APOTHECARIES ' \
+            '\n 31- tea cup - APOTHECARIES \n 32- wine glass - APOTHECARIES \n 33- fluid ounce - APOTHECARIES \n 34- soup spoon - APOTHECARIES ' \
+            '\n 35- dessert spoon - APOTHECARIES \n 36- fluid dram - APOTHECARIES \n 37- tea spoon - APOTHECARIES \n 38- minim - APOTHECARIES ' \
+            '\n 39- perch - ENGLAND \n 40- barrel - ENGLAND \n 41- bu - ENGLAND \n 42- pk - ENGLAND \n 43- gal - ENGLAND ' \
+            '\n 44- qt - ENGLAND \n 45- pt - ENGLAND \n 46- oz - ENGLAND \n 47- fl dr - ENGLAND \n 48- liquid scrupule - ENGLAND \n 49- min - ENGLAND')
             print('\n 50- mi³ - USA/ENGLAND \n 51- mcf - USA/ENGLAND \n 52- yd³ - USA/ENGLAND \n 53- ccf - USA/ENGLAND ' \
             '\n 54- ft³ - USA/ENGLAND \n 55- in³ - USA/ENGLAND')
             print('\n 56- tun - ENGLAND|WINE \n 57- butt - ENGLAND|WINE \n 58- puncheon - ENGLAND|WINE \n 59- hogsheads - ENGLAND|WINE ' \
-            '\n 60- tierce - ENGLAND|WINE \n 61- barril - ENGLAND|WINE \n 62- rundlet - ENGLAND|WINE')
-            print('\n 63- hogsheads - ENGLAND|BEER \n 64- barril - ENGLAND|BEER \n 65- kilderkin - ENGLAND|BEER \n 66- firkin - ENGLAND|BEER \n 67- pin - ENGLAND|BEER')
-            print('\n 68- Barril de cerveja norte-americano - USA|BEER \n 69- Meio-barril de cerveja norte-americano - USA|BEER \n 70- Barrilete de cerveja norte-americano (típico) - USA|BEER \n 71- Quarto de barril de cerveja norte-americano - USA|BEER')
-            print('\n 72- xícara - USA~KITCHEN \n 73- colher de sopa - USA~KITCHEN \n 74- colher de chá - USA~KITCHEN')
-            print('\n 75- colher de sopa - AUSTRÁLIA~KITCHEN \n 76- colher de sobremesa - AUSTRÁLIA~KITCHEN \n 77- colher de chá - AUSTRÁLIA~KITCHEN')
-            print('\n 78- xícara - KITCHEN \n 79- colher de sopa - KITCHEN \n 80- colher de chá - KITCHEN')
+            '\n 60- tierce - ENGLAND|WINE \n 61- barrel - ENGLAND|WINE \n 62- rundlet - ENGLAND|WINE')
+            print('\n 63- hogsheads - ENGLAND|BEER \n 64- barrel - ENGLAND|BEER \n 65- kilderkin - ENGLAND|BEER \n 66- firkin - ENGLAND|BEER \n 67- pin - ENGLAND|BEER')
+            print('\n 68- Barrel of American beer - USA|BEER \n 69- Half-barrel of American beer - USA|BEER \n 70- Keg of American beer (typical) - USA|BEER \n 71- Quarter-barrel of American beer - USA|BEER')
+            print('\n 72- cup - USA~KITCHEN \n 73- soup spoon - USA~KITCHEN \n 74- tea spoon - USA~KITCHEN')
+            print('\n 75- soup spoon - AUSTRALIA~KITCHEN \n 76- dessert spoon - AUSTRALIA~KITCHEN \n 77- tea spoon - AUSTRALIA~KITCHEN')
+            print('\n 78- cup - KITCHEN \n 79- soup spoon - KITCHEN \n 80- tea spoon - KITCHEN')
             print('\n 81- L³ - NATURAL UNITS')
-            print('\n 82- pc³ - ASTRONOMY \n 83-  ano-luz cúbico - ASTRONOMY \n 84- minuto-luz cúbico - ASTRONOMY \n 85- segundo-luz cúbico - ASTRONOMY')
-            print('\n 86- arqueação - NAVAL \n 87- tonelada de registro - NAVAL \n 88- Sistema de Medição Universal do Canal do Panamá - NAVAL')
-            print('\n 89- milhão de board-feet (mmfbm, mmbdft, mmbf) - WOOD \n 90- corda - WOOD ' \
-            '\n 91- mil board-feet (mfbm, mbdft, mbf) - WOOD \n 92- HT - WOOD \n 93- tonelada cúbica de madeira - WOOD ' \
-            '\n 94- estere - WOOD \n 95- hoppus pé, hoppus ft³ (h ft) - WOOD \n 96- board-foot (fbmm, bdft, bf) - WOOD')
+            print('\n 82- pc³ - ASTRONOMY \n 83- lightyear cubic - ASTRONOMY \n 84- minute-light cubic - ASTRONOMY \n 85- second-light cubic - ASTRONOMY')
+            print('\n 86- Displacement - NAVAL \n 87- Register ton - NAVAL \n 88- Panama Channel Universal Measurement System - NAVAL')
+            print('\n 89- million of board-feet (mmfbm, mmbdft, mmbf) - WOOD \n 90- rope - WOOD ' \
+            '\n 91- thousand board-feet (mfbm, mbdft, mbf) - WOOD \n 92- HT - WOOD \n 93- ton cubic of wood - WOOD ' \
+            '\n 94- stere - WOOD \n 95- hoppus foot, hoppus ft³ (h ft) - WOOD \n 96- board-foot (fbmm, bdft, bf) - WOOD')
             print ('\n 97- sai - JAPAN \n 98- shaku - JAPAN \n 99- go - JAPAN \n 100- sho - JAPAN \n 101- to - JAPAN \n 102- koku - JAPAN')
             print ('\n 103- dan - CHINA 1915#1930 \n 104- hu - CHINA 1915#1930 \n 105- dou - CHINA 1915#1930 \n 106- sheng - CHINA 1915#1930 \n 107- ge - CHINA 1915#1930 \n 108- shao - CHINA 1915#1930')
             print ('\n 109- dan - CHINA 1930#TODAY \n 110- dou - CHINA 1930#TODAY \n 111- sheng - CHINA 1930#TODAY \n 112- ge - CHINA 1930#TODAY \n 113- shao - CHINA 1930#TODAY \n 114- cuo - CHINA 1930#TODAY')
             print ('\n 115- kwian - THAILAND \n 116- sat - THAILAND \n 117- thang - THAILAND \n 118- thanan - THAILAND \n 119- fai mue - THAILAND \n 120- kam mue - THAILAND \n 121- yip mue - THAILAND')
-            print ('\n 122- medimnos - GREECE ARTIC DRIED \n 123- hekteus - GREECE ARTIC DRIED \n 124- hēmiekton - GREECE ARTIC DRIED \n 125- choinix - GREECE ARTIC DRIED \n 126- xestēs - GREECE ARTIC DRIED \n 127- kotylē ou hēmina - GREECE ARTIC DRIED \n 128- oxybathon - GREECE ARTIC DRIED \n 129- kyathos - GREECE ARTIC DRIED \n 130- kochliarion - GREECE ARTIC DRIED')
+            print ('\n 122- medimnos - GREECE ARTIC DRIED \n 123- hekteus - GREECE ARTIC DRIED \n 124- hēmiekton - GREECE ARTIC DRIED \n 125- choinix - GREECE ARTIC DRIED \n 126- xestēs - GREECE ARTIC DRIED \n 127- kotylē or hēmina - GREECE ARTIC DRIED \n 128- oxybathon - GREECE ARTIC DRIED \n 129- kyathos - GREECE ARTIC DRIED \n 130- kochliarion - GREECE ARTIC DRIED')
             print ('\n 131- metrētēs - GREECE ARTIC LIQUID \n 132- keramion - GREECE ARTIC LIQUID \n 133- chous - GREECE ARTIC LIQUID ' \
             '\n 134- xestēs - GREECE ARTIC LIQUID \n 135- kotylē, tryblion ou hēmina - GREECE ARTIC LIQUID ' \
             '\n 136- tetarton, hēmikotylē - GREECE ARTIC LIQUID \n 137- oxybathon - GREECE ARTIC LIQUID ' \
@@ -722,7 +722,7 @@ while (repeat=="Yes"):
             '\n 190- quartilho - ANCIENT PORTUGAL LIQUID \n 191- meio-quartilho - ANCIENT PORTUGAL LIQUID \n 192- quarto de quartilho - ANCIENT PORTUGAL LIQUID')
             print ('\n 193- minot - ANCIENT FRANCE \n 194- litron - ANCIENT FRANCE')
             print ('\n 195- cetverik - ANCIENT RUSSIA DRIED \n 196- vedro - ANCIENT RUSSIA DRIED \n 197- garnetz - ANCIENT RUSSIA DRIED')
-            print ('\n 198- vedro - ANCIENT RUSSIA LIQUID \n 199- shtoff - ANCIENT RUSSIA LIQUID \n 200- chetvert - ANCIENT RUSSIA LIQUID \n 201- garrafa de vinho - ANCIENT RUSSIA LIQUID \n 202- garrafa de vodca - ANCIENT RUSSIA LIQUID \n 203- charka - ANCIENT RUSSIA LIQUID \n 204- shkalik - ANCIENT RUSSIA LIQUID')
+            print ('\n 198- vedro - ANCIENT RUSSIA LIQUID \n 199- shtoff - ANCIENT RUSSIA LIQUID \n 200- chetvert - ANCIENT RUSSIA LIQUID \n 201- bottle of wine - ANCIENT RUSSIA LIQUID \n 202- bottle of vodka - ANCIENT RUSSIA LIQUID \n 203- charka - ANCIENT RUSSIA LIQUID \n 204- shkalik - ANCIENT RUSSIA LIQUID')
             print ('\n 205- coro - BIBLE DRIED \n 206- letec - BIBLE DRIED \n 207- efa - BIBLE DRIED \n 208- seá - BIBLE DRIED \n 209- cabe - BIBLE DRIED \n 210- log - BIBLE DRIED \n 211- bezah - BIBLE DRIED \n 212- kezayit - BIBLE DRIED')
             print ('\n 213- bato - BIBLE LIQUID \n 214- hin - BIBLE LIQUID \n 215- log - BIBLE LIQUID')
 
@@ -754,9 +754,9 @@ while (repeat=="Yes"):
             elif opcao == '12':
                 print('{} mm³'.format(l))
             elif opcao == '13':
-                print('{} acre-pé'.format(m))
+                print('{} acre-foot'.format(m))
             elif opcao == '14':
-                print('{} barril (petróleo)'.format(n))
+                print('{} barrel (oil)'.format(n))
             elif opcao == '15':
                 print('{} gal'.format(o))
             elif opcao == '16':
@@ -772,7 +772,7 @@ while (repeat=="Yes"):
             elif opcao == '21':
                 print('{} min'.format(u))
             elif opcao == '22':
-                print('{} barril'.format(v))
+                print('{} barrel'.format(v))
             elif opcao == '23':
                 print('{} bu'.format(w))
             elif opcao == '24':
@@ -786,29 +786,29 @@ while (repeat=="Yes"):
             elif opcao == '28':
                 print('{} pt'.format(ab))
             elif opcao == '29':
-                print('{} copo de vidro'.format(ac))
+                print('{} glass cup'.format(ac))
             elif opcao == '30':
-                print('{} xícara de café da manhã'.format(ad))
+                print('{} morning cup'.format(ad))
             elif opcao == '31':
-                print('{} xícara de chá'.format(ae))
+                print('{} tea cup'.format(ae))
             elif opcao == '32':
-                print('{} taça de vinho'.format(af))
+                print('{} wine glass'.format(af))
             elif opcao == '33':
                 print('{} ƒ℥'.format(ag))
             elif opcao == '34':
-                print('{} colher de sopa'.format(ah))
+                print('{} soup spoon'.format(ah))
             elif opcao == '35':
-                print('{} colher de sobremesa'.format(ai))
+                print('{} dessert spoon'.format(ai))
             elif opcao == '36':
                 print('{} ƒʒ'.format(aj))
             elif opcao == '37':
-                print('{} colher de chá'.format(ak))
+                print('{} tea spoon'.format(ak))
             elif opcao == '38':
                 print('{} minim'.format(al))
             elif opcao == '39':
                 print('{} perch'.format(au))
             elif opcao == '40':
-                print('{} barril'.format(av))
+                print('{} barrel'.format(av))
             elif opcao == '41':
                 print('{} bu'.format(aw))
             elif opcao == '42':
@@ -824,7 +824,7 @@ while (repeat=="Yes"):
             elif opcao == '47':
                 print('{} fl dr'.format(bc))
             elif opcao == '48':
-                print('{} escrópulo líquido'.format(bd))
+                print('{} liquid scrupule'.format(bd))
             elif opcao == '49':
                 print('{} min'.format(be))
             elif opcao == '50':
@@ -850,13 +850,13 @@ while (repeat=="Yes"):
             elif opcao == '60':
                 print('{} tierce'.format(bp))
             elif opcao == '61':
-                print('{} barril'.format(bq))
+                print('{} barrel'.format(bq))
             elif opcao == '62':
                 print('{} rundlet'.format(br))
             elif opcao == '63':
                 print('{} hogsheads'.format(bs))
             elif opcao == '64':
-                print('{} barril'.format(bt))
+                print('{} barrel'.format(bt))
             elif opcao == '65':
                 print('{} kilderkin'.format(bu))
             elif opcao == '66':
@@ -864,61 +864,61 @@ while (repeat=="Yes"):
             elif opcao == '67':
                 print('{} pin'.format(bw))
             elif opcao == '68':
-                print('{} Barril de cerveja norte-americano'.format(bx))
+                print('{} Barrel of American beer'.format(bx))
             elif opcao == '69':
-                print('{} Meio-barril de cerveja norte-americano'.format(by))
+                print('{} Half-barrel of American beer'.format(by))
             elif opcao == '70':
-                print('{} Barrilete de cerveja norte-americano (típico)'.format(bz))
+                print('{} Keg of American beer (typical)'.format(bz))
             elif opcao == '71':
-                print('{} Quarto de barril de cerveja norte-americano'.format(ca))
+                print('{} Quarter barrel of American beer'.format(ca))
             elif opcao == '72':
-                print('{} xícara'.format(cb))
+                print('{} cup'.format(cb))
             elif opcao == '73':
-                print('{} colher de sopa'.format(cc))
+                print('{} soup spoon'.format(cc))
             elif opcao == '74':
-                print('{} colher de chá'.format(cd))
+                print('{} tea spoon'.format(cd))
             elif opcao == '75':
-                print('{} colher de sopa'.format(ce))
+                print('{} soup spoon'.format(ce))
             elif opcao == '76':
-                print('{} colher de sobremesa'.format(cf))
+                print('{} dessert spoon'.format(cf))
             elif opcao == '77':
-                print('{} colher de chá'.format(cg))
+                print('{} tea spoon'.format(cg))
             elif opcao == '78':
-                print('{} xícara'.format(ch))
+                print('{} cup'.format(ch))
             elif opcao == '79':
-                print('{} colher de sopa'.format(ci))
+                print('{} soup spoon'.format(ci))
             elif opcao == '80':
-                print('{} colher de chá'.format(cj))
+                print('{} tea spoon'.format(cj))
             elif opcao == '81':
                 print('{} L³'.format(ck))
             elif opcao == '82':
                 print('{} pc³'.format(cl))
             elif opcao == '83':
-                print('{} ano-luz cúbico'.format(cm))
+                print('{} lightyear cubic'.format(cm))
             elif opcao == '84':
-                print('{} minuto-luz cúbico'.format(cn))
+                print('{} minute-light cubic'.format(cn))
             elif opcao == '85':
-                print('{} segundo-luz cúbico'.format(co))
+                print('{} second-light cubic'.format(co))
             elif opcao == '86':
-                print('{} arqueação'.format(cp))
+                print('{} Displacement'.format(cp))
             elif opcao == '87':
-                print('{} tonelada de registro'.format(cq))
+                print('{} Register ton'.format(cq))
             elif opcao == '88':
-                print('{} Sistema de Medição Universal do Canal do Panamá'.format(cr))
+                print('{} Panama Channel Universal Measurement System'.format(cr))
             elif opcao == '89':
-                print('{} milhão de board-feet (mmfbm, mmbdft, mmbf)'.format(cs))
+                print('{} million of board-feet (mmfbm, mmbdft, mmbf)'.format(cs))
             elif opcao == '90':
-                print('{} corda'.format(ct))
+                print('{} rope'.format(ct))
             elif opcao == '91':
-                print('{} mil board-feet (mfbm, mbdft, mbf)'.format(cu))
+                print('{} thousand board-feet (mfbm, mbdft, mbf)'.format(cu))
             elif opcao == '92':
                 print('{} HT'.format(cv))
             elif opcao == '93':
-                print('{} tonelada cúbica de madeira'.format(cw))
+                print('{} ton cubic of wood'.format(cw))
             elif opcao == '94':
-                print('{} estere'.format(cx))
+                print('{} stere'.format(cx))
             elif opcao == '95':
-                print('{} hoppus pé, hoppus ft³ (h ft)'.format(cy))
+                print('{} hoppus foot, hoppus ft³ (h ft)'.format(cy))
             elif opcao == '96':
                 print('{} board-foot (fbmm, bdft, bf)'.format(cz))
             elif opcao == '97':
@@ -982,7 +982,7 @@ while (repeat=="Yes"):
             elif opcao == '126':
                 print('{} xestēs'.format(ed))
             elif opcao == '127':
-                print('{} kotylē ou hēmina'.format(ee))
+                print('{} kotylē or hēmina'.format(ee))
             elif opcao == '128':
                 print('{} oxybathon'.format(ef))
             elif opcao == '129':
@@ -1130,9 +1130,9 @@ while (repeat=="Yes"):
             elif opcao == '200':
                 print('{} chetvert'.format(gz))
             elif opcao == '201':
-                print('{} garrafa de vinho'.format(ha))
+                print('{} bottle of wine'.format(ha))
             elif opcao == '202':
-                print('{} garrafa de vodca'.format(hb))
+                print('{} bottle of vodka'.format(hb))
             elif opcao == '203':
                 print('{} charka'.format(hc))
             elif opcao == '204':
@@ -1516,44 +1516,44 @@ while (repeat=="Yes"):
 
             print('\nConversion options:')
             print ('\n 1- km - METRIC MEASURES \n 2- hm - METRIC MEASURES \n 3- dam - METRIC MEASURES \n 4- m - METRIC MEASURES ' \
-            '\n 5- dm - METRIC MEASURES \n 6- cm - METRIC MEASURES \n 7- mm - METRIC MEASURES \n 8- mícron - METRIC MEASURES ' \
-            '\n 9- nm - METRIC MEASURES \n 10- Å - METRIC MEASURES \n 11- légua - USA AND ENGLAND \n 12- mi - USA AND ENGLAND ' \
+            '\n 5- dm - METRIC MEASURES \n 6- cm - METRIC MEASURES \n 7- mm - METRIC MEASURES \n 8- micron - METRIC MEASURES ' \
+            '\n 9- nm - METRIC MEASURES \n 10- Å - METRIC MEASURES \n 11- league - USA AND ENGLAND \n 12- mi - USA AND ENGLAND ' \
             '\n 13- land - USA AND ENGLAND \n 14- furlong - USA AND ENGLAND \n 15- bolt - USA AND ENGLAND \n 16- chain - USA AND ENGLAND ' \
             '\n 17- pole - USA AND ENGLAND \n 18- rd - USA AND ENGLAND \n 19- perch - USA AND ENGLAND \n 20- yd - USA AND ENGLAND ' \
-            '\n 21- ft - USA AND ENGLAND \n 22- palmo - USA AND ENGLAND \n 23- hand - USA AND ENGLAND \n 24- in - USA AND ENGLAND ' \
-            '\n 25- linha - USA AND ENGLAND \n 26- mil - USA AND ENGLAND \n 27- micropolegada - USA AND ENGLAND')
-            print ('\n 28- légua - ENGLAND \n 29- mi - ENGLAND \n 30- land - ENGLAND \n 31- skein - ENGLAND \n 32- bolt - ENGLAND ' \
-            '\n 33- shackle - ENGLAND \n 34- furlong - ENGLAND \n 35- corrente - ENGLAND \n 36- rope - ENGLAND \n 37- pole - ENGLAND \n 38- goad - ENGLAND ' \
-            '\n 39- ell - ENGLAND \n 40- yd - ENGLAND \n 41- ritmo - ENGLAND \n 42- côvado - ENGLAND \n 43- ft - ENGLAND \n 44- palmo - ENGLAND \n 45- nail - ENGLAND ' \
-            '\n 46- shaftment - ENGLAND \n 47- hd - ENGLAND \n 48- plm - ENGLAND \n 49- in - ENGLAND \n 50- finger - ENGLAND \n 51- digitus - ENGLAND \n 52- grãos de cevada - ENGLAND ' \
-            '\n 53- sementes de papoula - ENGLAND \n 54- linha - ENGLAND \n 55- botão - ENGLAND \n 56- calibre - ENGLAND \n 57- thou - ENGLAND \n 58- mil - ENGLAND')
-            print ('\n 59- furlong - SURVEYING OF USA \n 60- corrente de ramsden - engenharia - SURVEYING OF USA \n 61- corrente de gunter - agrimensor - SURVEYING OF USA ' \
-            '\n 62- corrente de gurley - SURVEYING OF USA \n 63- pole de gunter - SURVEYING OF USA \n 64- yard de gunter - SURVEYING OF USA \n 65- link de ramsden - SURVEYING OF USA \n 66- link de gunter - SURVEYING OF USA ' \
-            '\n 67- link de gurley - SURVEYING OF USA \n 68- pé de gunter - SURVEYING OF USA')
+            '\n 21- ft - USA AND ENGLAND \n 22- palm - USA AND ENGLAND \n 23- hand - USA AND ENGLAND \n 24- in - USA AND ENGLAND ' \
+            '\n 25- line - USA AND ENGLAND \n 26- thousand - USA AND ENGLAND \n 27- microinch - USA AND ENGLAND')
+            print ('\n 28- league - ENGLAND \n 29- mi - ENGLAND \n 30- land - ENGLAND \n 31- skein - ENGLAND \n 32- bolt - ENGLAND ' \
+            '\n 33- shackle - ENGLAND \n 34- furlong - ENGLAND \n 35- current - ENGLAND \n 36- rope - ENGLAND \n 37- pole - ENGLAND \n 38- goad - ENGLAND ' \
+            '\n 39- ell - ENGLAND \n 40- yd - ENGLAND \n 41- rithm - ENGLAND \n 42- cubit - ENGLAND \n 43- ft - ENGLAND \n 44- palm - ENGLAND \n 45- nail - ENGLAND ' \
+            '\n 46- shaftment - ENGLAND \n 47- hd - ENGLAND \n 48- plm - ENGLAND \n 49- in - ENGLAND \n 50- finger - ENGLAND \n 51- digitus - ENGLAND \n 52- barley grains - ENGLAND ' \
+            '\n 53- poppy seeds - ENGLAND \n 54- line - ENGLAND \n 55- button - ENGLAND \n 56- caliber - ENGLAND \n 57- thou - ENGLAND \n 58- thousand - ENGLAND')
+            print ('\n 59- furlong - SURVEYING OF USA \n 60- Ramsden chain - engineering - SURVEYING OF USA \n 61- Gunter´s chain - surveyor - SURVEYING OF USA ' \
+            '\n 62- Gurley current - SURVEYING OF USA \n 63- Gunter pole - SURVEYING OF USA \n 64- Gunter yard - SURVEYING OF USA \n 65- Ramsden link - SURVEYING OF USA \n 66- Gunter link - SURVEYING OF USA ' \
+            '\n 67- Gurley link - SURVEYING OF USA \n 68- Gunter foot - SURVEYING OF USA')
             print ('\n 69- naut.leg - NAUTIC \n 70- naut.mi - NAUTIC \n 71- cbl - NAUTIC \n 72- fath - NAUTIC')
-            print ('\n 73- milha marítima norte-americana - NAUTIC USA \n 74- cabo norte-americano - NAUTIC USA \n 75- fath - NAUTIC USA')
-            print ('\n 76- mira do almirantado - NAUTIC ENGLAND \n 77- cabo do almirantado - NAUTIC ENGLAND')
-            print ('\n 78- cuadra da Argentina - SPAIN \n 79- cuadra da Bolívia - SPAIN \n 80- cuadra do Chile - SPAIN \n 81- cuadra da Colômbia - SPAIN \n 82- cuadra do Equador - SPAIN \n 83- cuadra da Nicarágua - SPAIN \n 84- cuadra do Paraguai - SPAIN \n 85- cuadra do Uruguai - SPAIN ' \
-            '\n 86- vara da Argentina - SPAIN \n 87- vara do Brasil - SPAIN \n 88- vara do Chile - SPAIN \n 89- vara da Colômbia - SPAIN \n 90- vara da Costa Rica - SPAIN \n 91- vara de Cuba - SPAIN \n 92- vara da República Dominicana - SPAIN \n 93- vara do Equador - SPAIN \n 94- vara de El Salvador - SPAIN ' \
-            '\n 95- vara da Guatemala - SPAIN \n 96- vara de Honduras - SPAIN \n 97- vara do México - SPAIN \n 98- vara da Nicarágua - SPAIN \n 99- vara do Panamá - SPAIN \n 100- vara do Paraguai - SPAIN \n 101- vara do Peru - peruano - SPAIN \n 102- vara do Peru - espanhol - SPAIN \n 103- vara do Uruguai - SPAIN \n 104- vara de São Tomé e Príncipe - SPAIN \n 105- vara da Venezuela - SPAIN')
+            print ('\n 73- north-american nautical mile - NAUTIC USA \n 74- north-american cable - NAUTIC USA \n 75- fath - NAUTIC USA')
+            print ('\n 76- Admiralty sight - NAUTIC ENGLAND \n 77 - Admiralty cable - NAUTIC ENGLAND')
+            print ('\n 78- Argentine cuadra - SPAIN \n 79- Bolivian cuadra - SPAIN \n 80- Chilean cuadra - SPAIN \n 81- Colombian cuadra - SPAIN \n 82- Ecuadorian cuadra - SPAIN \n 83- cuadra of Nicaragua - SPAIN \n 84- cuadra of Paraguay - SPAIN \n 85- cuadra of Uruguay - SPAIN ' \
+            '\n 86- Argentina rod - SPAIN \n 87- Brazil rod - SPAIN \n 88- Chile rod - SPAIN \n 89- Colombia rod - SPAIN \n 90- Costa Rica rod - SPAIN \n 91- Cuba rod - SPAIN \n 92- Dominican Republic rod - SPAIN \n 93- Ecuador rod - SPAIN \n 94- El Salvador rod - SPAIN ' \
+            '\n 95- Guatemalan rod - SPAIN \n 96- Honduran rod - SPAIN \n 97- Mexican rod - SPAIN \n 98- Nicaraguan rod - SPAIN \n 99- Panamanian rod - SPAIN \n 100- Paraguayan rod - SPAIN \n 101- Peruvian rod - Peruvian - SPAIN \n 102- Peruvian rod - Spanish - SPAIN \n 103- Uruguayan rod - SPAIN \n 104- Sao Tome and Principe rod - SPAIN \n 105- Venezuelan rod - SPAIN')
             print ('\n 106- ri - JAPAN \n 107- cho - JAPAN \n 108- jo - JAPAN \n 109- hiro - JAPAN \n 110- ken - JAPAN \n 111- shaku - JAPAN \n 112- sun - JAPAN \n 113- bu - JAPAN \n 114- rin - JAPAN \n 115- mo - JAPAN')
             print ('\n 116- li - CHINA 1915#1930 \n 117- yin - CHINA 1915#1930 \n 118- zhang - CHINA 1915#1930 \n 119- bu - CHINA 1915#1930 \n 120- chi - CHINA 1915#1930 \n 121- cun - CHINA 1915#1930 \n 122- fen - CHINA 1915#1930 \n 123- li - CHINA 1915#1930 \n 124- hao - CHINA 1915#1930 \n 125- si - CHINA 1915#1930 \n 126- hu - CHINA 1915#1930')
             print ('\n 127- li - CHINA 1930#TODAY \n 128- dou - CHINA 1930#TODAY \n 129- sheng - CHINA 1930#TODAY \n 130- ge - CHINA 1930#TODAY \n 131- shao - CHINA 1930#TODAY \n 132- cuo - CHINA 1930#TODAY')
             print ('\n 133- cek - HONG KONG \n 134- tsun - HONG KONG \n 135- fan - HONG KONG')
             print ('\n 136- yot - THAILAND \n 137- sen - THAILAND \n 138- wa - THAILAND \n 139- sok - THAILAND \n 140- khuep - THAILAND \n 141- nio - THAILAND \n 142- krabiat - THAILAND')
-            print ('\n 143- dioptria - OPTIC')
-            print ('\n 144- milha geográfica - GERMANY GEOGRAPHIC')
+            print ('\n 143- diopter - OPTIC')
+            print ('\n 144- geographic mile - GERMANY GEOGRAPHIC')
             print ('\n 145- U - COMPUTER \n 146- HP - COMPUTER')
-            print ('\n 147- paica - ATA \n 148- paica - PostScript - ATA \n 149- ponto - ATA \n 150- ponto - PostScript - ATA \n 151- px - ATA \n 152- twip - ATA \n')
-            print ('\n 153- cícero - DIDOT \n 154- ponto - DIDOT \n')
-            print ('\n 155- ponto parisiense - EUROPEAN SHOES')
-            print ('\n 156- z - ASTRONOMY \n 157- pc - ASTRONOMY \n 158- ano-luz - ASTRONOMY \n 159- au - ASTRONOMY \n 160- minuto-luz - ASTRONOMY \n 161- segundo-luz - ASTRONOMY ')
-            print ('\n 162- microssegundo-luz - GRACE HOPPER \n 163- nanossegundo-luz - GRACE HOPPER \n 164- picossegundo-luz - GRACE HOPPER')
+            print ('\n 147- paica - ATA \n 148- paica - PostScript - ATA \n 149- point - ATA \n 150- point - PostScript - ATA \n 151- px - ATA \n 152- twip - ATA \n')
+            print ('\n 153- cicero - DIDOT \n 154- point - DIDOT \n')
+            print ('\n 155- Parisian point - EUROPEAN SHOES')
+            print ('\n 156- z - ASTRONOMY \n 157- pc - ASTRONOMY \n 158- lightyear - ASTRONOMY \n 159- au - ASTRONOMY \n 160- minute-light - ASTRONOMY \n 161- second-light - ASTRONOMY ')
+            print ('\n 162- microsecond-light - GRACE HOPPER \n 163- nanosecond-light - GRACE HOPPER \n 164- picosecond-light - GRACE HOPPER')
             print ('\n 165- L - NATURALS')
             print ('\n 166- iteru - EGYPT \n 167- knet - EGYPT \n 168- nbiw - EGYPT \n 169- meh niswt - EGYPT \n 170- meh nedjes - EGYPT \n 171- remen - EGYPT \n 172- djeser - EGYPT \n 173- pedj-aa - EGYPT \n 174- pedj-sheser - EGYPT \n 175- amem - EGYPT \n 176- deret - EGYPT \n 177- shesep - EGYPT \n 178- djeba - EGYPT \n')
             print ('\n 179- schoinos - GREECE \n 180- parasanges - GREECE \n 181- dolichos - GREECE \n 182- mílion - GREECE \n 183- hippikon - GREECE ' \
-            '\n 184- diaulos - GREECE \n 185- stadion - GREECE \n 186- estádio olímpico - GREECE \n 187- estádio ático - GREECE ' \
-            '\n 188- estádio ptolemaico - GREECE \n 189- plethron - GREECE \n 190- hamma - GREECE \n 191- dekapous - GREECE \n 192- akaina - GREECE ' \
+            '\n 184- diaulos - GREECE \n 185- stadion - GREECE \n 186- olympic stadion - GREECE \n 187- attic stadion - GREECE ' \
+            '\n 188- ptolemaic stadion - GREECE \n 189- plethron - GREECE \n 190- hamma - GREECE \n 191- dekapous - GREECE \n 192- akaina - GREECE ' \
             '\n 193- kalamos - GREECE \n 194- orgyia - GREECE \n 195- diploun bēma - GREECE \n 196- haploun bēma - GREECE \n 197- pēchys - GREECE ' \
             '\n 198- pygōn - GREECE \n 199- pygmē - GREECE \n 200- pous - GREECE \n 201- spithamē - GREECE \n 202- orthodōron - GREECE \n 203- lichas - GREECE ' \
             '\n 204- hemipodion - GREECE \n 205- dichas - GREECE \n 206- dōron - GREECE \n 207- palaiste - GREECE \n 208- kondylos - GREECE \n 209- daktylos - GREECE')
@@ -1563,16 +1563,16 @@ while (repeat=="Yes"):
             print ('\n 228- legua de por grado - ANCIENT SPAIN \n 229- legua marina - ANCIENT SPAIN \n 230- legua - ANCIENT SPAIN \n 231- milla marina - ANCIENT SPAIN \n 232- milla - ANCIENT SPAIN \n 233- cuerda de Valencia - ANCIENT SPAIN \n 234- cuerda - ANCIENT SPAIN \n 235- estadal - ANCIENT SPAIN \n 236- braza - ANCIENT SPAIN \n 237- paso - ANCIENT SPAIN \n 238- vara - ANCIENT SPAIN ' \
             '\n 239- codo de ribera - ANCIENT SPAIN \n 240- codo - ANCIENT SPAIN \n 241- pie - ANCIENT SPAIN \n 242- palmo - ANCIENT SPAIN \n 243- coto - ANCIENT SPAIN \n 244- pulgada - ANCIENT SPAIN \n 245- linea - ANCIENT SPAIN \n 246- punto - ANCIENT SPAIN')
             print ('\n 247- braça - ANCIENT PORTUGAL \n 248- toesa - ANCIENT PORTUGAL \n 249- passo geométrico - ANCIENT PORTUGAL \n 250- vara - ANCIENT PORTUGAL \n 251- côvado - ANCIENT PORTUGAL \n 252- pé - ANCIENT PORTUGAL \n 253- palmo de craveira - ANCIENT PORTUGAL \n 254- polegada - ANCIENT PORTUGAL \n 255- linha - ANCIENT PORTUGAL \n 256- ponto - ANCIENT PORTUGAL')
-            print ('\n 257- lieue commune - ANCIENT FRANCE \n 258- lieue marine - ANCIENT FRANCE \n 259- lieue de post - ANCIENT FRANCE \n 260- lieue metrique - ANCIENT FRANCE \n 261- arpent - ANCIENT FRANCE \n 262- perche - ANCIENT FRANCE \n 263- toise - ANCIENT FRANCE \n 264- pied - ANCIENT FRANCE \n 265- pouce - ANCIENT FRANCE \n 266- linha - ANCIENT FRANCE')
-            print ('\n 267- milha - ANCIENT RUSSIA \n 268- verst - ANCIENT RUSSIA \n 269- mezhevaya verst - ANCIENT RUSSIA \n 270- kosaya sazhen - ANCIENT RUSSIA \n 271- sazhen - ANCIENT RUSSIA \n 272- makhovaya sazhen - ANCIENT RUSSIA \n 273- arshin - ANCIENT RUSSIA \n 274- lokot - ANCIENT RUSSIA \n 275- pé - ANCIENT RUSSIA \n 276- pyad - ANCIENT RUSSIA \n 277- vershok - ANCIENT RUSSIA \n 278- polegada - ANCIENT RUSSIA \n 279- linha - ANCIENT RUSSIA')
+            print ('\n 257- lieue commune - ANCIENT FRANCE \n 258- lieue marine - ANCIENT FRANCE \n 259- lieue de post - ANCIENT FRANCE \n 260- lieue metrique - ANCIENT FRANCE \n 261- arpent - ANCIENT FRANCE \n 262- perche - ANCIENT FRANCE \n 263- toise - ANCIENT FRANCE \n 264- pied - ANCIENT FRANCE \n 265- pouce - ANCIENT FRANCE \n 266- line - ANCIENT FRANCE')
+            print ('\n 267- mile - ANCIENT RUSSIA \n 268- verst - ANCIENT RUSSIA \n 269- mezhevaya verst - ANCIENT RUSSIA \n 270- kosaya sazhen - ANCIENT RUSSIA \n 271- sazhen - ANCIENT RUSSIA \n 272- makhovaya sazhen - ANCIENT RUSSIA \n 273- arshin - ANCIENT RUSSIA \n 274- lokot - ANCIENT RUSSIA \n 275- foot - ANCIENT RUSSIA \n 276- pyad - ANCIENT RUSSIA \n 277- vershok - ANCIENT RUSSIA \n 278- inch - ANCIENT RUSSIA \n 279- line - ANCIENT RUSSIA')
             print ('\n 280- meile - ANCIENT PRUSSIA \n 281- ruthe - ANCIENT PRUSSIA \n 282- elle - ANCIENT PRUSSIA \n 283- fuss - ANCIENT PRUSSIA \n 284- zoll - ANCIENT PRUSSIA \n 285- linie - ANCIENT PRUSSIA')
             print ('\n 286- meile - ANCIENT AUSTRIA \n 287- ruthe - ANCIENT AUSTRIA \n 288- klafner - ANCIENT AUSTRIA \n 289- fuss - ANCIENT AUSTRIA \n 290- zoll - ANCIENT AUSTRIA \n 291- linie - ANCIENT AUSTRIA \n 292- punkt - ANCIENT AUSTRIA')
-            print ('\n 293- nymil - ANCIENT SWEDEN \n 294- milha - ANCIENT SWEDEN \n 295- fjärdingsväg - ANCIENT SWEDEN ' \
-            '\n 296- rev anterior a 1855 - ANCIENT SWEDEN \n 297- rev posterior a 1855 - ANCIENT SWEDEN \n 298- stång - ANCIENT SWEDEN ' \
+            print ('\n 293- nymil - ANCIENT SWEDEN \n 294- mile - ANCIENT SWEDEN \n 295- fjärdingsväg - ANCIENT SWEDEN ' \
+            '\n 296- rev before 1855 - ANCIENT SWEDEN \n 297- rev after 1855 - ANCIENT SWEDEN \n 298- stång - ANCIENT SWEDEN ' \
             '\n 299- famn - ANCIENT SWEDEN \n 300- aln - ANCIENT SWEDEN \n 301- fot - ANCIENT SWEDEN \n 302- kvarter - ANCIENT SWEDEN ' \
-            '\n 303- tvärhand - ANCIENT SWEDEN \n 304- tum anterior a 1855 - ANCIENT SWEDEN \n 305- tum posterior a 1855 - ANCIENT SWEDEN ' \
-            '\n 306- linje anterior a 1855 - ANCIENT SWEDEN\n 307- linje posterior a 1855 - ANCIENT SWEDEN')
-            print ('\n 308- côvado - BIBLE \n 309- palmo - BIBLE \n 310- tephach - BIBLE \n 311- etzbah - BIBLE')
+            '\n 303- tvärhand - ANCIENT SWEDEN \n 304- tum before 1855 - ANCIENT SWEDEN \n 305- tum after 1855 - ANCIENT SWEDEN ' \
+            '\n 306- linje before 1855 - ANCIENT SWEDEN\n 307- linje after 1855 - ANCIENT SWEDEN')
+            print ('\n 308- cubit - BIBLE \n 309- palm - BIBLE \n 310- tephach - BIBLE \n 311- etzbah - BIBLE')
 
             opcao = input('\nYou want to convert km to which unit? ').strip()
 
@@ -1591,13 +1591,13 @@ while (repeat=="Yes"):
             elif opcao == '7':
                 print('{} mm'.format(g))
             elif opcao == '8':
-                print('{} mícron'.format(h))
+                print('{} micron'.format(h))
             elif opcao == '9':
                 print('{} nm'.format(i))
             elif opcao == '10':
                 print('{} Å'.format(j))
             elif opcao == '11':
-                print('{} légua'.format(k))
+                print('{} league'.format(k))
             elif opcao == '12':
                 print('{} mi'.format(l))
             elif opcao == '13':
@@ -1619,19 +1619,19 @@ while (repeat=="Yes"):
             elif opcao == '21':
                 print('{} ft'.format(u))
             elif opcao == '22':
-                print('{} palmo'.format(v))
+                print('{} palm'.format(v))
             elif opcao == '23':
                 print('{} hand'.format(w))
             elif opcao == '24':
                 print('{} in'.format(x))
             elif opcao == '25':
-                print('{} linha'.format(y))
+                print('{} line'.format(y))
             elif opcao == '26':
-                print('{} mil'.format(z))
+                print('{} thousand'.format(z))
             elif opcao == '27':
-                print('{} micropolegada'.format(aa))
+                print('{} microinch'.format(aa))
             elif opcao == '28':
-                print('{} légua'.format(ab))
+                print('{} league'.format(ab))
             elif opcao == '29':
                 print('{} mi'.format(ac))
             elif opcao == '30':
@@ -1645,7 +1645,7 @@ while (repeat=="Yes"):
             elif opcao == '34':
                 print('{} furlong'.format(ah))
             elif opcao == '35':
-                print('{} corrente'.format(ai))
+                print('{} current'.format(ai))
             elif opcao == '36':
                 print('{} rope'.format(aj))
             elif opcao == '37':
@@ -1657,13 +1657,13 @@ while (repeat=="Yes"):
             elif opcao == '40':
                 print('{} yd'.format(av))
             elif opcao == '41':
-                print('{} ritmo'.format(aw))
+                print('{} rithm'.format(aw))
             elif opcao == '42':
-                print('{} côvado'.format(ax))
+                print('{} cubit'.format(ax))
             elif opcao == '43':
                 print('{} ft'.format(ay))
             elif opcao == '44':
-                print('{} palmo'.format(az))
+                print('{} palm'.format(az))
             elif opcao == '45':
                 print('{} nail'.format(ba))
             elif opcao == '46':
@@ -1679,39 +1679,39 @@ while (repeat=="Yes"):
             elif opcao == '51':
                 print('{} digitus'.format(bg))
             elif opcao == '52':
-                print('{} grãos de cevada'.format(bh))
+                print('{} barley grains'.format(bh))
             elif opcao == '53':
-                print('{} sementes de papoula'.format(bi))
+                print('{} poppy seeds'.format(bi))
             elif opcao == '54':
-                print('{} linha'.format(bj))
+                print('{} line'.format(bj))
             elif opcao == '55':
-                print('{} botão'.format(bk))
+                print('{} button'.format(bk))
             elif opcao == '56':
-                print('{} calibre'.format(bl))
+                print('{} caliber'.format(bl))
             elif opcao == '57':
                 print('{} thou'.format(bm))
             elif opcao == '58':
-                print('{} mil'.format(bn))
+                print('{} thousand'.format(bn))
             elif opcao == '59':
                 print('{} furlong'.format(bo))
             elif opcao == '60':
-                print('{} corrente de ramsden - engenharia'.format(bp))
+                print('{} Ramsden chain - engineering'.format(bp))
             elif opcao == '61':
-                print('{} corrente de gunter - agrimensor'.format(bq))
+                print('{} Gunter´s chain - surveyor'.format(bq))
             elif opcao == '62':
-                print('{} corrente de gurley'.format(br))
+                print('{} Gurley chain'.format(br))
             elif opcao == '63':
-                print('{} pole de gunter'.format(bs))
+                print('{} Gunter pole'.format(bs))
             elif opcao == '64':
-                print('{} yard de gunter'.format(bt))
+                print('{} Gunter yard'.format(bt))
             elif opcao == '65':
-                print('{} link de ramsden'.format(bu))
+                print('{} Ramsden link'.format(bu))
             elif opcao == '66':
-                print('{} link de gunter'.format(bv))
+                print('{} Gunter link'.format(bv))
             elif opcao == '67':
-                print('{} link de gurley'.format(bw))
+                print('{} Gurley link'.format(bw))
             elif opcao == '68':
-                print('{} pé de gunter'.format(bx))
+                print('{} Gunter foot'.format(bx))
             elif opcao == '69':
                 print('{} naut.leg'.format(by))
             elif opcao == '70':
@@ -1721,71 +1721,71 @@ while (repeat=="Yes"):
             elif opcao == '72':
                 print('{} fath'.format(cb))
             elif opcao == '73':
-                print('{} milha marítima norte-americana'.format(cc))
+                print('{} north-american nautical mile'.format(cc))
             elif opcao == '74':
-                print('{} cabo norte-americano'.format(cd))
+                print('{} north-american cable'.format(cd))
             elif opcao == '75':
                 print('{} fath'.format(ce))
             elif opcao == '76':
-                print('{} mira do almirantado'.format(cf))
+                print('{} Admiralty sight'.format(cf))
             elif opcao == '77':
-                print('{} cabo do almirantado'.format(cg))
+                print('{} Admiralty cable'.format(cg))
             elif opcao == '78':
-                print('{} cuadra da Argentina'.format(ch))
+                print('{} Argentine cuadra'.format(ch))
             elif opcao == '79':
-                print('{} cuadra da Bolívia'.format(ci))
+                print('{} Bolivian cuadra'.format(ci))
             elif opcao == '80':
-                print('{} cuadra da Chile'.format(cj))
+                print('{} Chilean cuadra'.format(cj))
             elif opcao == '81':
-                print('{} cuadra da Colômbia'.format(ck))
+                print('{} Colombian cuadra'.format(ck))
             elif opcao == '82':
-                print('{} cuadra da Equador'.format(cl))
+                print('{} Ecuadorian cuadra'.format(cl))
             elif opcao == '83':
-                print('{} cuadra da Nicarágua'.format(cm))
+                print('{} Nicaraguan cuadra'.format(cm))
             elif opcao == '84':
-                print('{} cuadra da Paraguai'.format(cn))
+                print('{} Paraguayan cuadra'.format(cn))
             elif opcao == '85':
-                print('{} cuadra da Uruguai'.format(co))
+                print('{} Uruguayan cuadra'.format(co))
             elif opcao == '86':
-                print('{} vara da Argentina'.format(cp))
+                print('{} Argentine rod'.format(cp))
             elif opcao == '87':
-                print('{} vara do Brasil'.format(cq))
+                print('{} Brazilian rod'.format(cq))
             elif opcao == '88':
-                print('{} vara do Chile'.format(cr))
+                print('{} Chilean rod'.format(cr))
             elif opcao == '89':
-                print('{} vara da Colômbia'.format(cs))
+                print('{} Colombian rod'.format(cs))
             elif opcao == '90':
-                print('{} vara da Costa Rica'.format(ct))
+                print('{} Costa Rican rod'.format(ct))
             elif opcao == '91':
-                print('{} vara de Cuba'.format(cu))
+                print('{} Cuban rod'.format(cu))
             elif opcao == '92':
-                print('{} vara da República Dominicana'.format(cv))
+                print('{} Dominican Republic rod'.format(cv))
             elif opcao == '93':
-                print('{} vara do Equador'.format(cw))
+                print('{} Ecuadorian rod'.format(cw))
             elif opcao == '94':
-                print('{} vara de El Salvador'.format(cx))
+                print('{} Salvadoran rod'.format(cx))
             elif opcao == '95':
-                print('{} vara da Guatemala'.format(cy))
+                print('{} Guatemalan rod'.format(cy))
             elif opcao == '96':
-                print('{} vara de Honduras'.format(cz))
+                print('{} Honduran rod'.format(cz))
             elif opcao == '97':
-                print('{} vara de México'.format(da))
+                print('{} Mexican rod'.format(da))
             elif opcao == '98':
-                print('{} vara da Nicarágua'.format(db))
+                print('{} Nicaraguan rod'.format(db))
             elif opcao == '99':
-                print('{} vara de Panamá'.format(dc))
+                print('{} Panamanean rod'.format(dc))
             elif opcao == '100':
-                print('{} vara do Paraguai'.format(dd))
+                print('{} Paraguayan rod'.format(dd))
             elif opcao == '101':
-                print('{} vara do Peru - peruano'.format(de))
+                print('{} Peruvian rod - Peruvian'.format(de))
             elif opcao == '102':
-                print('{} vara do Peru - espanhol'.format(df))
+                print('{} Peruvian rod - Spanish'.format(df))
             elif opcao == '103':
-                print('{} vara do Uruguai'.format(dg))
+                print('{} Peruvian rod - Uruguayan'.format(dg))
             elif opcao == '104':
-                print('{} vara de São Tomé e Príncipe'.format(dh))
+                print('{} Sao Tome and Principe rod'.format(dh))
             elif opcao == '105':
-                print('{} vara da Venezuela'.format(di))
+                print('{} Venezuelan rod'.format(di))
             elif opcao == '106':
                 print('{} ri'.format(dj))
             elif opcao == '107':
@@ -1861,9 +1861,9 @@ while (repeat=="Yes"):
             elif opcao == '142':
                 print('{} krabiat'.format(ey))
             elif opcao == '143':
-                print('{} dioptria'.format(ez))
+                print('{} diopter'.format(ez))
             elif opcao == '144':
-                print('{} milha geográfica'.format(fa))
+                print('{} geographic mile'.format(fa))
             elif opcao == '145':
                 print('{} U'.format(fb))
             elif opcao == '146':
@@ -1873,37 +1873,37 @@ while (repeat=="Yes"):
             elif opcao == '148':
                 print('{} paica - PostScript'.format(fe))
             elif opcao == '149':
-                print('{} ponto'.format(ff))
+                print('{} point'.format(ff))
             elif opcao == '150':
-                print('{} ponto - PostScript'.format(fg))
+                print('{} point - PostScript'.format(fg))
             elif opcao == '151':
                 print('{} px'.format(fh))
             elif opcao == '152':
                 print('{} twip'.format(fi))
             elif opcao == '153':
-                print('{} cícero Didot'.format(fj))
+                print('{} cicero Didot'.format(fj))
             elif opcao == '154':
-                print('{} ponto Didot'.format(fk))
+                print('{} point Didot'.format(fk))
             elif opcao == '155':
-                print('{} ponto parisiense'.format(fl))
+                print('{} Parisian point'.format(fl))
             elif opcao == '156':
                 print('{} z'.format(fm))
             elif opcao == '157':
                 print('{} pc'.format(fn))
             elif opcao == '158':
-                print('{} ano-luz'.format(fo))
+                print('{} lightyear'.format(fo))
             elif opcao == '159':
                 print('{} au'.format(fp))
             elif opcao == '160':
-                print('{} minuto-luz'.format(fq))
+                print('{} minute-light'.format(fq))
             elif opcao == '161':
-                print('{} segundo-luz'.format(fr))
+                print('{} second-light'.format(fr))
             elif opcao == '162':
-                print('{} microssegundo-luz'.format(fs))
+                print('{} microsecond-light'.format(fs))
             elif opcao == '163':
-                print('{} nanossegundo-luz'.format(ft))
+                print('{} nanosecond-light'.format(ft))
             elif opcao == '164':
-                print('{} picossegundo-luz'.format(fu))
+                print('{} picosecond-light'.format(fu))
             elif opcao == '165':
                 print('{} L'.format(fv))
             elif opcao == '166':
@@ -1947,11 +1947,11 @@ while (repeat=="Yes"):
             elif opcao == '185':
                 print('{} stadion'.format(gp))
             elif opcao == '186':
-                print('{} estádio olímpico'.format(gq))
+                print('{} olympic stadion'.format(gq))
             elif opcao == '187':
-                print('{} estádio ático'.format(gr))
+                print('{} attic stadion'.format(gr))
             elif opcao == '188':
-                print('{} estádio ptolemaico'.format(gs))
+                print('{} ptolemaic stadion'.format(gs))
             elif opcao == '189':
                 print('{} plethron'.format(gt))
             elif opcao == '190':
@@ -2107,9 +2107,9 @@ while (repeat=="Yes"):
             elif opcao == '265':
                 print('{} pouce'.format(ju))
             elif opcao == '266':
-                print('{} ligne'.format(jv))
+                print('{} line'.format(jv))
             elif opcao == '267':
-                print('{} milha'.format(jw))
+                print('{} mile'.format(jw))
             elif opcao == '268':
                 print('{} verst'.format(jx))
             elif opcao == '269':
@@ -2125,15 +2125,15 @@ while (repeat=="Yes"):
             elif opcao == '274':
                 print('{} lokot'.format(kd))
             elif opcao == '275':
-                print('{} pé'.format(ke))
+                print('{} foot'.format(ke))
             elif opcao == '276':
                 print('{} pyad'.format(kf))
             elif opcao == '277':
                 print('{} vershok'.format(kg))
             elif opcao == '278':
-                print('{} polegada'.format(kh))
+                print('{} inch'.format(kh))
             elif opcao == '279':
-                print('{} linha'.format(ki))
+                print('{} line'.format(ki))
             elif opcao == '280':
                 print('{} meile'.format(kj))
             elif opcao == '281':
@@ -2163,13 +2163,13 @@ while (repeat=="Yes"):
             elif opcao == '293':
                 print('{} nymil'.format(kw))
             elif opcao == '294':
-                print('{} milha'.format(kx))
+                print('{} mile'.format(kx))
             elif opcao == '295':
                 print('{} fjärdingsväg'.format(ky))
             elif opcao == '296':
-                print('{} rev anterior a 1855'.format(kz))
+                print('{} rev before 1855'.format(kz))
             elif opcao == '297':
-                print('{} rev posterior a 1855'.format(la))
+                print('{} rev after 1855'.format(la))
             elif opcao == '298':
                 print('{} stång'.format(lb))
             elif opcao == '299':
@@ -2183,17 +2183,17 @@ while (repeat=="Yes"):
             elif opcao == '303':
                 print('{} tvärhand'.format(lg))
             elif opcao == '304':
-                print('{} tum anterior a 1855'.format(lh))
+                print('{} tum before 1855'.format(lh))
             elif opcao == '305':
-                print('{} tum posterior a 1855'.format(li))
+                print('{} tum after 1855'.format(li))
             elif opcao == '306':
-                print('{} linje anterior a 1855'.format(lj))
+                print('{} linje before 1855'.format(lj))
             elif opcao == '307':
-                print('{} linje posterior a 1855'.format(lk))
+                print('{} linje after 1855'.format(lk))
             elif opcao == '308':
-                print('{} côvado'.format(ll))
+                print('{} cubit'.format(ll))
             elif opcao == '309':
-                print('{} palmo'.format(lm))
+                print('{} palm'.format(lm))
             elif opcao == '310':
                 print('{} tephach'.format(ln))
             elif opcao == '311':
@@ -2428,24 +2428,24 @@ while (repeat=="Yes"):
             hv = n1 / 10 * 7716
             hw = n1 * 15432
             print('\nConversion options:')
-            print ('\n 1- kT = Quilotonne (t) - COMMOM \n 2- T = Tonne (t) - COMMOM \n 3- kg = Quilograma (kg) - COMMOM \n 4- g = Grama (g) - COMMOM ' \
-            '\n 5- cg = Centigrama (cg) - COMMOM \n 6- mg = Miligrama (mg) - COMMOM \n 7- mcg = Micrograma (mcg) - COMMOM \n 8- N = Newton (N) - COMMOM ' \
-            '\n 9- kN = Quilonewton (kN) - COMMOM \n 10- ct = Quilate (ct) - COMMOM \n 11- centner métrico = Centner métrico - COMMOM ' \
-            '\n 12- quintal métrico = Quintal métrico - COMMOM \n 13- amu = Unidade de massa atômica (amu) - COMMOM \n 14- M = Massa molar (M) - COMMOM')
-            print ('\n 15- lb = Libra (lb) - APOTHECARIES \n 16- onça = Onça (oz) - APOTHECARIES \n 17- dracma = Dracma (dr) - APOTHECARIES \n 18- escrópulo = Escrópulo (scr) - APOTHECARIES ' \
-            '\n 19- grão = Grão (gr) - APOTHECARIES')
-            print ('\n 20- lb = Libra (lb) - TROY \n 21- ozt = Onça troy (ozt) - TROY \n 22- dwt = Pennyweight (dwt) - TROY \n 23- ct = Quilate (ct) - TROY ' \
-            '\n 24- grão = Grão (gr) - TROY \n 25- mite = Mite (mite) - TROY \n 26- doite = Doite (doit) - TROY')
-            print ('\n 27- T longa INGLATERRA = Tonelada longa (T longa) - AVOIRDUPOIS \n 28- T curta EUA = Tonelada curta (T curta) - AVOIRDUPOIS \n 29- klb Massa = Quilolivre (klb) - AVOIRDUPOIS ' \
-            '\n 30- quintal longo REINO UNIDO = Quintal longo (quintal longo) - AVOIRDUPOIS \n 31- centner britânico = Centner britânico - AVOIRDUPOIS \n 32- quintal curto EUA = Quintal curto (quintal curto) - AVOIRDUPOIS ' \
-            '\n 33- st = Stone (st) - AVOIRDUPOIS \n 34- lb = Libra (lb) - AVOIRDUPOIS \n 35- oz = Onça (oz) - AVOIRDUPOIS \n 36- dr = Dracma (dr) - AVOIRDUPOIS \n 37- gr = Grão (gr) - AVOIRDUPOIS')
+            print ('\n 1- kT = Quilotonne (t) - COMMOM \n 2- T = Tonne (t) - COMMOM \n 3- kg = Kilogram (kg) - COMMOM \n 4- g = Gram (g) - COMMOM ' \
+            '\n 5- cg = Centigram (cg) - COMMOM \n 6- mg = Milligram (mg) - COMMOM \n 7- mcg = Microgram (mcg) - COMMOM \n 8- N = Newton (N) - COMMOM ' \
+            '\n 9- kN = Kilonewton (kN) - COMMOM \n 10- ct = Carat (ct) - COMMOM \n 11- metric centner = Metric centner (centner) - COMMOM ' \
+            '\n 12- metric yard = Metric yard (yard) - COMMOM \n 13- amu = Atomic mass unit (amu) - COMMOM \n 14- M = Molar mass (M) - COMMOM')
+            print ('\n 15- lb = Pound (lb) - APOTHECARIES \n 16- ounce = Ounce (oz) - APOTHECARIES \n 17- dram = Dram (dr) - APOTHECARIES \n 18- scruple = Scruple (scr) - APOTHECARIES ' \
+            '\n 19- grain = Grain (gr) - APOTHECARIES')
+            print ('\n 20- lb = Pound (lb) - TROY \n 21- ozt = Ounce troy (ozt) - TROY \n 22- dwt = Pennyweight (dwt) - TROY \n 23- ct = Carat (ct) - TROY ' \
+            '\n 24- grain = Grain (gr) - TROY \n 25- mite = Mite (mite) - TROY \n 26- doite = Doite (doit) - TROY')
+            print ('\n 27- Long T ENGLAND = Long ton (Long T) - AVOIRDUPOIS \n 28- USA short ton = Short ton (short T) - AVOIRDUPOIS \n 29- klb Mass = Kilolibra (klb) - AVOIRDUPOIS ' \
+            '\n 30- long yard UNITED KINGDOM = Long yard (long yard) - AVOIRDUPOIS \n 31- British centner = British centner (centner) - AVOIRDUPOIS \n 32- USA short yard = Short yard (short yard) - AVOIRDUPOIS ' \
+            '\n 33- st = Stone (st) - AVOIRDUPOIS \n 34- lb = Pound (lb) - AVOIRDUPOIS \n 35- oz = Ounce (oz) - AVOIRDUPOIS \n 36- dr = Dram (dr) - AVOIRDUPOIS \n 37- gr = Grain (gr) - AVOIRDUPOIS')
             print ('\n 38- @ = Arroba (@) - PORTUGAL \n 39- T = Tonelada (T) - PORTUGAL \n 40- quintal = Quintal (quintal) - PORTUGAL \n 41- arrátel = Arrátel (arrátel) - PORTUGAL ' \
             '\n 42- quarta = Quarta (quarta) - PORTUGAL \n 43- onça = Onça (onça) - PORTUGAL \n 44- oitava = Oitava (oitava) - PORTUGAL \n 45- escrópulo = Escrópulo (escrópulo) - PORTUGAL \n 46- grão = Grão (grão) - PORTUGAL')
-            print ('\n 47- T = Tonelada (T) - SPAIN \n 48- alqueire de trigo = Alqueire de trigo (alqueire de trigo) - SPAIN \n 49- alqueire de centeio = Alqueire de centeio (alqueire de centeio) - SPAIN \n 50- alqueire de cevada = Alqueire de cevada (alqueire de cevada) - SPAIN ' \
-            '\n 51- quintal = Quintal (quintal) - SPAIN \n 52- @ = Arroba (@) - SPAIN \n 53- £ = Libra (£) - SPAIN \n 54- marco = Marco (marco) - SPAIN \n 55- cuarterón = Cuarterón (cuarterón) - SPAIN \n 56- onça = Onça (onça) - SPAIN ' \
-            '\n 57- oitava = Oitava (oitava) - SPAIN \n 58- adame = Adame (adame) - SPAIN \n 59- grão = Grão (grão) - SPAIN')
-            print ('\n 60- quintal = Quintal (quintal) - FRANCE \n 61- £ = Libra (£) - FRANCE')
-            print ('\n 62- berkovets = Berkovets (berkovets) - RUSSIA \n 63- pud = Pud (pud) - RUSSIA \n 64- £ = Libra (£) - RUSSIA \n 65- lot = Lot (lot) - RUSSIA \n 66- zolotnik = Zolotnik (zolotnik) - RUSSIA \n 67- dolya = Dolya (dolya) - RUSSIA')
+            print ('\n 47- T = Ton (T) - SPAIN \n 48- bushel of wheat = Bushel of wheat (bushel of wheat) - SPAIN \n 49- rye bushel = Rye bushel (rye bushel) - SPAIN \n 50- bushel of barley = Bushel of barley (bushel of barley) - SPAIN ' \
+            '\n 51- yard = Yard (yard) - SPAIN \n 52- @ = Arroba (@) - SPAIN \n 53- £ = Pound (£) - SPAIN \n 54- marco = Marco (marco) - SPAIN \n 55- cuarterón = Cuarterón (cuarterón) - SPAIN \n 56- ounce = Ounce (ounce) - SPAIN ' \
+            '\n 57- octave = Octave (octave) - SPAIN \n 58- adame = Adame (adame) - SPAIN \n 59- grain = Grain (grain) - SPAIN')
+            print ('\n 60- yard = Yard (yard) - FRANCE \n 61- £ = Pound (£) - FRANCE')
+            print ('\n 62- berkovets = Berkovets (berkovets) - RUSSIA \n 63- pud = Pud (pud) - RUSSIA \n 64- £ = Pound (£) - RUSSIA \n 65- lot = Lot (lot) - RUSSIA \n 66- zolotnik = Zolotnik (zolotnik) - RUSSIA \n 67- dolya = Dolya (dolya) - RUSSIA')
             print ('\n 68- schiffspfund = Schiffspfund (schiffspfund) - PRUSSIA \n 69- doppelzentner = Doppelzentner (doppelzentner) - PRUSSIA \n 70- zentner = Zentner (zentner) - PRUSSIA \n 71- stain = Stain (stain) - PRUSSIA \n 72- pfund = Pfund (pfund) - PRUSSIA \n 73- mark = Mark (mark) - PRUSSIA ' \
             '\n 74- unze = Unze (unze) - PRUSSIA \n 75- loth = Loth (loth) - PRUSSIA \n 76- quentchen = Quentchen (quentchen) - PRUSSIA \n 77- quint = Quint (quint) - PRUSSIA \n 78- pfennig = Pfennig (pfennig) - PRUSSIA \n 79- gran = Gran (gran) - PRUSSIA')
             print ('\n 80- kauch = Kauch (kauch) - AUSTRIA \n 81- saum = Saum (saum) - AUSTRIA \n 82- zentner = Zentner (zentner) - AUSTRIA \n 83- stain = Stain (stain) - AUSTRIA \n 84- pfund = Pfund (pfund) - AUSTRIA \n 85- mark = Mark (mark) - AUSTRIA ' \
@@ -2454,20 +2454,20 @@ while (repeat=="Yes"):
             print ('\n 97- jin = Jin (jin) - CHINA 1915#1930 \n 98- liang = Liang (liang) - CHINA 1915#1930 \n 99- qian = Qian (qian) - CHINA 1915#1930 \n 100- fen = Fen (fen) - CHINA 1915#1930 \n 101- li = Li (li) - CHINA 1915#1930 \n 102- hao = Hao (hao) - CHINA 1915#1930')
             print ('\n 103- dan = Dan (dan) - CHINA 1930#1959 \n 104- jin = Jin (jin) - CHINA 1930#1959 \n 105- liang = Liang (liang) - CHINA 1930#1959 \n 106- qian = Qian (qian) - CHINA 1930#1959 \n 107- fen = Fen (fen) - CHINA 1930#1959 \n 108- li = Li (li) - CHINA 1930#1959 \n 109- hao = Hao (hao) - CHINA 1930#1959 \n 110- si = Si (si) - CHINA 1930#1959')
             print ('\n 111- dan = Dan (dan) - CHINA 1959#TODAY \n 112- jin = Jin (jin) - CHINA 1959#TODAY \n 113- liang = Liang (liang) - CHINA 1959#TODAY \n 114- qian = Qian (qian) - CHINA 1959#TODAY \n 115- fen = Fen (fen) - CHINA 1959#TODAY \n 116- li = Li (li) - CHINA 1959#TODAY \n 117- hao = Hao (hao) - CHINA 1959#TODAY \n 118- si = Si (si) - CHINA 1959#TODAY \n 119- hu = Hu (hu) - CHINA 1959#TODAY')
-            print ('\n 120- T curta - USA \n 121- lb = Libra (lb) - USA \n 122- oz = Onça (oz) - USA') 
+            print ('\n 120- T short - USA \n 121- lb = Pound (lb) - USA \n 122- oz = Ounce (oz) - USA') 
             print ('\n 123- picul - HONG KONG \n 124- catty - HONG KONG \n 125- tael - HONG KONG \n 126- mace - HONG KONG \n 127- candareen - HONG KONG \n 128- tael troy - HONG KONG \n 129- mace troy - HONG KONG \n 130- candareen troy - HONG KONG')
             print ('\n 131- kan - JAPAN \n 132- kin - JAPAN \n 133- nyakume - JAPAN \n 134- monnme - JAPAN \n 135- fun - JAPAN')
             print ('\n 136- candy - INDIA \n 137- maund - INDIA \n 138- dhurra - INDIA \n 139- halk - INDIA \n 140- sèr - INDIA \n 141- powa - INDIA \n 142- chittak - INDIA \n 143- parah - INDIA \n 144- tank - INDIA \n 145- tolä - INDIA \n 146- māshā - INDIA \n 147- rattī - INDIA \n')
-            print ('\n 148- hap - THAILAND \n 149- chang - THAILAND \n 150- tamlueng - THAILAND \n 151- baht - THAILAND \n 152- baht ouro - THAILAND \n 153- mayon - THAILAND ' \
+            print ('\n 148- hap - THAILAND \n 149- chang - THAILAND \n 150- tamlueng - THAILAND \n 151- baht - THAILAND \n 152- baht gold - THAILAND \n 153- mayon - THAILAND ' \
             '\n 154- salueng - THAILAND \n 155- fueang - THAILAND \n 156- seek - THAILAND \n 157- siao - THAILAND \n 158- ath - THAILAND \n 159- solos - THAILAND \n 160- bia - THAILAND')
-            print ('\n 161- £ - ROME \n 162- onça - ROME \n 163- semionça - ROME \n 164- duella - ROME \n 165- sicílico - ROME \n 166- sextula - ROME \n 167- dracma - ROME \n 168- semisextula - ROME ' \
-            '\n 169- escrópulo - ROME \n 170- óbolo - ROME \n 171- síliqua - ROME \n 172- deunx - ROME \n 173- dextans - ROME \n 174- dodrans - ROME \n 175- bes - ROME \n 176- septunx - ROME \n 177- semisse - ROME \n 178- quincunx - ROME \n 179- triente - ROME \n 180- quadrante - ROME \n 181- terúncio - ROME \n 182- sextante - ROME \n 183- sescúncia - ROME')
-            print ('\n 184- talento - EGINETIC GREECE \n 185- mina - EGINETIC GREECE \n 186- decadracma - EGINETIC GREECE \n 187- tetradracma - EGINETIC GREECE \n 188- didracma - EGINETIC GREECE ' \
+            print ('\n 161- £ - ROME \n 162- ounce - ROME \n 163- demiounce - ROME \n 164- duella - ROME \n 165- sicílico - ROME \n 166- sextula - ROME \n 167- dracma - ROME \n 168- semisextula - ROME ' \
+            '\n 169- scrople - ROME \n 170- óbolo - ROME \n 171- síliqua - ROME \n 172- deunx - ROME \n 173- dextans - ROME \n 174- dodrans - ROME \n 175- bes - ROME \n 176- septunx - ROME \n 177- semisse - ROME \n 178- quincunx - ROME \n 179- triente - ROME \n 180- quadrante - ROME \n 181- terúncio - ROME \n 182- sextante - ROME \n 183- sescúncia - ROME')
+            print ('\n 184- talent - EGINETIC GREECE \n 185- mina - EGINETIC GREECE \n 186- decadracma - EGINETIC GREECE \n 187- tetradracma - EGINETIC GREECE \n 188- didracma - EGINETIC GREECE ' \
             '\n 189- estáter - EGINETIC GREECE \n 190- dracma - EGINETIC GREECE \n 191- tetróbolo - EGINETIC GREECE \n 192- trióbolo - EGINETIC GREECE \n 193- dióbolo - EGINETIC GREECE \n 194- óbolo - EGINETIC GREECE \n 195- tritartemorion - EGINETIC GREECE \n 196- hemióbolo - EGINETIC GREECE \n 197- trihemitetartemorion - EGINETIC GREECE \n 198- tetartemorion - EGINETIC GREECE \n 199- hemitetartemorion - EGINETIC GREECE')
-            print ('\n 200- talento - ATTIC GREECE \n 201- mina - ATTIC GREECE \n 202- decadracma - ATTIC GREECE \n 203- tetradracma - ATTIC GREECE \n 204- didracma - ATTIC GREECE ' \
+            print ('\n 200- talent - ATTIC GREECE \n 201- mina - ATTIC GREECE \n 202- decadracma - ATTIC GREECE \n 203- tetradracma - ATTIC GREECE \n 204- didracma - ATTIC GREECE ' \
             '\n 205- estáter - ATTIC GREECE \n 206- dracma - ATTIC GREECE \n 207- tetróbolo - ATTIC GREECE \n 208- trióbolo - ATTIC GREECE \n 209- dióbolo - ATTIC GREECE \n 210- óbolo - ATTIC GREECE \n 211- tritartemorion - ATTIC GREECE \n 212- hemióbolo - ATTIC GREECE \n 213- trihemitetartemorion - ATTIC GREECE \n 214- tetartemorion - ATTIC GREECE \n 215- hemitetartemorion - ATTIC GREECE')
             print ('\n 216- metical - FAITH BAHÁ´I \n 217- nakhud - FAITH BAHÁ´I')
-            print ('\n 218- talento - BIBLE \n 219- mina - BIBLE \n 220- siclo - BIBLE \n 221- pim - BIBLE \n 222- beca - BIBLE \n 223- gera - BIBLE')
+            print ('\n 218- talent - BIBLE \n 219- mina - BIBLE \n 220- siclo - BIBLE \n 221- pim - BIBLE \n 222- beca - BIBLE \n 223- gera - BIBLE')
 
             opcao = input('\nYou want to convert kg to which unit? ').strip()
 
@@ -2492,9 +2492,9 @@ while (repeat=="Yes"):
             elif opcao == '10':
                 print ('{} ct'.format(j))
             elif opcao == '11':
-                print ('{} centner métrico'.format(k))
+                print ('{} metric centner'.format(k))
             elif opcao == '12':
-                print ('{} quintal métrico'.format(l))
+                print ('{} metric yard'.format(l))
             elif opcao == '13':
                 print ('{} amu'.format(m))
             elif opcao == '14':
@@ -2502,13 +2502,13 @@ while (repeat=="Yes"):
             elif opcao == '15':
                 print ('{} lb'.format(hs))
             elif opcao == '16':
-                print ('{} onça'.format(ht))
+                print ('{} ounce'.format(ht))
             elif opcao == '17':
-                print ('{} dracma'.format(hu))
+                print ('{} dram'.format(hu))
             elif opcao == '18':
-                print ('{} escrópulo'.format(hv))
+                print ('{} scruple'.format(hv))
             elif opcao == '19':
-                print ('{} grão'.format(hw))
+                print ('{} grain'.format(hw))
             elif opcao == '20':
                 print ('{} lb'.format(hl))
             elif opcao == '21':
@@ -2518,23 +2518,23 @@ while (repeat=="Yes"):
             elif opcao == '23':
                 print ('{} ct'.format(ho))
             elif opcao == '24':
-                print ('{} grão'.format(hp))
+                print ('{} grain'.format(hp))
             elif opcao == '25':
                 print ('{} mite'.format(hq))
             elif opcao == '26':
                 print ('{} doite'.format(hr))
             elif opcao == '27':
-                print ('{} T longa INGLATERRA'.format(ha))
+                print ('{} long T ENGLAND'.format(ha))
             elif opcao == '28':
-                print ('{} T curta EUA'.format(hb))
+                print ('{} short T USA'.format(hb))
             elif opcao == '29':
-                print ('{} klb Massa'.format(hc))
+                print ('{} klb Mass'.format(hc))
             elif opcao == '30':
-                print ('{} quintal longo REINO UNIDO'.format(hd))
+                print ('{} long yard UNITED KINGDOM'.format(hd))
             elif opcao == '31':
-                print ('{} centner britânico'.format(he))
+                print ('{} British centner'.format(he))
             elif opcao == '32':
-                print ('{} quintal curto EUA'.format(hf))
+                print ('{} short yard USA'.format(hf))
             elif opcao == '33':
                 print ('{} st'.format(hg))
             elif opcao == '34':
@@ -2566,13 +2566,13 @@ while (repeat=="Yes"):
             elif opcao == '47':
                 print ('{} T'.format(w))
             elif opcao == '48':
-                print ('{} alqueire de trigo'.format(x))
+                print ('{} bushel of wheat'.format(x))
             elif opcao == '49':
-                print ('{} alqueire de centeio'.format(y))
+                print ('{} rye bushel'.format(y))
             elif opcao == '50':
-                print ('{} alqueire de cevada'.format(z))
+                print ('{} bushel of barley'.format(z))
             elif opcao == '51':
-                print ('{} quintal'.format(aa))
+                print ('{} yard'.format(aa))
             elif opcao == '52':
                 print ('{} @'.format(ab))
             elif opcao == '53':
@@ -2582,15 +2582,15 @@ while (repeat=="Yes"):
             elif opcao == '55':
                 print ('{} cuarterón'.format(ae))
             elif opcao == '56':
-                print ('{} onça'.format(af))
+                print ('{} ounce'.format(af))
             elif opcao == '57':
-                print ('{} oitava'.format(ag))
+                print ('{} octave'.format(ag))
             elif opcao == '58':
                 print ('{} adame'.format(ah))
             elif opcao == '59':
-                print ('{} grão'.format(ai))
+                print ('{} grain'.format(ai))
             elif opcao == '60':
-                print ('{} quintal'.format(aj))
+                print ('{} yard'.format(aj))
             elif opcao == '61':
                 print ('{} £'.format(ak))
             elif opcao == '62':
@@ -2710,7 +2710,7 @@ while (repeat=="Yes"):
             elif opcao == '119':
                 print ('{} hu'.format(gz))
             elif opcao == '120':
-                print ('{} T curta'.format(cc))
+                print ('{} T short'.format(cc))
             elif opcao == '121':
                 print ('{} lb'.format(cd))
             elif opcao == '122':
@@ -2774,7 +2774,7 @@ while (repeat=="Yes"):
             elif opcao == '151':
                 print ('{} baht'.format(eu))
             elif opcao == '152':
-                print ('{} baht ouro'.format(ev))
+                print ('{} baht gold'.format(ev))
             elif opcao == '153':
                 print ('{} mayon'.format(ew))
             elif opcao == '154':
@@ -2794,9 +2794,9 @@ while (repeat=="Yes"):
             elif opcao == '161':
                 print ('{} £'.format(cn))
             elif opcao == '162':
-                print ('{} onça'.format(co))
+                print ('{} ounce'.format(co))
             elif opcao == '163':
-                print ('{} semionça'.format(cp))
+                print ('{} demiounce'.format(cp))
             elif opcao == '164':
                 print ('{} duella'.format(cq))
             elif opcao == '165':
@@ -2808,7 +2808,7 @@ while (repeat=="Yes"):
             elif opcao == '168':
                 print ('{} semisextula'.format(cu))
             elif opcao == '169':
-                print ('{} escrópulo'.format(cv))
+                print ('{} scrople'.format(cv))
             elif opcao == '170':
                 print ('{} óbolo'.format(cw))
             elif opcao == '171':
@@ -2838,7 +2838,7 @@ while (repeat=="Yes"):
             elif opcao == '183':
                 print ('{} sescúncia'.format(dj))
             elif opcao == '184':
-                print ('{} talento'.format(dk))
+                print ('{} talent'.format(dk))
             elif opcao == '185':
                 print ('{} mina'.format(dl))
             elif opcao == '186':
@@ -2870,7 +2870,7 @@ while (repeat=="Yes"):
             elif opcao == '199':
                 print ('{} hemitetartemorion'.format(dz))
             elif opcao == '200':
-                print ('{} talento'.format(ea))
+                print ('{} talent'.format(ea))
             elif opcao == '201':
                 print ('{} mina'.format(eb))
             elif opcao == '202':
@@ -2906,7 +2906,7 @@ while (repeat=="Yes"):
             elif opcao == '217':
                 print ('{} nakhud'.format(cg))
             elif opcao == '218':
-                print ('{} talento'.format(ch))
+                print ('{} talent'.format(ch))
             elif opcao == '219':
                 print ('{} mina'.format(ci))
             elif opcao == '220':
