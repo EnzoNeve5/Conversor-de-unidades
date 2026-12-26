@@ -19,10 +19,23 @@ calc() {
     }'
 }
 
+mostrar_menu() {
+    echo "=============================="
+    echo "   Conversor de Unidades"
+    echo "=============================="
+    echo "1) Área"
+    echo "2) Capacidade"
+    echo "3) Comprimento"
+    echo "4) Peso"
+    echo "5) Temperatura"
+    echo "6) Velocidade"
+    echo "=============================="
+}
+
 repetir="Sim"
 
 while [ "$repetir" = "Sim" ]; do
-    printf 'Escolhas:\n 1 - Área\n 2 - Capacidade\n 3 - Comprimento\n 4 - Peso\n 5 - Temperatura\n 6 - Velocidade\n'
+    mostrar_menu
     read -r -p 'Por favor digite um número: ' x
 
     case "$x" in
