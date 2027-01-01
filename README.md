@@ -52,11 +52,12 @@ A solução é dividida em módulos para facilitar a manutenção:
 
 | Arquivo | Função |
 | --- | --- |
-| `conversor-de-unidades-03.py` | Ponto de entrada (`main`), gerenciamento de menus e controle de fluxo em ambiente Windows. |
-| `conversor-de-unidades-03.sh` | Ponto de entrada (`main`), gerenciamento de menus e controle de fluxo em ambiente Linux. |
-| `english.py` / `español.py` / `português.py` | Protótipos de funções e definições de constantes matemáticas para conversão em ambiente Windows. |
-| `english.sh` / `español.sh` / `português.sh` | Protótipos de funções e definições de constantes matemáticas para conversão em ambiente Linux. |
-| `conversor-de-unidades-03.exe` | Artefato binário compilado para execução direta em ambientes Windows. |
+| `conversor-de-unidades-04.py` | Ponto de entrada (`main`), gerenciamento de menus e controle de fluxo em ambiente Windows. |
+| `conversor-de-unidades-04.sh` / `conversor-de-unidades-04.c` | Ponto de entrada (`main`), gerenciamento de menus e controle de fluxo em ambiente Linux. |
+| `Python/english/...` / `Python/español/...` / `Python/português/...` | Protótipos de funções e definições de constantes matemáticas para conversão em ambiente Windows. |
+| `'Shell Script'/english/...` / `'Shell Script'/español/...` / `'Shell Script'/português/...` | Protótipos de funções e definições de constantes matemáticas para conversão em ambiente Linux. |
+| `conversor-de-unidades-04.exe` | Artefato binário compilado para execução direta em ambientes Windows. |
+| `conversor-de-unidades-04` | Artefato binário compilado para execução direta em ambientes Linux. |
 
 ### 5.2 Lógica de Cálculo
 
@@ -86,4 +87,4 @@ As fórmulas aplicadas seguem padrões físicos internacionais:
 * **v1.3:** Adicionar melhorias no design e implementar a opção de fazer funcionar em ambiente Linux.
 * **v2.0:** Adicionar a opção de converter as unidades em Inglês.
 * **v3.0:** Adicionar a opção de converter as unidades em Espanhol e uso de Whiptail (Linux).
-* **v4.0: (Beta)** Adicionar a opção de converter um ou todas as unidades.
+* **v4.0:** Adicionar a opção de converter um ou todas as unidades.
