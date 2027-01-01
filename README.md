@@ -88,3 +88,4 @@ As fórmulas aplicadas seguem padrões físicos internacionais:
 * **v2.0:** Adicionar a opção de converter as unidades em Inglês.
 * **v3.0:** Adicionar a opção de converter as unidades em Espanhol e uso de Whiptail (Linux).
 * **v4.0:** Adicionar a opção de converter um ou todas as unidades.
+* **v5.0 (Beta):** Adicionar a opção de usar GUI _Graphical User Interface_ (Interface Gráfica de Usuário).
