@@ -1,0 +1,3 @@
+Para abrir o arquivo:
+
+C:\Users\<NOME DO USUÁRIO>\AppData\Local\Python\pythoncore-<VERSÃO>\python.exe "c:\<CAMINHO>\v5.0\Python\conversor-de-unidades-04.py"
